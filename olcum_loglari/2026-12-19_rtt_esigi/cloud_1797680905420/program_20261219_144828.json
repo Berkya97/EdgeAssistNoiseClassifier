@@ -1,0 +1,96 @@
+{
+  "program": "program_20261219_144828.csv",
+  "position": "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+  "volume": {
+    "percent": 70,
+    "db": -5.33,
+    "muted": false
+  },
+  "volume_after": {
+    "percent": 70,
+    "db": -5.33,
+    "muted": false
+  },
+  "note": "rtt_esigi / cloud",
+  "silent_test": false,
+  "seed": 1,
+  "fold": 10,
+  "per_class": 10,
+  "repeat": 1,
+  "gap_s": 1.5,
+  "gain_db": -3.0,
+  "clips_planned": 100,
+  "clips_played": 100,
+  "sources_per_class": {
+    "air_conditioner": 6,
+    "car_horn": 10,
+    "children_playing": 10,
+    "dog_bark": 10,
+    "drilling": 10,
+    "engine_idling": 9,
+    "gun_shot": 10,
+    "jackhammer": 4,
+    "siren": 7,
+    "street_music": 10
+  },
+  "audio_sha256": "1a14d4a0f4787bb0cd896178fcd49793917075747193e179add0a83fcea8d150",
+  "clipped_samples": 0,
+  "phone_run_file": "run_1797680905420.json",
+  "clock_offset_ms": -41.3,
+  "clock_before": {
+    "offset_ms": -40.01,
+    "max_error_ms": 0.67,
+    "n": 30,
+    "median_of_best_10_ms": -39.9,
+    "at_pc_ms": 1797680908292
+  },
+  "clock_after": {
+    "offset_ms": -42.6,
+    "max_error_ms": 0.89,
+    "n": 50,
+    "median_of_best_10_ms": -42.62,
+    "at_pc_ms": 1797681380310
+  },
+  "clock_after_error": null,
+  "playback": {
+    "start_ms": 1797680909530.4753,
+    "ms_per_sample": 0.02083336,
+    "played": 22533565,
+    "interrupted": false,
+    "device": "Hoparlörler (2- Realtek(R) Audio)",
+    "stream_latency_s": 0.022,
+    "clock_drift_ppm": 1.1,
+    "timing_residual_ms": {
+      "p50": 1.38,
+      "max": 6.35
+    },
+    "underflows": 0,
+    "underflow_at_samples": []
+  },
+  "computer": "Yavuz",
+  "command": [
+    "--out",
+    "<project>\\olcum_loglari\\2026-12-19_rtt_esigi\\cloud_bekliyor_143719",
+    "--volume",
+    "70",
+    "--position",
+    "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+    "--per-class",
+    "10",
+    "--seed",
+    "1",
+    "--repeat",
+    "1",
+    "--note",
+    "rtt_esigi / cloud",
+    "--wait-recording"
+  ],
+  "clock_before_stale": {
+    "offset_ms": 556036.7,
+    "max_error_ms": 0.93,
+    "n": 50,
+    "median_of_best_10_ms": 556036.69,
+    "at_pc_ms": 1797680242658
+  },
+  "clock_note": "Betik kaydı beklerken (14.37-14.48) telefon ve bilgisayar saatleri eşitlendi; betiğin çalmadan önce ölçtüğü fark (clock_before_stale) geçersiz. clock_before, kayıt başladıktan 3 sn sonra aynı yöntemle elle ölçüldü; clock_offset_ms bu değerle clock_after'ın ortalamasıdır."
+}

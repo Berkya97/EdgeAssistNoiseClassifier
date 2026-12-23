@@ -1,0 +1,12 @@
+ozgun: 83.38
+saklanan dogrulama olasiliklariyla en buyuk fark: 0.00e+00
+RMS medyan: dogrulama 0.0606 | egitim 0.0513 | telefon (sesli) 0.0026 -> telefon/egitim -25.9 dB
+ozgun duzey                                                    pencere  83.38 | kayit  86.88 | ozgunle ayni karar 100.00
+ozgun duzey, 16 bit                                            pencere  83.31 | kayit  86.88 | ozgunle ayni karar  99.89
+-10 dB, 16 bit                                                 pencere  79.84 | kayit  83.16 | ozgunle ayni karar  89.09
+-20 dB, 16 bit                                                 pencere  71.37 | kayit  73.40 | ozgunle ayni karar  78.21
+-26 dB, 16 bit                                                 pencere  64.71 | kayit  66.55 | ozgunle ayni karar  70.18
+-30 dB, 16 bit                                                 pencere  60.99 | kayit  63.18 | ozgunle ayni karar  65.62
+-26 dB, 16 bit, sunucuda sabit +26 dB kazanc                   pencere  82.93 | kayit  86.30 | ozgunle ayni karar  98.87
+-26 dB, 16 bit, pencere basina RMS esitleme                    pencere  80.79 | kayit  85.83 | ozgunle ayni karar  91.17
+ozgun duzey, pencere basina RMS esitleme                       pencere  81.65 | kayit  86.41 | ozgunle ayni karar  91.63

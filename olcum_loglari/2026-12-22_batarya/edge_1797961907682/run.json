@@ -1,0 +1,311 @@
+{
+  "scenario": "batarya",
+  "mode": "edge",
+  "session_id": 1797961907682,
+  "note": "7.5 batarya, blok 1, sıra 1: Edge; şarjsız, kablosuz adb",
+  "dry_run": false,
+  "device": {
+    "manufacturer": "Xiaomi",
+    "model": "23106RN0DA",
+    "android": "15",
+    "sdk": 35,
+    "cores": 8,
+    "market_name": "Redmi 13C",
+    "soc": "MT6769V/CZ",
+    "build": "AP3A.240905.015.A2",
+    "adb_serial": "<phone-ip>:5555"
+  },
+  "phone_state_after": [
+    "AC powered: false",
+    "USB powered: false",
+    "level: 60",
+    "35",
+    "0"
+  ],
+  "battery_run": true,
+  "phone_power": {
+    "before": {
+      "at_pc_ms": 1797961820808,
+      "powered_by": [],
+      "unplugged": true,
+      "level": 64,
+      "status": 3,
+      "temperature_c": 28.0,
+      "voltage_mv": 3946,
+      "charge_counter_uah": 3189440,
+      "settings": {
+        "screen_brightness": 35,
+        "screen_brightness_mode": 0,
+        "screen_off_timeout": 600000,
+        "wifi_on": 1,
+        "bluetooth_on": 0,
+        "mobile_data": 0,
+        "airplane_mode_on": 0,
+        "low_power": 0
+      }
+    },
+    "after": {
+      "at_pc_ms": 1797963761777,
+      "powered_by": [],
+      "unplugged": true,
+      "level": 60,
+      "status": 3,
+      "temperature_c": 28.0,
+      "voltage_mv": 3917,
+      "charge_counter_uah": 2990100,
+      "settings": {
+        "screen_brightness": 35,
+        "screen_brightness_mode": 0,
+        "screen_off_timeout": 600000,
+        "wifi_on": 1,
+        "bluetooth_on": 0,
+        "mobile_data": 0,
+        "airplane_mode_on": 0,
+        "low_power": 0
+      }
+    },
+    "unplugged_before_and_after": true,
+    "settings_unchanged": true
+  },
+  "phone_screen": {
+    "screen_off_timeout_ms": 600000,
+    "stay_on_while_plugged_in": 15,
+    "power_sources": 0,
+    "stays_on": false,
+    "events": [],
+    "disturbed": {
+      "rows": 7393,
+      "rms_zero_rows": 0,
+      "network_none_rows": 0,
+      "first_s": null,
+      "last_s": null
+    },
+    "disturbed_before_playback_end": false
+  },
+  "audio": {
+    "requested_source": "UNPROCESSED",
+    "sample_rate": 16000,
+    "device_declares_unprocessed_support": false,
+    "framework_record_log": [
+      "12-22 20:51:47:824 rec update riid:20119 uid:10400 session:21761 src:UNPROCESSED not silenced pack:com.edgeassist.noiseclassifier",
+      "12-22 21:22:36:474 rec stop riid:20119 uid:10400 session:21761 src:UNPROCESSED not silenced pack:com.edgeassist.noiseclassifier"
+    ],
+    "framework_preprocess_config": [
+      "<stream type=\"voice_communication\">",
+      "<apply effect=\"aec\"/>",
+      "<apply effect=\"ns\"/>",
+      "<apply effect=\"agc\"/>"
+    ],
+    "app_attached_effects": "yok (uygulama NoiseSuppressor / AutomaticGainControl / AcousticEchoCanceler eklemiyor)"
+  },
+  "calibration": false,
+  "speaker": null,
+  "playback_device": "Hoparlörler (2- Realtek(R) Audio)",
+  "playback_processing": {
+    "read_at": "2026-12-22 20:50:20",
+    "method": "kayıt defteri (MMDevices FxProperties, Dolby), WinRT (varsayılan çıkış, uzamsal ses), Get-AppxPackage, Get-Service; salt okunur",
+    "packages": [
+      "RealtekSemiconductorCorp.RealtekAudioControl 1.52.363.0",
+      "DolbyLaboratories.DolbyDigitalPlusDecoderOEM 1.2.591.0",
+      "DolbyLaboratories.DolbyAccess 3.27.14810.0"
+    ],
+    "services": [
+      "DolbyDAXAPI: Running",
+      "IgoAudioService: Running",
+      "RtkAudioUniversalService: Running"
+    ],
+    "spatial_sound": {
+      "supported": true,
+      "active_format": "{00000000-0000-0000-0000-000000000000}",
+      "state": "kapalı"
+    },
+    "endpoint": {
+      "id": "{9dd0d66d-8851-486b-8199-7368e6a29118}",
+      "name": "Hoparlörler",
+      "device": "Realtek(R) Audio"
+    },
+    "windows_enhancements": {
+      "state": "açık (aygıt varsayılanı)",
+      "disable_sysfx_flag": null,
+      "apo_chain": [
+        {
+          "stage": "akış, bileşik (SFX)",
+          "clsid": "{0EBD8505-17BB-4AE7-AD76-E86F99A425E9}",
+          "name": "DolbyAPO WRAPPER",
+          "dll": "DolbyDax3Apo.dll"
+        },
+        {
+          "stage": "akış, bileşik (SFX)",
+          "clsid": "{FC6D7D4E-5D4B-4CF6-AC04-7A585769B45F}",
+          "name": "intelliGo SFX2",
+          "dll": "IGOAPO2.dll"
+        },
+        {
+          "stage": "kip, bileşik (MFX)",
+          "clsid": "{FD278210-3175-4909-B46A-DF2CA8C20D46}",
+          "name": "intelliGo MFX2 for Render",
+          "dll": "IGOAPO2.dll"
+        },
+        {
+          "stage": "uç nokta, bileşik (EFX)",
+          "clsid": "{0EBD8507-17BB-4AE7-AD76-E86F99A425E9}",
+          "name": "DolbyAPO WRAPPER",
+          "dll": "DolbyDax3Apo.dll"
+        },
+        {
+          "stage": "uç nokta, bileşik (EFX)",
+          "clsid": "{90705486-CFCC-4D2F-9671-B62846279A2C}",
+          "name": "RtkAPOEFX2 Class",
+          "dll": "RltkAPOU642.dll"
+        },
+        {
+          "stage": "yük boşaltmalı akış, bileşik (SFX)",
+          "clsid": "{0EBD8511-17BB-4AE7-AD76-E86F99A425E9}",
+          "name": "DolbyAPO WRAPPER",
+          "dll": "DolbyDax3Apo.dll"
+        }
+      ],
+      "fx_properties_last_write": "2026-12-22 20:40:47",
+      "fx_properties_sha256": "6d1e62a9d5e56c0cd53a612e1b28b8826d5fd23bd390ce1a3eb9034a087245e8",
+      "fx_property_count": 164,
+      "volatile_values": {
+        "{00123682-6AD4-4737-98CC-6092E12453CC},0": "3"
+      },
+      "fingerprint_excludes": [
+        "{00123682-6ad4-4737-98cc-6092e12453cc},0"
+      ]
+    },
+    "dolby": {
+      "installed": true,
+      "enabled": 1,
+      "runtime_xml_modified": "2026-12-22 19:09:45",
+      "runtime_xml_sha256": "f2aceb476ff8b65062dd981e2dcc2a0f22ada259576a2e7c11b92b2c79ecc286",
+      "selected_profile": "game",
+      "personalize_settings": {
+        "volume-leveler-enable": "1",
+        "graphic-equalizer-bands": "2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+        "output-mode-partial-surround-virtualizer-enable": "1"
+      }
+    },
+    "summary": "Windows geliştirmeleri açık (aygıt varsayılanı); zincirde DolbyAPO, RtkAPOEFX2, intelliGo; uzamsal ses kapalı; Dolby etkin, profil game",
+    "unchanged_during_measurement": true,
+    "changed_during_measurement": []
+  },
+  "playback_complete": true,
+  "raw_audio": null,
+  "async_probing": true,
+  "load": {
+    "threads": 0,
+    "duty_percent": 100
+  },
+  "config": {
+    "cloud_path": "raw",
+    "server_url": "http://<server-ip>:8000",
+    "load": {
+      "threads": 0,
+      "duty_percent": 100
+    },
+    "rules": [
+      {
+        "signal": "rtt_ms",
+        "when": "above",
+        "threshold": 150.0,
+        "route": "edge"
+      },
+      {
+        "signal": "battery_percent",
+        "when": "below",
+        "threshold": 25.0,
+        "route": "edge"
+      },
+      {
+        "signal": "cpu_pressure_percent",
+        "when": "above",
+        "threshold": 80.0,
+        "route": "cloud"
+      }
+    ],
+    "default_route": "cloud"
+  },
+  "rules_id": "c7e9a0a8",
+  "phone_model_sha256": "b7a96b36fb9d7c6e5d737a34304960029e87c20e4dc0d7fbc6cdb08898021313",
+  "server": {
+    "mel_model": {
+      "endpoint": "/predict",
+      "file": "model.tflite",
+      "sha256": "b7a96b36fb9d7c6e5d737a34304960029e87c20e4dc0d7fbc6cdb08898021313",
+      "threads": 4
+    },
+    "raw_model": {
+      "endpoint": "/predict_raw",
+      "name": "cnn14_ince_ayar_fold10",
+      "sha256": "2a26b228de222b96a5a27be1e63149f89b107e5febdf6cbba1fc55ce91072d37",
+      "threads": 4,
+      "target_rms": 0.051255,
+      "rms_floor": 0.0003
+    },
+    "raw_model_error": null,
+    "sim": {
+      "delay_ms": 0.0,
+      "jitter_ms": 0.0
+    },
+    "inline_inference": false,
+    "server_time": 1797961821.3789113
+  },
+  "server_url": "http://<server-ip>:8000",
+  "delay_plan": {
+    "levels_ms": "",
+    "hold_s": 12.0,
+    "rest_s": 4.5,
+    "reps": 3,
+    "seed": 1,
+    "order_ms": []
+  },
+  "net_profile": null,
+  "load_plan": null,
+  "load_steps": null,
+  "load_complete": null,
+  "phone_config": {
+    "written_for_this_run": false,
+    "restored": false,
+    "sha256_before": "277f5d3f02b7b0eca3d86b1fc0c07e66c0545bdafda7a390aa076b8db86f350d",
+    "sha256_after": "277f5d3f02b7b0eca3d86b1fc0c07e66c0545bdafda7a390aa076b8db86f350d"
+  },
+  "program": "program_20261222_205150.csv",
+  "program_info": {
+    "position": "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+    "volume": {
+      "percent": 70,
+      "db": -5.31,
+      "muted": false
+    },
+    "seed": 1,
+    "fold": 10,
+    "per_class": 10,
+    "repeat": 4,
+    "audio_sha256": "06dbcd41b82a4a67cff2c70d0c5ee3879cd87df5279ea59de4e0e37a6d3117ab",
+    "clock_offset_ms": 47.45
+  },
+  "phone_rows": 7393,
+  "server_rows": 0,
+  "command": [
+    "--scenario",
+    "batarya",
+    "--mode",
+    "edge",
+    "--battery",
+    "--repeat",
+    "4",
+    "--ignore-screen-timeout",
+    "--volume",
+    "70",
+    "--position",
+    "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+    "--serial",
+    "<phone-ip>:5555",
+    "--note",
+    "7.5 batarya, blok 1, sıra 1: Edge; şarjsız, kablosuz adb"
+  ],
+  "git_commit": "15702f6",
+  "git_dirty": true
+}

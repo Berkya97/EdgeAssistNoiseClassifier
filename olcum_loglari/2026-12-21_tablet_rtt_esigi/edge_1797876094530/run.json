@@ -1,0 +1,297 @@
+{
+  "scenario": "tablet_rtt_esigi",
+  "mode": "edge",
+  "session_id": 1797876094530,
+  "note": "7.4 ikinci cihaz (Galaxy Tab S6 Lite): RTT eşiği, Edge; 7.1 ile aynı komut",
+  "dry_run": false,
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-P610",
+    "android": "13",
+    "sdk": 33,
+    "cores": 8,
+    "market_name": "",
+    "soc": "Exynos 9611",
+    "build": "TP1A.220624.014",
+    "adb_serial": "<tablet-serial>"
+  },
+  "phone_state_after": [
+    "AC powered: false",
+    "USB powered: true",
+    "level: 65",
+    "218",
+    "0"
+  ],
+  "phone_screen": {
+    "screen_off_timeout_ms": 300000,
+    "stay_on_while_plugged_in": 7,
+    "power_sources": 1,
+    "stays_on": true,
+    "events": [],
+    "disturbed": {
+      "rows": 1905,
+      "rms_zero_rows": 0,
+      "network_none_rows": 0,
+      "first_s": null,
+      "last_s": null
+    },
+    "disturbed_before_playback_end": false
+  },
+  "audio": {
+    "requested_source": "UNPROCESSED",
+    "sample_rate": 16000,
+    "device_declares_unprocessed_support": false,
+    "framework_record_log": [
+      "12-21 20:53:59:788 rec stop riid:1391 uid:10214 session:1497 src:UNPROCESSED not silenced pack:com.edgeassist.noiseclassifier",
+      "12-21 20:51:46:881 rec update riid:1391 uid:10214 session:1497 src:UNPROCESSED not silenced pack:com.edgeassist.noiseclassifier"
+    ],
+    "framework_preprocess_config": [],
+    "app_attached_effects": "yok (uygulama NoiseSuppressor / AutomaticGainControl / AcousticEchoCanceler eklemiyor)"
+  },
+  "calibration": false,
+  "speaker": null,
+  "playback_device": "Hoparlörler (2- Realtek(R) Audio)",
+  "playback_processing": {
+    "read_at": "2026-12-21 21:00:42",
+    "method": "kayıt defteri (MMDevices FxProperties, Dolby), WinRT (varsayılan çıkış, uzamsal ses), Get-AppxPackage, Get-Service; salt okunur",
+    "packages": [
+      "RealtekSemiconductorCorp.RealtekAudioControl 1.52.363.0",
+      "DolbyLaboratories.DolbyDigitalPlusDecoderOEM 1.2.591.0",
+      "DolbyLaboratories.DolbyAccess 3.27.12250.0"
+    ],
+    "services": [
+      "DolbyDAXAPI: Running",
+      "IgoAudioService: Running",
+      "RtkAudioUniversalService: Running"
+    ],
+    "spatial_sound": {
+      "supported": true,
+      "active_format": "{00000000-0000-0000-0000-000000000000}",
+      "state": "kapalı"
+    },
+    "endpoint": {
+      "id": "{9dd0d66d-8851-486b-8199-7368e6a29118}",
+      "name": "Hoparlörler",
+      "device": "Realtek(R) Audio"
+    },
+    "windows_enhancements": {
+      "state": "açık (aygıt varsayılanı)",
+      "disable_sysfx_flag": null,
+      "apo_chain": [
+        {
+          "stage": "akış, bileşik (SFX)",
+          "clsid": "{0EBD8505-17BB-4AE7-AD76-E86F99A425E9}",
+          "name": "DolbyAPO WRAPPER",
+          "dll": "DolbyDax3Apo.dll"
+        },
+        {
+          "stage": "akış, bileşik (SFX)",
+          "clsid": "{FC6D7D4E-5D4B-4CF6-AC04-7A585769B45F}",
+          "name": "intelliGo SFX2",
+          "dll": "IGOAPO2.dll"
+        },
+        {
+          "stage": "kip, bileşik (MFX)",
+          "clsid": "{FD278210-3175-4909-B46A-DF2CA8C20D46}",
+          "name": "intelliGo MFX2 for Render",
+          "dll": "IGOAPO2.dll"
+        },
+        {
+          "stage": "uç nokta, bileşik (EFX)",
+          "clsid": "{0EBD8507-17BB-4AE7-AD76-E86F99A425E9}",
+          "name": "DolbyAPO WRAPPER",
+          "dll": "DolbyDax3Apo.dll"
+        },
+        {
+          "stage": "uç nokta, bileşik (EFX)",
+          "clsid": "{90705486-CFCC-4D2F-9671-B62846279A2C}",
+          "name": "RtkAPOEFX2 Class",
+          "dll": "RltkAPOU642.dll"
+        },
+        {
+          "stage": "yük boşaltmalı akış, bileşik (SFX)",
+          "clsid": "{0EBD8511-17BB-4AE7-AD76-E86F99A425E9}",
+          "name": "DolbyAPO WRAPPER",
+          "dll": "DolbyDax3Apo.dll"
+        }
+      ],
+      "fx_properties_last_write": "2026-12-21 21:00:07",
+      "fx_properties_sha256": "6d1e62a9d5e56c0cd53a612e1b28b8826d5fd23bd390ce1a3eb9034a087245e8",
+      "fx_property_count": 164,
+      "volatile_values": {
+        "{00123682-6AD4-4737-98CC-6092E12453CC},0": "0"
+      },
+      "fingerprint_excludes": [
+        "{00123682-6ad4-4737-98cc-6092e12453cc},0"
+      ]
+    },
+    "dolby": {
+      "installed": true,
+      "enabled": 1,
+      "runtime_xml_modified": "2026-12-21 18:34:04",
+      "runtime_xml_sha256": "f2aceb476ff8b65062dd981e2dcc2a0f22ada259576a2e7c11b92b2c79ecc286",
+      "selected_profile": "game",
+      "personalize_settings": {
+        "volume-leveler-enable": "1",
+        "graphic-equalizer-bands": "2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+        "output-mode-partial-surround-virtualizer-enable": "1"
+      }
+    },
+    "summary": "Windows geliştirmeleri açık (aygıt varsayılanı); zincirde DolbyAPO, RtkAPOEFX2, intelliGo; uzamsal ses kapalı; Dolby etkin, profil game",
+    "unchanged_during_measurement": true,
+    "changed_during_measurement": []
+  },
+  "playback_complete": true,
+  "raw_audio": null,
+  "async_probing": true,
+  "load": {
+    "threads": 0,
+    "duty_percent": 100
+  },
+  "config": {
+    "cloud_path": "raw",
+    "server_url": "http://<server-ip>:8000",
+    "load": {
+      "threads": 0,
+      "duty_percent": 100
+    },
+    "rules": [
+      {
+        "signal": "rtt_ms",
+        "when": "above",
+        "threshold": 150.0,
+        "route": "edge"
+      },
+      {
+        "signal": "battery_percent",
+        "when": "below",
+        "threshold": 25.0,
+        "route": "edge"
+      },
+      {
+        "signal": "cpu_pressure_percent",
+        "when": "above",
+        "threshold": 80.0,
+        "route": "cloud"
+      }
+    ],
+    "default_route": "cloud"
+  },
+  "rules_id": "c7e9a0a8",
+  "phone_model_sha256": "b7a96b36fb9d7c6e5d737a34304960029e87c20e4dc0d7fbc6cdb08898021313",
+  "server": {
+    "mel_model": {
+      "endpoint": "/predict",
+      "file": "model.tflite",
+      "sha256": "b7a96b36fb9d7c6e5d737a34304960029e87c20e4dc0d7fbc6cdb08898021313",
+      "threads": 4
+    },
+    "raw_model": {
+      "endpoint": "/predict_raw",
+      "name": "cnn14_ince_ayar_fold10",
+      "sha256": "2a26b228de222b96a5a27be1e63149f89b107e5febdf6cbba1fc55ce91072d37",
+      "threads": 4,
+      "target_rms": 0.051255,
+      "rms_floor": 0.0003
+    },
+    "raw_model_error": null,
+    "sim": {
+      "delay_ms": 0.0,
+      "jitter_ms": 0.0
+    },
+    "inline_inference": false,
+    "server_time": 1797876042.5013738
+  },
+  "server_url": "http://<server-ip>:8000",
+  "delay_plan": {
+    "levels_ms": "0,25,50,75,100,150,200,300,400",
+    "hold_s": 12.0,
+    "rest_s": 4.5,
+    "reps": 3,
+    "seed": 1,
+    "order_ms": [
+      300.0,
+      0.0,
+      25.0,
+      100.0,
+      50.0,
+      150.0,
+      400.0,
+      200.0,
+      75.0,
+      25.0,
+      300.0,
+      200.0,
+      0.0,
+      50.0,
+      75.0,
+      100.0,
+      150.0,
+      400.0,
+      25.0,
+      75.0,
+      200.0,
+      0.0,
+      300.0,
+      100.0,
+      150.0,
+      400.0,
+      50.0
+    ]
+  },
+  "net_profile": null,
+  "load_plan": null,
+  "load_steps": null,
+  "load_complete": null,
+  "phone_config": {
+    "written_for_this_run": false,
+    "restored": false,
+    "sha256_before": "277f5d3f02b7b0eca3d86b1fc0c07e66c0545bdafda7a390aa076b8db86f350d",
+    "sha256_after": "277f5d3f02b7b0eca3d86b1fc0c07e66c0545bdafda7a390aa076b8db86f350d"
+  },
+  "program": "program_20261221_210137.csv",
+  "program_info": {
+    "position": "laptopun sol yanında, kenarından 2 cm, ekran yukarı; tablet, uzun kenarı laptopun kenarına paralel",
+    "volume": {
+      "percent": 70,
+      "db": -5.31,
+      "muted": false
+    },
+    "seed": 1,
+    "fold": 10,
+    "per_class": 10,
+    "repeat": 1,
+    "audio_sha256": "1a14d4a0f4787bb0cd896178fcd49793917075747193e179add0a83fcea8d150",
+    "clock_offset_ms": 459.76
+  },
+  "phone_rows": 1905,
+  "server_rows": 0,
+  "command": [
+    "--scenario",
+    "tablet_rtt_esigi",
+    "--mode",
+    "edge",
+    "--volume",
+    "70",
+    "--position",
+    "laptopun sol yanında, kenarından 2 cm, ekran yukarı; tablet, uzun kenarı laptopun kenarına paralel",
+    "--per-class",
+    "10",
+    "--seed",
+    "1",
+    "--delays",
+    "0,25,50,75,100,150,200,300,400",
+    "--hold",
+    "12",
+    "--rest",
+    "4.5",
+    "--reps",
+    "3",
+    "--serial",
+    "<tablet-serial>",
+    "--note",
+    "7.4 ikinci cihaz (Galaxy Tab S6 Lite): RTT eşiği, Edge; 7.1 ile aynı komut"
+  ],
+  "git_commit": "15702f6",
+  "git_dirty": true
+}

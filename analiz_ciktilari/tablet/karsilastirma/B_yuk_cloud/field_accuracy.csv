@@ -1,0 +1,12 @@
+session,mode,program,label,clips,clip_acc,clip_acc_ci_low,clip_acc_ci_high,clips_without_decision,clip_acc_decided,windows_in_clips,windows_silent,windows_inferred,window_acc_raw,window_acc_final,window_unknown_share
+S01,cloud,program_20261221_212904,air_conditioner,10,0.0,0.0,0.278,0,0.0,134,0,134,0.0,0.0,0.037
+S01,cloud,program_20261221_212904,car_horn,10,0.5,0.237,0.763,0,0.5,49,0,49,0.49,0.531,0.061
+S01,cloud,program_20261221_212904,children_playing,10,0.8,0.49,0.943,0,0.8,131,1,130,0.754,0.746,0.054
+S01,cloud,program_20261221_212904,dog_bark,10,0.8,0.49,0.943,0,0.8,73,0,73,0.712,0.685,0.027
+S01,cloud,program_20261221_212904,drilling,10,1.0,0.722,1.0,0,1.0,98,0,98,1.0,1.0,0.0
+S01,cloud,program_20261221_212904,engine_idling,10,0.1,0.018,0.404,0,0.1,121,0,121,0.041,0.025,0.14
+S01,cloud,program_20261221_212904,gun_shot,10,0.4,0.168,0.687,0,0.4,28,6,22,0.545,0.409,0.136
+S01,cloud,program_20261221_212904,jackhammer,10,0.9,0.596,0.982,0,0.9,111,0,111,0.82,0.82,0.045
+S01,cloud,program_20261221_212904,siren,10,0.4,0.168,0.687,0,0.4,106,6,100,0.52,0.45,0.1
+S01,cloud,program_20261221_212904,street_music,10,0.5,0.237,0.763,0,0.5,134,0,134,0.463,0.418,0.127
+S01,cloud,program_20261221_212904,ALL,100,0.54,0.443,0.634,0,0.54,985,13,972,0.508,0.489,0.071

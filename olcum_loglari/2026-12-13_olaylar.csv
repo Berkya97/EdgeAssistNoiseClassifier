@@ -1,0 +1,10 @@
+timestamp_ms,event,value,note
+1797154820737,scenario_start,,ilk senaryo: normal faz basladi
+1797154880830,netem_delay_ms,200,
+1797154910848,netem_delay_ms,0,
+1797154932079,server_stop,,sunucu sureci durduruldu
+1797154979347,server_up,,bilgisayardan ilk basarili /ping; sunucu en cok 2.5 sn once hazir olmus olabilir
+1797155401147,scenario_start,,tekrar: normal faz basladi
+1797155421246,netem_delay_ms,200,
+1797155451361,netem_delay_ms,0,
+1797155471491,scenario_end,,

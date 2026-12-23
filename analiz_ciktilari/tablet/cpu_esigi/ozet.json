@@ -1,0 +1,52 @@
+{
+  "settle_s": 4.0,
+  "bootstrap": 4000,
+  "runs": [
+    {
+      "run": "edge",
+      "folder": "olcum_loglari/2026-12-21_tablet_cpu_esigi/edge_1797877188337",
+      "session_id": 1797877188337,
+      "rows": 1917,
+      "duration_s": 479.0,
+      "expected_windows": 1917,
+      "lost_windows": 0,
+      "queue_max_ms": 5501.64,
+      "transition_late_ms_max": 162,
+      "temp_start_c": 25.8,
+      "temp_end_c": 26.3,
+      "temp_max_c": 26.3,
+      "cloud_fallback_rows": 0,
+      "fold": 10,
+      "levels": "0,1,2,4,6,8,12,16,32",
+      "hold_s": 12.0,
+      "rest_s": 4.5,
+      "order_mode": "random",
+      "steps_total": 27,
+      "steps_used": 27,
+      "steps_disturbed": []
+    },
+    {
+      "run": "cloud_raw",
+      "folder": "olcum_loglari/2026-12-21_tablet_cpu_esigi/cloud_1797877741065",
+      "session_id": 1797877741065,
+      "rows": 1918,
+      "duration_s": 479.2,
+      "expected_windows": 1917,
+      "lost_windows": 0,
+      "queue_max_ms": 634.41,
+      "transition_late_ms_max": 94,
+      "temp_start_c": 26.2,
+      "temp_end_c": 27.1,
+      "temp_max_c": 27.1,
+      "cloud_fallback_rows": 0,
+      "fold": 10,
+      "levels": "0,1,2,4,6,8,12,16,32",
+      "hold_s": 12.0,
+      "rest_s": 4.5,
+      "order_mode": "random",
+      "steps_total": 27,
+      "steps_used": 27,
+      "steps_disturbed": []
+    }
+  ]
+}

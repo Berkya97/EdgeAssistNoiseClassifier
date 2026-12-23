@@ -1,0 +1,2 @@
+session,mode,program,paths,clock_offset_ms,align_lag_ms,align_corr,align_used_ms,clips_in_program,clips_recorded,clips_without_window,ref_start_db,ref_end_db,quiet_db_median,queue_ms_p95,volume_percent,position,underflows
+S01,edge,program_20261220_120654,edge,-63.73,80.0,0.934,80.0,100,100,0,-41.13,-39.998,-84.208,49.888,70,"laptopun sol yanında, kenarından 2 cm, ekran yukarı",0

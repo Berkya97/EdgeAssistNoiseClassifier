@@ -1,0 +1,25 @@
+{
+  "settle_s": 4.0,
+  "runs": [
+    {
+      "run": "edge",
+      "folder": "olcum_loglari\\2026-12-19_cpu_esigi_on_deneme\\edge_1797700727726",
+      "session_id": 1797700727726,
+      "rows": 1037,
+      "duration_s": 258.7,
+      "expected_windows": 1035,
+      "lost_windows": 0,
+      "queue_max_ms": 8395.83,
+      "transition_late_ms_max": 131,
+      "temp_start_c": 25.0,
+      "temp_end_c": 27.0,
+      "temp_max_c": 27.0,
+      "cloud_fallback_rows": 0,
+      "fold": 9,
+      "levels": "0,2,4,6,7,8,9,10,12,16,24,32,48,64",
+      "hold_s": 10.0,
+      "rest_s": 4.0,
+      "order_mode": "given"
+    }
+  ]
+}

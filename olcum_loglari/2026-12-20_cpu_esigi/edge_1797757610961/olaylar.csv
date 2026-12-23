@@ -1,0 +1,3 @@
+timestamp_ms,event,value,note
+1797757540518,netem_delay_ms,0,başlangıç
+1797758086023,netem_delay_ms,0,bitiş

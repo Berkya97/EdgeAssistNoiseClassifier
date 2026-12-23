@@ -1,0 +1,4 @@
+session,mode,path,n,total_ms_mean,total_ms_median,total_ms_p95,total_ms_std,total_ms_min,total_ms_max,mel_ms_mean,mel_ms_median,inference_ms_mean,inference_ms_median,network_ms_mean,network_ms_median,other_ms_mean,other_ms_median,inference_source,requests,bytes_sent_mean,bytes_received_mean,bytes_sent_total,bytes_received_total
+S01,edge,edge,1613,46.204,41.0,82.0,14.285,38,149,34.908,31.0,3.797,3.0,0.0,0.0,7.5,7.0,cihaz,0,0.0,0.0,0,0
+ALL,edge,edge,1613,46.204,41.0,82.0,14.285,38,149,34.908,31.0,3.797,3.0,0.0,0.0,7.5,7.0,cihaz,0,0.0,0.0,0,0
+ALL,*,edge,1613,46.204,41.0,82.0,14.285,38,149,34.908,31.0,3.797,3.0,0.0,0.0,7.5,7.0,cihaz,0,0.0,0.0,0,0

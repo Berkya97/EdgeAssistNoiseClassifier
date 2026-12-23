@@ -1,0 +1,4 @@
+scenario,arm,source_kinds,minutes,n,n_inferred,latency_med,latency_p95,age_med,age_p95,age_max,late_share,cloud_share,cloud_failed,stall_s,switches,rtt_med,rtt_min,rtt_max,decision_ms_med,decision_ms_p95,decision_ms_max,unprocessed_s,switches_per_min,clip_acc,acc_ci_low,acc_ci_high,acc_kind
+iyi_ag,edge,olaysiz,7.590821667480469,1821,1532,33.0,44.0,35.05,45.7445,68.11,0.0,0.0,0,0.0,0,,,,,,,0.19930004882812113,0.0,0.4,0.3094012857712627,0.4979974139825366,olaysiz
+iyi_ag,cloud,olaysiz,7.590821663411458,1750,1450,291.0,329.0999999999999,13474.275000000001,17732.84,19809.57,1.0,1.0,0,0.0,0,,,,,,,8.699299804687513,0.0,0.5612244897959183,0.4625100203245001,0.6553201848966065,olaysiz
+iyi_ag,adaptive,olaysiz,7.590821667480469,1821,1497,34.0,46.0,36.27,48.014,126.91,0.0,0.0,0,0.0,0,185.0,155.0,274.0,0.037,0.063,0.292,0.19930004882812113,0.0,0.46,0.3656080823843,0.5573513975172197,olaysiz

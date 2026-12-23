@@ -1,0 +1,59 @@
+{
+  "tarih": "2026-12-16 18:47:09",
+  "info": {
+    "mel_model": {
+      "endpoint": "/predict",
+      "file": "model.tflite",
+      "sha256": "b7a96b36fb9d7c6e5d737a34304960029e87c20e4dc0d7fbc6cdb08898021313",
+      "threads": 4
+    },
+    "raw_model": {
+      "endpoint": "/predict_raw",
+      "name": "cnn14_ince_ayar_fold10",
+      "sha256": "2a26b228de222b96a5a27be1e63149f89b107e5febdf6cbba1fc55ce91072d37",
+      "threads": 4,
+      "target_rms": 0.051255,
+      "rms_floor": 0.0003
+    },
+    "raw_model_error": null,
+    "sim": {
+      "delay_ms": 0.0,
+      "jitter_ms": 0.0
+    },
+    "inline_inference": false,
+    "server_time": 1797436040.7738798
+  },
+  "fold10_windows": 5314,
+  "http_seconds": 153.4,
+  "pcm_checks": {
+    "ok": 5314
+  },
+  "bozuk_crc": "crc32",
+  "ters_bayt_sirasi": "crc32+min+max+rms",
+  "dogrudan_cagri": {
+    "max_abs_diff": 0.0,
+    "birebir_ayni_pencere": 5314,
+    "ayni_karar": 5314
+  },
+  "saklanan_olasiliklar": {
+    "ayni_karar": 5314,
+    "oran": 1.0,
+    "fark_medyan": 0.0001224428415298462,
+    "fark_p99": 0.0026265186071395864,
+    "fark_max": 0.016190707683563232
+  },
+  "eski_uc_nokta": {
+    "pencere": 500,
+    "ayni_karar": 500,
+    "max_abs_diff": 0.0
+  },
+  "sonuc": {
+    "yanlis_boyut_400": true,
+    "ses_ozeti_hepsi_ok": true,
+    "olasilik_toplami_1": true,
+    "bozuk_ses_yakalandi": true,
+    "dogrudan_cagri_birebir": true,
+    "saklanan_ayni_karar_en_az_99.8": true,
+    "eski_uc_nokta_birebir": true
+  }
+}

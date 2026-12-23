@@ -1,0 +1,29 @@
+{
+  "cloud_path": "raw",
+  "server_url": "http://10.0.2.2:8011",
+  "load": {
+    "threads": 0,
+    "duty_percent": 100
+  },
+  "rules": [
+    {
+      "signal": "rtt_ms",
+      "when": "above",
+      "threshold": 150.0,
+      "route": "edge"
+    },
+    {
+      "signal": "battery_percent",
+      "when": "below",
+      "threshold": 25.0,
+      "route": "edge"
+    },
+    {
+      "signal": "cpu_pressure_percent",
+      "when": "above",
+      "threshold": 80.0,
+      "route": "cloud"
+    }
+  ],
+  "default_route": "cloud"
+}

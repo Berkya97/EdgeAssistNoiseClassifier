@@ -1,0 +1,35 @@
+{
+  "type": "TV",
+  "connection": "HDMI",
+  "windows_device": "Beyond TV (NVIDIA High Definition Audio)",
+  "windows_device_edid": {
+    "manufacturer_code": "TCL",
+    "name": "Beyond TV",
+    "product_code": "9653"
+  },
+  "windows_volume": 100,
+  "brand": "iFFALCON",
+  "model": "50U95A",
+  "tv_volume": 30,
+  "settings": {
+    "sound_mode": "Standart",
+    "auto_volume": "kapalı",
+    "virtual_surround": "kapalı",
+    "bass_boost": "kapalı",
+    "dialog_enhancement": "kapalı",
+    "equalizer": "düz",
+    "dolby_atmos": "kapalı"
+  },
+  "settings_source": "Berkay'ın 19 Aralık 2026'daki bildirimi (TV menüsü)",
+  "channels": "iki kanala aynı (tek kanallı) sinyal; Windows ön sol/sağa eşler",
+  "notes": "Yalnızca 19 Aralık 2026 kalibrasyonunda kullanıldı (TV sesi 30, telefon ortanın önünde 50 cm). Saha ölçümleri TV ile yinelenmedi; bkz. olcum_loglari/SONUCLAR.md, 'TV (HDMI) ile kalibrasyon'.",
+  "product_name": "iFFALCON 50U95A 50 İnç Smart TV 4K QD-Mini LED Yüksek Parlaklık HDR 10+ Gaming Google TV, 144Hz Doğal Yenileme Hızı, ONKYO 2.1 Hi-Fi, Dolby Vision Atmos, MEMC, AI Modu, Game Master (2026 Modeli)",
+  "product_name_source": "Berkay, 19 Aralık 2026 (sohbet)",
+  "speaker_system": "TV'nin kendi hoparlörleri; ürün adına göre ONKYO 2.1",
+  "tv_volume_note": "19 Aralık 2026 kalibrasyonundaki değer; ölçümler için sabitlenmiş bir değer değildir",
+  "windows_settings": {
+    "audio_enhancements": "kapalı",
+    "spatial_sound": "kapalı",
+    "source": "Berkay, 19 Aralık 2026 (Ayarlar > Sistem > Ses)"
+  }
+}

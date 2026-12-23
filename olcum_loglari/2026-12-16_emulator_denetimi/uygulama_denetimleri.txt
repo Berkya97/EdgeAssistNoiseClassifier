@@ -1,0 +1,45 @@
+﻿
+== kurallar
+  ok   varsayılan kurallar önceki sürümle aynı (175 durum)
+  ok   sıra ve eşik değişince karar değişiyor
+  ok   listede olmayan kural uygulanmıyor
+  ok   kimlik kurallara bağlı (c7e9a0a8)
+== ayar dosyası
+  ok   yaz-oku aynı
+  ok   geçersiz dosya reddediliyor: bozuk JSON
+  ok   geçersiz dosya reddediliyor: yanlış yazılmış alan
+  ok   geçersiz dosya reddediliyor: bilinmeyen yol
+  ok   geçersiz dosya reddediliyor: ters koşul
+  ok   geçersiz dosya reddediliyor: sınır dışı yük
+  ok   geçersiz dosya reddediliyor: tam sayı olmayan yük
+  ok   geçersiz dosya reddediliyor: yinelenen kural
+  ok   geçersiz dosya reddediliyor: eksik varsayılan yol
+== CPU baskısı örneklemesi
+  ok   60 sn'de yaklaşık 60 örnek (60)
+  ok   baskı = 1 - CPU/duvar
+  ok   son 4 örnek
+  ok   eski örnekler 4 örnekte siliniyor
+  ok   sıfırlama
+== bayt sırası
+  ok   little-endian PCM16
+== boru hattı
+  ok   kapı EDGE: RMS 0,000275 eleniyor, kısa darbe geçiyor (darbe RMS=0.013647876)
+  ok   kapı CLOUD: RMS 0,000275 eleniyor, kısa darbe geçiyor (darbe RMS=0.013647876)
+  ok   kapı ADAPTIVE: RMS 0,000275 eleniyor, kısa darbe geçiyor (darbe RMS=0.013647876)
+  ok   düşüş (RAW): cihazda çıkarım, edge ile aynı olasılıklar (kayıp 3 ms)
+  ok   düşüş (MEL): cihazda çıkarım, edge ile aynı olasılıklar (kayıp 17 ms)
+  ok   edge yolunda fazladan Mel yok
+  ok   /info
+  ok   /ping
+  ok   ham ses: hepsi sunucuda (79/80 pencere)
+  ok   ham ses: 32 000 bayt gövde
+  ok   ham ses: sunucunun ses denetimi ok
+  ok   ham ses: Mel çıkarılmadı
+  ok   ham ses: on gerçek olasılık
+  ok   ham ses: CPU örneği saniyede bir (20 örnek / 20.0 sn)
+  ok   Mel yolu: cihazla aynı model, aynı karar (80/80, en büyük fark 0.0025619864)
+== yapay yük
+  ok   yük düzeyi süreç CPU'suna yansıyor (boşta 0.0, 2×%50 22.8, 2×%100 50.0, durunca 0.0; çekirdek başına 25.0)
+
+HATA SAYISI: 0
+

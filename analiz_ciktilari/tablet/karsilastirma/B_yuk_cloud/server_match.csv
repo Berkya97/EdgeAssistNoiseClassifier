@@ -1,0 +1,2 @@
+session,phone_cloud_rows,server_rows_in_window,matched,server_inference_ms_median,server_inference_ms_mean,server_handler_ms_median,sim_delay_ms_median,sim_delay_share,phone_network_ms_median,network_minus_server_ms_median,network_minus_server_ms_p95,clock_offset_est_ms,clock_offset_iqr_ms
+S01,1608,1608,1608,22.894,23.549,29.822,0.0,0.0,51.0,20.57,37.243,455.912,5.975

@@ -1,0 +1,2 @@
+session,event,value,note,event_phone_ms,t_rel_s,search_window_s,path_before,rtt_regime_before,ms_to_rtt_regime_change,rtt_regime_after,ms_to_cpu_regime_change,ms_to_path_change,path_after,reason_after,windows_on_old_path,old_path_total_ms_median,old_path_network_ms_median,inferred_windows_in_search,note_auto
+S01,netem_delay_ms,0,bitiş,1797758085959,474.484,3.284,edge,yok,,,,,,,0,,,0,olaydan sonra çıkarım yapılan pencere yok (sessizlik); karar gözlenemedi

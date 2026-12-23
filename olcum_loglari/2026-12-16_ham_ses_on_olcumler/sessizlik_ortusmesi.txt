@@ -1,0 +1,21 @@
+=== UrbanSound8K, 10 kat, tum 1 sn pencereler (16 bit'e yuvarlanmis) ===
+US8K: n=55141 | ikisi de 0 | yalniz RMS 95 | yalniz Mel 390 | hicbiri 54656
+  air_conditioner   n=  6991 RMS<esik    0 | yalniz Mel    0
+  car_horn          n=  1869 RMS<esik    0 | yalniz Mel   44
+  children_playing  n=  6941 RMS<esik    1 | yalniz Mel    0
+  dog_bark          n=  5507 RMS<esik   33 | yalniz Mel  236
+  drilling          n=  6204 RMS<esik    0 | yalniz Mel    0
+  engine_idling     n=  6893 RMS<esik    0 | yalniz Mel    0
+  gun_shot          n=  1060 RMS<esik   17 | yalniz Mel   69
+  jackhammer        n=  6319 RMS<esik    0 | yalniz Mel    0
+  siren             n=  6357 RMS<esik   43 | yalniz Mel   39
+  street_music      n=  7000 RMS<esik    1 | yalniz Mel    2
+yalniz Mel: RMS medyan 0.0704 [min 0.00038 max 0.4444] | sifir ornek orani medyan 0.07
+yalniz RMS: Mel medyan -32.7 | RMS medyan 0.000232 | tumu sifir pencere 1
+RMS yuzdelikleri (5/25/50/75/95): [0.0059, 0.02384, 0.05225, 0.09438, 0.20224]
+Mel ort. yuzdelikleri (0.1/1/5/50/95): [-70.9, -63.2, -50.9, -30.1, -16.0]
+=== Telefon, 15 Aralik logcat ===
+pencere 817 | Mel degeri eslesen 817 | kapinin eledigi 327
+telefon: n=817 | ikisi de 0 | yalniz RMS 327 | yalniz Mel 0 | hicbiri 490
+sesli pencereler RMS (5/25/50/75/95): [0.0006, 0.00184, 0.0026, 0.00327, 0.00504] | en buyuk |PCM| medyan 439.0
+sessiz pencereler RMS (5/50/95): [5.5e-05, 7.7e-05, 0.000145] | Mel ort. araligi -59.4403 -11.8

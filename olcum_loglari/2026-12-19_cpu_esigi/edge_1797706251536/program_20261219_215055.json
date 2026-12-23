@@ -1,0 +1,98 @@
+{
+  "program": "program_20261219_215055.csv",
+  "position": "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+  "volume": {
+    "percent": 70,
+    "db": -5.33,
+    "muted": false
+  },
+  "volume_after": {
+    "percent": 70,
+    "db": -5.33,
+    "muted": false
+  },
+  "note": "cpu_esigi / edge",
+  "silent_test": false,
+  "calibration": false,
+  "speaker": null,
+  "seed": 1,
+  "fold": 10,
+  "per_class": 10,
+  "repeat": 1,
+  "gap_s": 1.5,
+  "gain_db": -3.0,
+  "clips_planned": 100,
+  "clips_played": 100,
+  "sources_per_class": {
+    "air_conditioner": 6,
+    "car_horn": 10,
+    "children_playing": 10,
+    "dog_bark": 10,
+    "drilling": 10,
+    "engine_idling": 9,
+    "gun_shot": 10,
+    "jackhammer": 4,
+    "siren": 7,
+    "street_music": 10
+  },
+  "audio_sha256": "1a14d4a0f4787bb0cd896178fcd49793917075747193e179add0a83fcea8d150",
+  "clipped_samples": 0,
+  "phone_run_file": "run_1797706251536.json",
+  "clock_offset_ms": -224.49,
+  "clock_before": {
+    "offset_ms": -223.3,
+    "max_error_ms": 0.83,
+    "n": 50,
+    "median_of_best_10_ms": -223.23,
+    "at_pc_ms": 1797706214064
+  },
+  "clock_after": {
+    "offset_ms": -225.68,
+    "max_error_ms": 0.78,
+    "n": 50,
+    "median_of_best_10_ms": -225.7,
+    "at_pc_ms": 1797706727175
+  },
+  "clock_after_error": null,
+  "playback": {
+    "start_ms": 1797706256427.8875,
+    "ms_per_sample": 0.02083336,
+    "played": 22533565,
+    "planned": 22533565,
+    "interrupted": false,
+    "ended_early": false,
+    "device": "Hoparlörler (2- Realtek(R) Audio)",
+    "device_channels": 2,
+    "wasapi_auto_convert": false,
+    "stream_latency_s": 0.022,
+    "clock_drift_ppm": 1.1,
+    "timing_residual_ms": {
+      "p50": 1.37,
+      "max": 5.97
+    },
+    "underflows": 0,
+    "underflow_at_samples": []
+  },
+  "computer": "Yavuz",
+  "command": [
+    "--out",
+    "<project>\\olcum_loglari\\2026-12-19_cpu_esigi\\edge_bekliyor_215010",
+    "--volume",
+    "70",
+    "--position",
+    "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+    "--per-class",
+    "10",
+    "--seed",
+    "1",
+    "--repeat",
+    "1",
+    "--fold",
+    "10",
+    "--note",
+    "cpu_esigi / edge",
+    "--serial",
+    "<phone-serial>",
+    "--wait-recording"
+  ]
+}

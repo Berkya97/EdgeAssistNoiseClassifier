@@ -1,0 +1,9 @@
+{
+  "phone_model_sha256": "b7a96b36fb9d7c6e5d737a34304960029e87c20e4dc0d7fbc6cdb08898021313",
+  "edge_max_abs_diff_vs_stored_tflite_probs": 0.0,
+  "cloud_ozgun_max_abs_diff_vs_stored_probs": 0.0004595816135406494,
+  "device": "cuda",
+  "cnn14_target_rms": 0.051255,
+  "windows": 536,
+  "clips": 100
+}

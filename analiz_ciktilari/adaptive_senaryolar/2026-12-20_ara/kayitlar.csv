@@ -1,0 +1,5 @@
+arm,kind,folder,session,fold,async_probing,cloud_path,rules_id,rows,lost_windows,inferred,profile,profile_complete,playback_complete,screen_bad_rows,cloud_failed,queue_max_ms,temp_start_c,temp_max_c,clock_offset_ms,first_segment_logged_late_s
+edge,olaysiz,olcum_loglari/2026-12-20_adaptive_senaryolar/edge_1797762276014,1797762276014,10,True,raw,c7e9a0a8,1900,0,1570,,,True,0,0,7.82,32.0,33.0,-77.64,0.0
+cloud,kotulesen_ag,olcum_loglari/2026-12-20_adaptive_senaryolar/cloud_1797762835472,1797762835472,10,True,raw,c7e9a0a8,1902,0,1557,"0:30,50:15,100:15,125+40:30,200:15,300:30,0:15",True,True,0,0,12390.08,32.0,33.0,-79.03,5.06
+adaptive,kotulesen_ag,olcum_loglari/2026-12-20_adaptive_senaryolar/adaptive_1797763388832,1797763388832,10,True,raw,c7e9a0a8,1928,0,1557,"0:30,50:15,100:15,125+40:30,200:15,300:30,0:15",True,True,0,0,398.96,33.0,34.0,-80.42,0.0
+adaptive_sync,kotulesen_ag,olcum_loglari/2026-12-20_adaptive_senaryolar/adaptive_1797763956823,1797763956823,10,False,raw,c7e9a0a8,1903,0,1576,"0:30,50:15,100:15,125+40:30,200:15,300:30,0:15",True,True,0,0,484.05,33.0,34.0,-81.75,0.0

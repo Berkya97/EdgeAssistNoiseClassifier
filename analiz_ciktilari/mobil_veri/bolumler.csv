@@ -1,0 +1,4 @@
+arm,kind,phase,instances,seconds,n,n_inferred,latency_med,latency_p95,age_med,age_p95,age_max,late_share,cloud_share,cloud_failed,stall_s,switches,rtt_med,rtt_min,rtt_max,decision_ms_med,decision_ms_p95,decision_ms_max
+edge,olaysiz,iyi,3,455.44930004882815,1821,1532,33.0,44.0,35.05,45.7445,68.11,0.0,0.0,0,0.0,0,,,,,,
+cloud,olaysiz,iyi,3,455.4492998046875,1750,1450,291.0,329.0999999999999,13474.275000000001,17732.84,19809.57,1.0,1.0,0,0.0,0,,,,,,
+adaptive,olaysiz,iyi,3,455.44930004882815,1821,1497,34.0,46.0,36.27,48.014,126.91,0.0,0.0,0,0.0,0,185.0,155.0,274.0,0.037,0.063,0.292

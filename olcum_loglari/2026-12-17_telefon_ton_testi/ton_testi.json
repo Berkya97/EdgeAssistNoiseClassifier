@@ -1,0 +1,47 @@
+{
+  "file": "1797531444318.pcm",
+  "windows": 131,
+  "window_id_range": [
+    46,
+    176
+  ],
+  "missing_window_ids": 0,
+  "overlap_pairs": 130,
+  "overlap_identical": 130,
+  "overlap_shift_samples": {
+    "3072": 12,
+    "4096": 118
+  },
+  "overlap_ok": true,
+  "seconds_by_windows": 32.5,
+  "seconds_by_clock": 32.5,
+  "rate_ratio": 0.99999,
+  "rate_ok": true,
+  "tones": {
+    "440": {
+      "windows": 43,
+      "median_hz": 440.0,
+      "max_error_hz": 1.193,
+      "ok": true
+    },
+    "1000": {
+      "windows": 43,
+      "median_hz": 1000.001,
+      "max_error_hz": 0.094,
+      "ok": true
+    },
+    "3000": {
+      "windows": 43,
+      "median_hz": 3000.01,
+      "max_error_hz": 0.266,
+      "ok": true
+    }
+  },
+  "other_pure_tone_windows": 0,
+  "other_pure_tone_hz": [],
+  "pcm_min": -2043,
+  "pcm_max": 2048,
+  "rms_median": 0.005342,
+  "clipped_samples": 0,
+  "ok": true
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "device": "Redmi 13C",
+    "serial": null,
+    "edge_folder": "olcum_loglari/2026-12-17_rtt_esigi/edge_1797533508787",
+    "cloud_folder": "olcum_loglari/2026-12-19_rtt_esigi/cloud_1797680905420",
+    "edge_median_ms": 32.0,
+    "edge_p95_ms": 39.0,
+    "edge_n": 1567,
+    "edge_mel_median_ms": 24.0,
+    "edge_inference_median_ms": 2.0,
+    "cloud_at_zero_delay_median_ms": 51.0,
+    "cloud_at_zero_delay_p95_ms": 66.54999999999998,
+    "own_rt_at_zero_delay_median_ms": 18.9355,
+    "server_handler_median_ms": 29.551000000000002,
+    "fit_cloud_vs_own_rt": {
+      "slope": 0.9989903373811069,
+      "intercept_ms": 32.705756183472694,
+      "max_abs_residual_ms": 2.142753674660014
+    },
+    "crossing_own_rt_ms": -0.7064694792973294,
+    "crossing_in_measured_range": false,
+    "edge_minus_cloud_at_zero_delay_ms": -19.0,
+    "keepup_own_rt_ms_interp": 218.228125,
+    "keepup_own_rt_ms_fit": 217.51385942948443,
+    "cloud_median_at_150ms_own_rt_fit_ms": 182.55430679063872,
+    "cloud_fallback_rows": 0,
+    "cloud_windows": 1582,
+    "cpu": {
+      "folder": "analiz_ciktilari/cpu_esigi/2026-12-20",
+      "edge_run": "olcum_loglari/2026-12-20_cpu_esigi/edge_1797757610961",
+      "cloud_raw_run": "olcum_loglari/2026-12-20_cpu_esigi/cloud_1797758243085",
+      "first_level_raw_faster": 6,
+      "last_level_edge_faster": 1,
+      "edge_pressure_at_first_raw_faster": 14.22,
+      "levels_edge_pressure_over_threshold": [
+        32
+      ]
+    }
+  },
+  {
+    "device": "Galaxy Tab S6 Lite",
+    "serial": null,
+    "edge_folder": "olcum_loglari/2026-12-21_tablet_rtt_esigi/edge_1797876094530",
+    "cloud_folder": "olcum_loglari/2026-12-21_tablet_rtt_esigi/cloud_1797876647824",
+    "edge_median_ms": 41.0,
+    "edge_p95_ms": 82.0,
+    "edge_n": 1613,
+    "edge_mel_median_ms": 31.0,
+    "edge_inference_median_ms": 3.0,
+    "cloud_at_zero_delay_median_ms": 57.0,
+    "cloud_at_zero_delay_p95_ms": 69.75,
+    "own_rt_at_zero_delay_median_ms": 22.710499999999996,
+    "server_handler_median_ms": 30.278,
+    "fit_cloud_vs_own_rt": {
+      "slope": 0.9974025890429115,
+      "intercept_ms": 35.12442872777666,
+      "max_abs_residual_ms": 2.3598528772341467
+    },
+    "crossing_own_rt_ms": 5.890872288452175,
+    "crossing_in_measured_range": false,
+    "edge_minus_cloud_at_zero_delay_ms": -16.0,
+    "keepup_own_rt_ms_interp": 217.2411261682243,
+    "keepup_own_rt_ms_fit": 215.4351448780716,
+    "cloud_median_at_150ms_own_rt_fit_ms": 184.73481708421338,
+    "cloud_fallback_rows": 0,
+    "cloud_windows": 1607,
+    "cpu": {
+      "folder": "analiz_ciktilari/tablet/cpu_esigi",
+      "edge_run": "olcum_loglari/2026-12-21_tablet_cpu_esigi/edge_1797877188337",
+      "cloud_raw_run": "olcum_loglari/2026-12-21_tablet_cpu_esigi/cloud_1797877741065",
+      "first_level_raw_faster": 4,
+      "last_level_edge_faster": 2,
+      "edge_pressure_at_first_raw_faster": 0.71,
+      "levels_edge_pressure_over_threshold": [
+        32
+      ]
+    }
+  }
+]

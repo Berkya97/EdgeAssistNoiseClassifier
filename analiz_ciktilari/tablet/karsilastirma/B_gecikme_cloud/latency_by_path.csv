@@ -1,0 +1,4 @@
+session,mode,path,n,total_ms_mean,total_ms_median,total_ms_p95,total_ms_std,total_ms_min,total_ms_max,mel_ms_mean,mel_ms_median,inference_ms_mean,inference_ms_median,network_ms_mean,network_ms_median,other_ms_mean,other_ms_median,inference_source,requests,bytes_sent_mean,bytes_received_mean,bytes_sent_total,bytes_received_total
+S01,cloud,cloud_raw,1607,144.169,96.0,408.7,119.836,35,743,0.0,0.0,24.664,24.0,140.589,92.0,3.58,4.0,sunucu,1607,32000.0,406.662,51424000,653506
+ALL,cloud,cloud_raw,1607,144.169,96.0,408.7,119.836,35,743,0.0,0.0,24.664,24.0,140.589,92.0,3.58,4.0,sunucu,1607,32000.0,406.662,51424000,653506
+ALL,*,cloud_raw,1607,144.169,96.0,408.7,119.836,35,743,0.0,0.0,24.664,24.0,140.589,92.0,3.58,4.0,sunucu,1607,32000.0,406.662,51424000,653506

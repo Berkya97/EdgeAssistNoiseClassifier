@@ -1,0 +1,68 @@
+{
+  "tarih": "2026-12-15",
+  "senaryo": "model_dogrulama",
+  "amac": "Telefon ve sunucu modeli yeni Fold 10 modeliyle değiştirildikten sonra doğrulama: uygulama yeni modelle çalışıyor mu, cihazdaki çıkarım süresi eskisiyle aynı düzeyde mi, etiketler makul mü, aynı Mel girdisi için telefon ve sunucu aynı tahmini veriyor mu. Performans ölçümü değildir.",
+  "cihaz": {
+    "uretici": "Xiaomi",
+    "model": "23106RN0DA",
+    "android": "15",
+    "sdk": 35,
+    "build": "AP3A.240905.015.A2",
+    "soc": "MT6769V/CZ"
+  },
+  "uygulama": {
+    "git_temel_commit": "0ad1985",
+    "not": "Model değişimi henüz commit edilmemiş çalışma kopyasından derlendi (assembleDebug); kaynak kodda değişiklik yok, yalnızca assets/model.tflite farklı. 11:53'te temiz kurulum (uygulama telefonda kurulu değildi).",
+    "ASYNC_PROBING": true
+  },
+  "model": {
+    "dosya": "model.tflite",
+    "sha256": "b7a96b36fb9d7c6e5d737a34304960029e87c20e4dc0d7fbc6cdb08898021313",
+    "kaynak": "results_10fold_v2/models/fold10/model.tflite",
+    "norm_params_sha256": "60e6a0fd1eb452dd27e81020338c3ae01fca964ba60427ded0f34bd8ddda1891",
+    "apk_kok_assets_ayni": true
+  },
+  "sunucu": {
+    "not": "Kayıtlar sırasında 8000 portunda gerçek sunucu yerine yakalama sunucusu çalıştı (verify_model_swap.py capture): /predict gövdesini kaydedip 503 döndürür. Gerçek sunucu (server.py, yeni model) 8001 portundaydı ve yalnızca bilgisayardan sorgulandı. Kayıtlardan sonra server.py 8000 portunda yeniden başlatıldı.",
+    "yapay_gecikme_ms": 0,
+    "jitter_ms": 0
+  },
+  "ag": "Wi-Fi, sunucuyla aynı yerel ağ",
+  "yuk_duzeyi": "yok",
+  "calma_programi": "Elle, YouTube ses efektleri, başka bir cihazın hoparlöründen (Berkay'ın bildirimi). Edge oturumu sırayla: köpek havlaması, polis sireni, matkap, korna; her biri yaklaşık 20 sn. Cloud oturumu: köpek havlaması, yaklaşık 20 sn. Kesin başlangıç/bitiş zamanları kaydedilmedi; bölümler logdaki sessizlik aralarından çıkarıldı.",
+  "usb": "takılı (logcat için); tüketim sayıları temsilî değil",
+  "batarya_yuzde": "25-26",
+  "oturumlar": [
+    {
+      "session_id": 1797325033948,
+      "mod": "edge",
+      "sure_sn": 172.837,
+      "pencere": 689,
+      "sesli_pencere": 383
+    },
+    {
+      "session_id": 1797325235435,
+      "mod": "cloud",
+      "sure_sn": 32.523,
+      "pencere": 128,
+      "sesli_pencere": 107,
+      "not": "107 sesli pencerenin hepsinde cloud isteği bilerek başarısız oldu ve çıkarım cihazda yapıldı (cloud_fallback = 1, path = edge)."
+    }
+  ],
+  "dosyalar": {
+    "telefon/inference_log_20261215_115633.csv": "iki oturumun pencere logu (817 satır)",
+    "telefon/session_summary_v2.csv": "iki oturumun özeti",
+    "logcat.txt": "kayıtlar sırasında telefonun NoiseClassifier logları (adb logcat -v threadtime NoiseClassifier:D *:S); her cihaz çıkarımının ham etiketi, güveni ve ilk 5 olasılığı",
+    "yakalanan_mel.jsonl": "cloud oturumunda telefonun gönderdiği 107 /predict gövdesi (64x30 Mel, dB), alınış zamanıyla",
+    "telefon_sunucu_karsilastirma.csv": "107 Mel için telefonun kendi çıkarımı, sunucunun yanıtı ve bilgisayardaki yorumlayıcının çıktısı",
+    "telefon_sunucu_karsilastirma.json": "karşılaştırmanın özeti",
+    "edge_raporu.json": "cihazdaki çıkarım süresi (yeni ve eski loglar) ve ses bölümlerine göre etiket dökümü",
+    "sunucu_denetimi.csv": "sunucuya gönderilen 200 Fold 10 penceresi ve eğitim koşusundaki quantize TFLite çıktısıyla karşılaştırma"
+  },
+  "yeniden_uretme": [
+    "python verify_model_swap.py apk",
+    "python verify_model_swap.py server-check --url http://127.0.0.1:8000 --n 200 --out olcum_loglari/2026-12-15_model_dogrulama",
+    "python verify_model_swap.py compare --captured olcum_loglari/2026-12-15_model_dogrulama/yakalanan_mel.jsonl --logcat olcum_loglari/2026-12-15_model_dogrulama/logcat.txt --inference-log olcum_loglari/2026-12-15_model_dogrulama/telefon/inference_log_20261215_115633.csv --url http://127.0.0.1:8000 --out olcum_loglari/2026-12-15_model_dogrulama",
+    "python verify_model_swap.py edge-report --log olcum_loglari/2026-12-15_model_dogrulama/telefon/inference_log_20261215_115633.csv --old olcum_loglari/inference_log_20261213_122913.csv --out olcum_loglari/2026-12-15_model_dogrulama"
+  ]
+}

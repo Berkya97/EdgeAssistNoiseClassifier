@@ -1,0 +1,326 @@
+{
+  "band_edges_hz": [
+    0,
+    177,
+    250,
+    354,
+    500,
+    707,
+    1000,
+    1414,
+    2000,
+    2828,
+    4000,
+    5657,
+    8000
+  ],
+  "band_centers_hz": [
+    125,
+    210,
+    297,
+    421,
+    595,
+    841,
+    1189,
+    1682,
+    2378,
+    3363,
+    4757,
+    6727
+  ],
+  "gain_db": [
+    -33.9,
+    -32.17,
+    -30.14,
+    -27.3,
+    -20.67,
+    -14.04,
+    -14.7,
+    -15.37,
+    -15.51,
+    -16.27,
+    -17.1,
+    -17.75
+  ],
+  "noise_floor_db": -82.9,
+  "windows": 5622,
+  "fits": {
+    "edge": {
+      "windows": 1617,
+      "rmse_db": 3.92,
+      "bias_db": -0.13,
+      "own_fit_gain_db": [
+        -35.3,
+        -32.6,
+        -29.6,
+        -25.8,
+        -20.2,
+        -14.7,
+        -15.5,
+        -16.0,
+        -16.2,
+        -16.5,
+        -17.0,
+        -17.3
+      ]
+    },
+    "cloud": {
+      "windows": 1632,
+      "rmse_db": 3.97,
+      "bias_db": 0.82,
+      "own_fit_gain_db": [
+        -35.3,
+        -32.9,
+        -30.2,
+        -26.5,
+        -20.3,
+        -13.9,
+        -13.7,
+        -14.5,
+        -15.1,
+        -16.2,
+        -17.3,
+        -18.1
+      ]
+    },
+    "adaptive": {
+      "windows": 1624,
+      "rmse_db": 3.85,
+      "bias_db": 0.47,
+      "own_fit_gain_db": [
+        -35.0,
+        -32.6,
+        -29.8,
+        -26.0,
+        -20.2,
+        -14.3,
+        -14.6,
+        -15.1,
+        -15.4,
+        -16.1,
+        -16.9,
+        -17.7
+      ]
+    },
+    "trial_fold9_not_used_in_fit": {
+      "windows": 348,
+      "rmse_db": 3.99,
+      "bias_db": -1.34
+    }
+  },
+  "flat_gain_db": -19.21,
+  "flat_fit": {
+    "edge": {
+      "windows": 1617,
+      "rmse_db": 5.03,
+      "bias_db": -0.49
+    },
+    "cloud": {
+      "windows": 1632,
+      "rmse_db": 5.14,
+      "bias_db": 0.47
+    },
+    "adaptive": {
+      "windows": 1624,
+      "rmse_db": 4.99,
+      "bias_db": 0.12
+    },
+    "trial_fold9_not_used_in_fit": {
+      "windows": 348,
+      "rmse_db": 4.64,
+      "bias_db": -1.56
+    }
+  },
+  "level_linearity": {
+    "slope_db_per_db": 0.74,
+    "range_db": [
+      -82.9,
+      -30.0
+    ],
+    "residual_by_level_db": {
+      "-75..-65": 5.01,
+      "-65..-55": 2.1,
+      "-55..-45": -0.61,
+      "-45..-35": -2.13,
+      "-35..-25": -5.81
+    },
+    "within_clip_slope": {
+      "clips": 58,
+      "median": 0.841,
+      "p25": 0.757,
+      "p75": 0.98
+    }
+  },
+  "reference_noise_db": {
+    "edge": [
+      -40.12,
+      -38.5
+    ],
+    "cloud": [
+      -39.25,
+      -38.49
+    ],
+    "adaptive": [
+      -37.36,
+      -38.62
+    ]
+  },
+  "stationary_level_over_time": {
+    "air_conditioner": {
+      "windows": 394,
+      "trend_db_per_s": 0.05,
+      "first_second_db": 0.5,
+      "last_second_db": 0.56
+    },
+    "engine_idling": {
+      "windows": 313,
+      "trend_db_per_s": 0.1,
+      "first_second_db": -1.62,
+      "last_second_db": -1.35
+    },
+    "_referans": {
+      "windows": 54,
+      "trend_db_per_s": 0.09,
+      "first_second_db": -2.53,
+      "last_second_db": -2.42
+    },
+    "drilling": {
+      "windows": 238,
+      "trend_db_per_s": 0.18,
+      "first_second_db": -0.23,
+      "last_second_db": 0.18
+    },
+    "jackhammer": {
+      "windows": 277,
+      "trend_db_per_s": -0.02,
+      "first_second_db": -1.59,
+      "last_second_db": -1.62
+    }
+  },
+  "residual_by_class_db": {
+    "_referans": {
+      "windows": 54,
+      "mean": -2.44,
+      "sd": 0.82
+    },
+    "air_conditioner": {
+      "windows": 394,
+      "mean": 0.66,
+      "sd": 3.29
+    },
+    "car_horn": {
+      "windows": 149,
+      "mean": -0.49,
+      "sd": 2.34
+    },
+    "children_playing": {
+      "windows": 384,
+      "mean": 3.67,
+      "sd": 3.64
+    },
+    "dog_bark": {
+      "windows": 222,
+      "mean": -1.11,
+      "sd": 2.25
+    },
+    "drilling": {
+      "windows": 300,
+      "mean": -0.04,
+      "sd": 3.08
+    },
+    "engine_idling": {
+      "windows": 350,
+      "mean": -0.39,
+      "sd": 4.94
+    },
+    "gun_shot": {
+      "windows": 75,
+      "mean": -3.37,
+      "sd": 4.3
+    },
+    "jackhammer": {
+      "windows": 328,
+      "mean": -1.03,
+      "sd": 2.75
+    },
+    "siren": {
+      "windows": 293,
+      "mean": 1.4,
+      "sd": 4.86
+    },
+    "street_music": {
+      "windows": 394,
+      "mean": 0.17,
+      "sd": 2.0
+    }
+  },
+  "residual_by_crest_db": {
+    "0..10": {
+      "windows": 138,
+      "mean": -4.91
+    },
+    "10..15": {
+      "windows": 2352,
+      "mean": 0.54
+    },
+    "15..20": {
+      "windows": 1627,
+      "mean": 0.25
+    },
+    "20..25": {
+      "windows": 569,
+      "mean": 0.92
+    },
+    "25..60": {
+      "windows": 149,
+      "mean": -0.13
+    }
+  },
+  "tone_recording": {
+    "tones": {
+      "440": {
+        "seconds": 10.1,
+        "level_db_median": -56.9,
+        "level_db_min": -64.1,
+        "level_db_max": -56.1,
+        "drift_db_first_to_last_2s": 0.78,
+        "h2_db": -47.4,
+        "h3_db": -50.1
+      },
+      "1000": {
+        "seconds": 10.1,
+        "level_db_median": -24.6,
+        "level_db_min": -33.7,
+        "level_db_max": -24.0,
+        "drift_db_first_to_last_2s": -3.63,
+        "h2_db": -55.5,
+        "h3_db": -60.4
+      },
+      "3000": {
+        "seconds": 10.1,
+        "level_db_median": -42.4,
+        "level_db_min": -50.9,
+        "level_db_max": -40.7,
+        "drift_db_first_to_last_2s": -0.15,
+        "h2_db": -62.1,
+        "h3_db": null
+      }
+    },
+    "ambient_band_power_db": [
+      -89.1,
+      -92.3,
+      -94.3,
+      -94.8,
+      -97.2,
+      -96.7,
+      -99.0,
+      -101.4,
+      -99.8,
+      -98.2,
+      -98.2,
+      -99.0
+    ],
+    "ambient_rms_db": -84.2,
+    "ambient_seconds": 2.7
+  }
+}

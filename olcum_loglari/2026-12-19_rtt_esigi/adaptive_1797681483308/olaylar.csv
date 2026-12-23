@@ -1,0 +1,57 @@
+timestamp_ms,event,value,note
+1797681454236,netem_delay_ms,0,başlangıç
+1797681494137,netem_delay_ms,300,basamak 1/27
+1797681506118,netem_delay_ms,0,ara
+1797681510615,netem_delay_ms,0,basamak 2/27
+1797681522636,netem_delay_ms,0,ara
+1797681527136,netem_delay_ms,25,basamak 3/27
+1797681539116,netem_delay_ms,0,ara
+1797681543619,netem_delay_ms,100,basamak 4/27
+1797681555618,netem_delay_ms,0,ara
+1797681560117,netem_delay_ms,50,basamak 5/27
+1797681572127,netem_delay_ms,0,ara
+1797681576615,netem_delay_ms,150,basamak 6/27
+1797681588638,netem_delay_ms,0,ara
+1797681593126,netem_delay_ms,400,basamak 7/27
+1797681605127,netem_delay_ms,0,ara
+1797681609616,netem_delay_ms,200,basamak 8/27
+1797681621626,netem_delay_ms,0,ara
+1797681626137,netem_delay_ms,75,basamak 9/27
+1797681638130,netem_delay_ms,0,ara
+1797681642617,netem_delay_ms,25,basamak 10/27
+1797681654616,netem_delay_ms,0,ara
+1797681659116,netem_delay_ms,300,basamak 11/27
+1797681671118,netem_delay_ms,0,ara
+1797681675615,netem_delay_ms,200,basamak 12/27
+1797681687618,netem_delay_ms,0,ara
+1797681692135,netem_delay_ms,0,basamak 13/27
+1797681704119,netem_delay_ms,0,ara
+1797681708617,netem_delay_ms,50,basamak 14/27
+1797681720618,netem_delay_ms,0,ara
+1797681725117,netem_delay_ms,75,basamak 15/27
+1797681737119,netem_delay_ms,0,ara
+1797681741629,netem_delay_ms,100,basamak 16/27
+1797681753618,netem_delay_ms,0,ara
+1797681758117,netem_delay_ms,150,basamak 17/27
+1797681770117,netem_delay_ms,0,ara
+1797681774629,netem_delay_ms,400,basamak 18/27
+1797681786635,netem_delay_ms,0,ara
+1797681791130,netem_delay_ms,25,basamak 19/27
+1797681803118,netem_delay_ms,0,ara
+1797681807618,netem_delay_ms,75,basamak 20/27
+1797681819638,netem_delay_ms,0,ara
+1797681824141,netem_delay_ms,200,basamak 21/27
+1797681836116,netem_delay_ms,0,ara
+1797681840633,netem_delay_ms,0,basamak 22/27
+1797681852618,netem_delay_ms,0,ara
+1797681857115,netem_delay_ms,300,basamak 23/27
+1797681869118,netem_delay_ms,0,ara
+1797681873627,netem_delay_ms,100,basamak 24/27
+1797681885616,netem_delay_ms,0,ara
+1797681890132,netem_delay_ms,150,basamak 25/27
+1797681902142,netem_delay_ms,0,ara
+1797681906629,netem_delay_ms,400,basamak 26/27
+1797681918616,netem_delay_ms,0,ara
+1797681923119,netem_delay_ms,50,basamak 27/27
+1797681935141,netem_delay_ms,0,ara
+1797681959184,netem_delay_ms,0,bitiş

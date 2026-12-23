@@ -1,0 +1,25 @@
+{
+  "edge_median_ms": 32.0,
+  "edge_p95_ms": 39.0,
+  "edge_n": 1567,
+  "cloud_at_zero_delay_median_ms": 51.0,
+  "rtt_at_zero_delay_median_ms": 7.5,
+  "fit_cloud_vs_rtt": {
+    "slope": 1.0822618773287465,
+    "intercept_ms": 40.75769638180323,
+    "max_abs_residual_ms": 21.261654685838153,
+    "levels": 9
+  },
+  "fit_cloud_vs_own_round_trip": {
+    "slope": 1.002932862936391,
+    "intercept_ms": 31.368542026068667,
+    "windows": 1582
+  },
+  "crossing_rtt_ms": -8.09203074159749,
+  "crossing_in_measured_range": false,
+  "stride_ms": 250.0,
+  "keepup_rtt_ms_interp": 176.875,
+  "keepup_rtt_ms_fit": 193.33796006438988,
+  "threshold_ms": 150.0,
+  "cloud_median_at_threshold_fit_ms": 203.09697798111517
+}

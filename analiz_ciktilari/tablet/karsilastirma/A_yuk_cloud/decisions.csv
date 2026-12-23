@@ -1,0 +1,2 @@
+session,mode,adaptive_decision,adaptive_reason,path,cloud_fallback,n,share,decision_us_median,total_ms_median,rtt_ms_median
+S01,cloud,,,cloud_raw,0,1558,1.0,,59.0,

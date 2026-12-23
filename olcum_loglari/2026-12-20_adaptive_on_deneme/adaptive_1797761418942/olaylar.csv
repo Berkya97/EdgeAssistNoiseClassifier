@@ -1,0 +1,24 @@
+timestamp_ms,event,value,note
+1797761084644,netem_delay_ms,0,başlangıç
+1797761429365,net_segment,0,"döngü 1/1, bölüm 1/9"
+1797761429367,netem_delay_ms,0,"döngü 1/1, bölüm 1/9"
+1797761449364,net_segment,50,"döngü 1/1, bölüm 2/9"
+1797761449366,netem_delay_ms,50,"döngü 1/1, bölüm 2/9"
+1797761459364,net_segment,100,"döngü 1/1, bölüm 3/9"
+1797761459366,netem_delay_ms,100,"döngü 1/1, bölüm 3/9"
+1797761469365,net_segment,125+40,"döngü 1/1, bölüm 4/9"
+1797761469379,netem_delay_ms,125,"döngü 1/1, bölüm 4/9"
+1797761469379,netem_jitter_ms,40,"döngü 1/1, bölüm 4/9"
+1797761494364,net_segment,200,"döngü 1/1, bölüm 5/9"
+1797761494384,netem_delay_ms,200,"döngü 1/1, bölüm 5/9"
+1797761504364,net_segment,300,"döngü 1/1, bölüm 6/9"
+1797761504386,netem_delay_ms,300,"döngü 1/1, bölüm 6/9"
+1797761529364,net_segment,0,"döngü 1/1, bölüm 7/9"
+1797761529367,netem_delay_ms,0,"döngü 1/1, bölüm 7/9"
+1797761549364,net_segment,kesinti,"döngü 1/1, bölüm 8/9"
+1797761549377,netem_delay_ms,10000,"döngü 1/1, bölüm 8/9"
+1797761579364,net_segment,0,"döngü 1/1, bölüm 9/9"
+1797761579378,netem_delay_ms,0,"döngü 1/1, bölüm 9/9"
+1797761619364,net_segment,son,profil bitti
+1797761619391,netem_delay_ms,0,profil bitti
+1797761674571,netem_delay_ms,0,bitiş

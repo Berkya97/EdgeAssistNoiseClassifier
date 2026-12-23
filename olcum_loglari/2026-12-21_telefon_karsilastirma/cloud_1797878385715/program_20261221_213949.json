@@ -1,0 +1,88 @@
+{
+  "program": "program_20261221_213949.csv",
+  "position": "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+  "volume": {
+    "percent": 70,
+    "db": -5.31,
+    "muted": false
+  },
+  "volume_after": {
+    "percent": 70,
+    "db": -5.31,
+    "muted": false
+  },
+  "note": "telefon_karsilastirma / cloud",
+  "silent_test": false,
+  "calibration": true,
+  "speaker": null,
+  "seed": 1,
+  "fold": 10,
+  "per_class": 10,
+  "repeat": 1,
+  "gap_s": 1.5,
+  "gain_db": -3.0,
+  "clips_planned": 0,
+  "clips_played": 32,
+  "sources_per_class": {},
+  "audio_sha256": "079a9017820c1f7451c81f6e5db3fd7a6715754b98ac67f0b8aca18ba9516d00",
+  "clipped_samples": 0,
+  "phone_run_file": "run_1797878385715.json",
+  "clock_offset_ms": -110.7,
+  "clock_before": {
+    "offset_ms": -110.1,
+    "max_error_ms": 0.52,
+    "n": 50,
+    "median_of_best_10_ms": -110.01,
+    "at_pc_ms": 1797878318092
+  },
+  "clock_after": {
+    "offset_ms": -111.31,
+    "max_error_ms": 1.16,
+    "n": 50,
+    "median_of_best_10_ms": -111.1,
+    "at_pc_ms": 1797878515614
+  },
+  "clock_after_error": null,
+  "playback": {
+    "start_ms": 1797878389634.9058,
+    "ms_per_sample": 0.0208333,
+    "played": 5983084,
+    "planned": 5983084,
+    "interrupted": false,
+    "ended_early": false,
+    "device": "Hoparlörler (2- Realtek(R) Audio)",
+    "device_channels": 2,
+    "wasapi_auto_convert": false,
+    "stream_latency_s": 0.022,
+    "clock_drift_ppm": -1.8,
+    "timing_residual_ms": {
+      "p50": 1.39,
+      "max": 4.13
+    },
+    "underflows": 0,
+    "underflow_at_samples": []
+  },
+  "computer": "Yavuz",
+  "command": [
+    "--out",
+    "<project>\\olcum_loglari\\2026-12-21_telefon_karsilastirma\\cloud_bekliyor_213836",
+    "--volume",
+    "70",
+    "--position",
+    "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+    "--per-class",
+    "10",
+    "--seed",
+    "1",
+    "--repeat",
+    "1",
+    "--fold",
+    "10",
+    "--note",
+    "telefon_karsilastirma / cloud",
+    "--calibration",
+    "--serial",
+    "<phone-serial>",
+    "--wait-recording"
+  ]
+}

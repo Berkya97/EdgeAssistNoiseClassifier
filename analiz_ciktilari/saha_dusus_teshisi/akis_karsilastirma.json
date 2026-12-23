@@ -1,0 +1,86 @@
+{
+  "edge": {
+    "clips_played": 100,
+    "windows": 950,
+    "clip_acc": {
+      "saha": 0.44,
+      "protokol": 0.78,
+      "duzey": 0.78,
+      "yanit": 0.61,
+      "yanit_duz_alcak": 0.79
+    },
+    "window_acc": {
+      "saha": 0.4357894736842105,
+      "protokol": 0.6957894736842105,
+      "duzey": 0.7031578947368421,
+      "yanit": 0.5484210526315789,
+      "yanit_duz_alcak": 0.6926315789473684
+    },
+    "window_agreement_with_field": {
+      "protokol": 0.4705263157894737,
+      "duzey": 0.47789473684210526,
+      "yanit": 0.5610526315789474,
+      "yanit_duz_alcak": 0.4673684210526316
+    },
+    "pattern": {
+      "protokol": {
+        "r": 0.6363173584950146,
+        "mean_abs_diff_points": 34.0
+      },
+      "duzey": {
+        "r": 0.6363173584950146,
+        "mean_abs_diff_points": 34.0
+      },
+      "yanit": {
+        "r": 0.5281603995286797,
+        "mean_abs_diff_points": 23.0
+      },
+      "yanit_duz_alcak": {
+        "r": 0.5504486177689769,
+        "mean_abs_diff_points": 37.0
+      }
+    }
+  },
+  "cloud": {
+    "clips_played": 100,
+    "windows": 957,
+    "clip_acc": {
+      "saha": 0.57,
+      "protokol": 0.84,
+      "duzey": 0.87,
+      "yanit": 0.76,
+      "yanit_duz_alcak": 0.85
+    },
+    "window_acc": {
+      "saha": 0.5245559038662487,
+      "protokol": 0.8045977011494253,
+      "duzey": 0.8066875653082549,
+      "yanit": 0.6980146290491118,
+      "yanit_duz_alcak": 0.8056426332288401
+    },
+    "window_agreement_with_field": {
+      "protokol": 0.5381400208986415,
+      "duzey": 0.5454545454545454,
+      "yanit": 0.6718913270637409,
+      "yanit_duz_alcak": 0.5412748171368861
+    },
+    "pattern": {
+      "protokol": {
+        "r": 0.20436410380978656,
+        "mean_abs_diff_points": 32.99999999999999
+      },
+      "duzey": {
+        "r": 0.4951759739721277,
+        "mean_abs_diff_points": 31.999999999999996
+      },
+      "yanit": {
+        "r": 0.8029122791939667,
+        "mean_abs_diff_points": 18.999999999999996
+      },
+      "yanit_duz_alcak": {
+        "r": 0.599945150379262,
+        "mean_abs_diff_points": 29.999999999999993
+      }
+    }
+  }
+}

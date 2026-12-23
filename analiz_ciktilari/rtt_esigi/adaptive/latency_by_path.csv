@@ -1,0 +1,7 @@
+session,mode,path,n,total_ms_mean,total_ms_median,total_ms_p95,total_ms_std,total_ms_min,total_ms_max,mel_ms_mean,mel_ms_median,inference_ms_mean,inference_ms_median,network_ms_mean,network_ms_median,other_ms_mean,other_ms_median,inference_source,requests,bytes_sent_mean,bytes_received_mean,bytes_sent_total,bytes_received_total
+S01,adaptive,cloud_raw,1081,95.645,75.0,217.0,65.297,35,614,0.0,0.0,24.009,24.0,93.305,74.0,2.34,2.0,sunucu,1081,32000.0,406.872,34592000,439829
+S01,adaptive,edge,477,36.386,34.0,47.0,6.586,32,95,27.243,25.0,2.153,2.0,0.0,0.0,6.99,7.0,cihaz,0,0.0,0.0,0,0
+ALL,adaptive,cloud_raw,1081,95.645,75.0,217.0,65.297,35,614,0.0,0.0,24.009,24.0,93.305,74.0,2.34,2.0,sunucu,1081,32000.0,406.872,34592000,439829
+ALL,adaptive,edge,477,36.386,34.0,47.0,6.586,32,95,27.243,25.0,2.153,2.0,0.0,0.0,6.99,7.0,cihaz,0,0.0,0.0,0,0
+ALL,*,cloud_raw,1081,95.645,75.0,217.0,65.297,35,614,0.0,0.0,24.009,24.0,93.305,74.0,2.34,2.0,sunucu,1081,32000.0,406.872,34592000,439829
+ALL,*,edge,477,36.386,34.0,47.0,6.586,32,95,27.243,25.0,2.153,2.0,0.0,0.0,6.99,7.0,cihaz,0,0.0,0.0,0,0

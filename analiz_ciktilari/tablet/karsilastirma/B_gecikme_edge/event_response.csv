@@ -1,0 +1,56 @@
+session,event,value,note,event_phone_ms,t_rel_s,search_window_s,path_before,rtt_regime_before,ms_to_rtt_regime_change,rtt_regime_after,ms_to_cpu_regime_change,ms_to_path_change,path_after,reason_after,windows_on_old_path,old_path_total_ms_median,old_path_network_ms_median,inferred_windows_in_search,note_auto
+S01,netem_delay_ms,300,basamak 1/27,1797876104647,9.372,12.024,edge,yok,,,,,,,0,,,41,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876116671,21.396,4.477,edge,yok,,,,,,,0,,,18,yol değişmedi
+S01,netem_delay_ms,0,basamak 2/27,1797876121148,25.873,12.015,edge,yok,,,,,,,0,,,39,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876133163,37.888,4.505,edge,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,25,basamak 3/27,1797876137668,42.393,11.98,edge,yok,,,,,,,0,,,42,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876149648,54.373,4.5,edge,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,100,basamak 4/27,1797876154148,58.873,11.999,edge,yok,,,,,,,0,,,43,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876166147,70.872,4.501,edge,yok,,,,,,,0,,,15,yol değişmedi
+S01,netem_delay_ms,50,basamak 5/27,1797876170648,75.373,12.021,edge,yok,,,,,,,0,,,37,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876182669,87.394,4.488,edge,yok,,,,,,,0,,,17,yol değişmedi
+S01,netem_delay_ms,150,basamak 6/27,1797876187157,91.882,11.991,edge,yok,,,,,,,0,,,42,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876199148,103.873,4.523,edge,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,400,basamak 7/27,1797876203671,108.396,11.989,edge,yok,,,,,,,0,,,40,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876215660,120.385,4.504,edge,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,200,basamak 8/27,1797876220164,124.889,12.0,edge,yok,,,,,,,0,,,43,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876232164,136.889,4.483,edge,yok,,,,,,,0,,,17,yol değişmedi
+S01,netem_delay_ms,75,basamak 9/27,1797876236647,141.372,12.02,edge,yok,,,,,,,0,,,42,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876248667,153.392,4.48,edge,yok,,,,,,,0,,,18,yol değişmedi
+S01,netem_delay_ms,25,basamak 10/27,1797876253147,157.872,12.001,edge,yok,,,,,,,0,,,40,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876265148,169.873,4.499,edge,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,300,basamak 11/27,1797876269647,174.372,12.017,edge,yok,,,,,,,0,,,43,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876281664,186.389,4.506,edge,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,200,basamak 12/27,1797876286170,190.895,11.997,edge,yok,,,,,,,0,,,38,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876298167,202.892,4.479,edge,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,0,basamak 13/27,1797876302646,207.371,12.001,edge,yok,,,,,,,0,,,46,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876314647,219.372,4.522,edge,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,50,basamak 14/27,1797876319169,223.894,11.978,edge,yok,,,,,,,0,,,37,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876331147,235.872,4.52,edge,yok,,,,,,,0,,,11,yol değişmedi
+S01,netem_delay_ms,75,basamak 15/27,1797876335667,240.392,11.981,edge,yok,,,,,,,0,,,34,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876347648,252.373,4.498,edge,yok,,,,,,,0,,,14,yol değişmedi
+S01,netem_delay_ms,100,basamak 16/27,1797876352146,256.871,12.0,edge,yok,,,,,,,0,,,41,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876364146,268.871,4.501,edge,yok,,,,,,,0,,,15,yol değişmedi
+S01,netem_delay_ms,150,basamak 17/27,1797876368647,273.372,12.021,edge,yok,,,,,,,0,,,42,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876380668,285.393,4.48,edge,yok,,,,,,,0,,,17,yol değişmedi
+S01,netem_delay_ms,400,basamak 18/27,1797876385148,289.873,11.998,edge,yok,,,,,,,0,,,43,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876397146,301.871,4.501,edge,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,25,basamak 19/27,1797876401647,306.372,12.013,edge,yok,,,,,,,0,,,40,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876413660,318.385,4.485,edge,yok,,,,,,,0,,,18,yol değişmedi
+S01,netem_delay_ms,75,basamak 20/27,1797876418145,322.87,12.002,edge,yok,,,,,,,0,,,42,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876430147,334.872,4.512,edge,yok,,,,,,,0,,,18,yol değişmedi
+S01,netem_delay_ms,200,basamak 21/27,1797876434659,339.384,12.012,edge,yok,,,,,,,0,,,38,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876446671,351.396,4.492,edge,yok,,,,,,,0,,,14,yol değişmedi
+S01,netem_delay_ms,0,basamak 22/27,1797876451163,355.888,11.998,edge,yok,,,,,,,0,,,42,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876463161,367.886,4.495,edge,yok,,,,,,,0,,,18,yol değişmedi
+S01,netem_delay_ms,300,basamak 23/27,1797876467656,372.381,12.009,edge,yok,,,,,,,0,,,41,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876479665,384.39,4.48,edge,yok,,,,,,,0,,,15,yol değişmedi
+S01,netem_delay_ms,100,basamak 24/27,1797876484145,388.87,12.002,edge,yok,,,,,,,0,,,41,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876496147,400.872,4.497,edge,yok,,,,,,,0,,,17,yol değişmedi
+S01,netem_delay_ms,150,basamak 25/27,1797876500644,405.369,12.002,edge,yok,,,,,,,0,,,41,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876512646,417.371,4.524,edge,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,400,basamak 26/27,1797876517170,421.895,11.976,edge,yok,,,,,,,0,,,44,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876529146,433.871,4.526,edge,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,50,basamak 27/27,1797876533672,438.397,11.988,edge,yok,,,,,,,0,,,44,yol değişmedi
+S01,netem_delay_ms,0,ara,1797876545660,450.385,23.895,edge,yok,,,,,,,0,,,73,yol değişmedi
+S01,netem_delay_ms,0,bitiş,1797876569555,474.28,1.792,edge,yok,,,,,,,0,,,0,olaydan sonra çıkarım yapılan pencere yok (sessizlik); karar gözlenemedi

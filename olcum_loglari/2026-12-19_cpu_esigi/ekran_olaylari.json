@@ -1,0 +1,45 @@
+{
+  "source": "telefon_gunlugu_ekran_olaylari.txt (screen_toggled)",
+  "unit": "oturum başlangıcından itibaren saniye",
+  "screen_off_timeout_ms": 60000,
+  "runs": {
+    "edge_1797706251536": {
+      "label": "edge",
+      "duration_s": 477.1,
+      "screen_off_s": [
+        [
+          197.3,
+          236.3
+        ]
+      ]
+    },
+    "cloud_1797708072640": {
+      "label": "cloud_raw",
+      "duration_s": 552.9,
+      "screen_off_s": [
+        [
+          291.0,
+          307.6
+        ],
+        [
+          523.5,
+          543.0
+        ]
+      ]
+    },
+    "cloud_1797709402182": {
+      "label": "cloud_mel",
+      "duration_s": 478.1,
+      "screen_off_s": [
+        [
+          60.3,
+          66.7
+        ],
+        [
+          76.9,
+          282.2
+        ]
+      ]
+    }
+  }
+}

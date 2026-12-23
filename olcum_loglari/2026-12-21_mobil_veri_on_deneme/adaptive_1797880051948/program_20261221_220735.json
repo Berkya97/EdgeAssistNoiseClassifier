@@ -1,0 +1,98 @@
+{
+  "program": "program_20261221_220735.csv",
+  "position": "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+  "volume": {
+    "percent": 70,
+    "db": -5.33,
+    "muted": false
+  },
+  "volume_after": {
+    "percent": 70,
+    "db": -5.33,
+    "muted": false
+  },
+  "note": "mobil_veri_on_deneme / adaptive",
+  "silent_test": false,
+  "calibration": false,
+  "speaker": null,
+  "seed": 1,
+  "fold": 9,
+  "per_class": 5,
+  "repeat": 1,
+  "gap_s": 1.5,
+  "gain_db": -3.0,
+  "clips_planned": 50,
+  "clips_played": 50,
+  "sources_per_class": {
+    "air_conditioner": 5,
+    "car_horn": 5,
+    "children_playing": 5,
+    "dog_bark": 5,
+    "drilling": 5,
+    "engine_idling": 5,
+    "gun_shot": 5,
+    "jackhammer": 4,
+    "siren": 5,
+    "street_music": 5
+  },
+  "audio_sha256": "dabc377d1f4a206afd20bfcf6bd08e9cf6df2e035d6c47445e2514ab37130a13",
+  "clipped_samples": 0,
+  "phone_run_file": "run_1797880051948.json",
+  "clock_offset_ms": -118.07,
+  "clock_before": {
+    "offset_ms": -117.16,
+    "max_error_ms": 0.74,
+    "n": 50,
+    "median_of_best_10_ms": -117.25,
+    "at_pc_ms": 1797879967227
+  },
+  "clock_after": {
+    "offset_ms": -118.99,
+    "max_error_ms": 0.8,
+    "n": 50,
+    "median_of_best_10_ms": -118.88,
+    "at_pc_ms": 1797880307100
+  },
+  "clock_after_error": null,
+  "playback": {
+    "start_ms": 1797880055894.3418,
+    "ms_per_sample": 0.02083333,
+    "played": 11995163,
+    "planned": 11995163,
+    "interrupted": false,
+    "ended_early": false,
+    "device": "Hoparlörler (2- Realtek(R) Audio)",
+    "device_channels": 2,
+    "wasapi_auto_convert": false,
+    "stream_latency_s": 0.022,
+    "clock_drift_ppm": -0.1,
+    "timing_residual_ms": {
+      "p50": 1.38,
+      "max": 4.26
+    },
+    "underflows": 0,
+    "underflow_at_samples": []
+  },
+  "computer": "Yavuz",
+  "command": [
+    "--out",
+    "<project>\\olcum_loglari\\2026-12-21_mobil_veri_on_deneme\\adaptive_bekliyor_220604",
+    "--volume",
+    "70",
+    "--position",
+    "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+    "--per-class",
+    "5",
+    "--seed",
+    "1",
+    "--repeat",
+    "1",
+    "--fold",
+    "9",
+    "--note",
+    "mobil_veri_on_deneme / adaptive",
+    "--serial",
+    "<phone-serial>",
+    "--wait-recording"
+  ]
+}

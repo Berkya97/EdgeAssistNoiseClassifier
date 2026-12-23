@@ -1,0 +1,1622 @@
+AttributeError: 'MessageFactory' object has no attribute 'GetPrototype'
+AttributeError: 'MessageFactory' object has no attribute 'GetPrototype'
+AttributeError: 'MessageFactory' object has no attribute 'GetPrototype'
+AttributeError: 'MessageFactory' object has no attribute 'GetPrototype'
+AttributeError: 'MessageFactory' object has no attribute 'GetPrototype'
+[server] BASE_DIR = <project>
+[server] Model dosyası: <project>\model.tflite
+[server] Etiket sayısı: 10 -> ['air_conditioner', 'car_horn', 'children_playing', 'dog_bark', 'drilling', 'engine_idling', 'gun_shot', 'jackhammer', 'siren', 'street_music']
+[server] norm_params: x_min=-80.0, x_max=3.814697265625e-06, range=8.000000e+01
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+[server] TFLite input  details: shape=[1, 64, 30, 1], dtype=<class 'numpy.float32'>
+[server] TFLite output details: shape=[1, 10], dtype=<class 'numpy.float32'>
+[server] sunucu_saklamali.csv oluşturuldu (başlık yazıldı).
+[server] Gelen ham ses kaydedilecek: olcum_loglari\2026-12-19_sunucu_ham_ses_kaydi\ham_ses_deneme
+[server] CNN14 yüklendi: sha256=2a26b228de222b96, hedef RMS=0.051255, RMS alt sınırı=0.0003, iş parçacığı=4
+[server] Yapay gecikme: delay=0.0 ms, jitter=0.0 ms (değiştirmek için /netem)
+[server] http://127.0.0.1:8011 üzerinde başlatılıyor...
+INFO:     Started server process [26412]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8011 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62334 - "GET /info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #0 rms=0.00104 kazanç=49.5 ön=21.3ms model=24.9ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.905)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #1 rms=0.00253 kazanç=20.2 ön=1.3ms model=20.3ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.628)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #2 rms=0.00370 kazanç=13.9 ön=1.0ms model=19.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.481)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #3 rms=0.00456 kazanç=11.2 ön=1.2ms model=18.8ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.492)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #4 rms=0.00521 kazanç=9.8 ön=0.9ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.726)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #5 rms=0.00523 kazanç=9.8 ön=1.0ms model=19.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.788)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #6 rms=0.00524 kazanç=9.8 ön=1.1ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.808)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #7 rms=0.00529 kazanç=9.7 ön=1.0ms model=19.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.791)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #8 rms=0.00539 kazanç=9.5 ön=0.9ms model=19.8ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.826)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #9 rms=0.00539 kazanç=9.5 ön=1.1ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.811)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #10 rms=0.00544 kazanç=9.4 ön=1.0ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.813)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #11 rms=0.00542 kazanç=9.5 ön=1.0ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.800)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #12 rms=0.00541 kazanç=9.5 ön=1.0ms model=19.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.822)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #13 rms=0.00476 kazanç=10.8 ön=1.2ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.758)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #14 rms=0.00384 kazanç=13.4 ön=1.0ms model=19.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.708)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #15 rms=0.00268 kazanç=19.1 ön=1.0ms model=20.3ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.709)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #16 rms=0.00032 kazanç=161.7 ön=1.1ms model=19.7ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.494)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #17 rms=0.00259 kazanç=19.8 ön=1.1ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> gun_shot (0.535)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #18 rms=0.00307 kazanç=16.7 ön=1.0ms model=22.0ms kuyruk=0.0ms sim=0.0ms ses=none -> air_conditioner (0.310)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #19 rms=0.00307 kazanç=16.7 ön=1.2ms model=24.4ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.562)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #20 rms=0.00433 kazanç=11.8 ön=2.2ms model=22.6ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.572)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #21 rms=0.00434 kazanç=11.8 ön=1.0ms model=21.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.324)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #22 rms=0.00307 kazanç=16.7 ön=1.0ms model=21.9ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.589)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #23 rms=0.00307 kazanç=16.7 ön=1.0ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.501)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #24 rms=0.00310 kazanç=16.5 ön=1.3ms model=20.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.357)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #25 rms=0.00307 kazanç=16.7 ön=1.1ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.464)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #26 rms=0.00435 kazanç=11.8 ön=1.1ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.397)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #27 rms=0.00435 kazanç=11.8 ön=1.3ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.293)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #28 rms=0.00308 kazanç=16.7 ön=1.3ms model=24.8ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.390)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #29 rms=0.00434 kazanç=11.8 ön=1.2ms model=21.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.440)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #30 rms=0.00307 kazanç=16.7 ön=1.0ms model=21.1ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.401)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #31 rms=0.00430 kazanç=11.9 ön=0.9ms model=20.7ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.640)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #32 rms=0.00435 kazanç=11.8 ön=1.0ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.372)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #33 rms=0.00309 kazanç=16.6 ön=1.0ms model=21.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.368)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #34 rms=0.00435 kazanç=11.8 ön=1.2ms model=19.7ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.527)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #35 rms=0.00435 kazanç=11.8 ön=1.0ms model=19.2ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.416)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #36 rms=0.00308 kazanç=16.6 ön=1.0ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.538)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #37 rms=0.00434 kazanç=11.8 ön=1.2ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.733)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #38 rms=0.00309 kazanç=16.6 ön=1.1ms model=21.6ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.399)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #39 rms=0.00308 kazanç=16.6 ön=1.2ms model=21.6ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.570)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #40 rms=0.00308 kazanç=16.6 ön=1.3ms model=19.9ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.670)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #41 rms=0.00073 kazanç=70.6 ön=1.1ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.634)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #42 rms=0.00123 kazanç=41.7 ön=1.2ms model=23.1ms kuyruk=0.1ms sim=0.0ms ses=none -> air_conditioner (0.257)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #43 rms=0.00189 kazanç=27.2 ön=1.1ms model=23.4ms kuyruk=0.1ms sim=0.0ms ses=none -> air_conditioner (0.218)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #44 rms=0.00201 kazanç=25.5 ön=1.1ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.319)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #45 rms=0.00194 kazanç=26.4 ön=0.9ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.438)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #46 rms=0.00175 kazanç=29.2 ön=1.3ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.319)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #47 rms=0.00129 kazanç=39.8 ön=1.0ms model=22.2ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.342)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #48 rms=0.00119 kazanç=43.2 ön=1.7ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.441)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #49 rms=0.00132 kazanç=38.9 ön=0.9ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.525)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #50 rms=0.00116 kazanç=44.1 ön=1.3ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.347)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #51 rms=0.00171 kazanç=30.0 ön=1.1ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.545)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #52 rms=0.00314 kazanç=16.3 ön=1.1ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.540)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #53 rms=0.00738 kazanç=6.9 ön=1.1ms model=19.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.624)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #54 rms=0.01518 kazanç=3.4 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.483)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #55 rms=0.01893 kazanç=2.7 ön=1.0ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.401)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #56 rms=0.01958 kazanç=2.6 ön=1.0ms model=25.1ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.626)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #57 rms=0.01881 kazanç=2.7 ön=1.1ms model=25.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.752)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #58 rms=0.01452 kazanç=3.5 ön=1.1ms model=25.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.875)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #59 rms=0.01169 kazanç=4.4 ön=1.1ms model=28.4ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.864)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #60 rms=0.01099 kazanç=4.7 ön=1.8ms model=36.3ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.856)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #61 rms=0.01087 kazanç=4.7 ön=1.3ms model=25.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.862)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #62 rms=0.00949 kazanç=5.4 ön=1.1ms model=26.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.891)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #63 rms=0.00681 kazanç=7.5 ön=1.8ms model=23.7ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.882)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #64 rms=0.00570 kazanç=9.0 ön=1.1ms model=21.9ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.857)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #65 rms=0.00465 kazanç=11.0 ön=1.1ms model=22.3ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.853)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #66 rms=0.00367 kazanç=14.0 ön=1.2ms model=24.9ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.858)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #67 rms=0.00292 kazanç=17.6 ön=1.1ms model=21.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.876)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #68 rms=0.00335 kazanç=15.3 ön=0.9ms model=21.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.905)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #69 rms=0.00589 kazanç=8.7 ön=1.0ms model=21.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.850)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #70 rms=0.01018 kazanç=5.0 ön=1.1ms model=23.2ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.783)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #71 rms=0.01220 kazanç=4.2 ön=1.4ms model=21.5ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.591)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #72 rms=0.01434 kazanç=3.6 ön=1.1ms model=22.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.480)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #73 rms=0.01459 kazanç=3.5 ön=1.2ms model=23.0ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.433)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #74 rms=0.01273 kazanç=4.0 ön=1.0ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.289)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #75 rms=0.01121 kazanç=4.6 ön=1.2ms model=21.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.288)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #76 rms=0.00735 kazanç=7.0 ön=1.2ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.360)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #77 rms=0.00570 kazanç=9.0 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.310)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #78 rms=0.00346 kazanç=14.8 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.466)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #79 rms=0.00262 kazanç=19.6 ön=1.1ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.624)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #80 rms=0.00222 kazanç=23.1 ön=1.2ms model=20.7ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.374)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #81 rms=0.00126 kazanç=40.7 ön=1.3ms model=21.4ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.785)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #82 rms=0.00106 kazanç=48.5 ön=1.1ms model=21.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.897)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #83 rms=0.00074 kazanç=69.6 ön=1.1ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.886)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #84 rms=0.00083 kazanç=61.5 ön=1.1ms model=20.9ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.358)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #85 rms=0.00138 kazanç=37.2 ön=1.1ms model=20.3ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.351)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #86 rms=0.00193 kazanç=26.6 ön=1.1ms model=20.4ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.419)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #87 rms=0.00205 kazanç=24.9 ön=1.2ms model=20.0ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.294)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #88 rms=0.00195 kazanç=26.3 ön=1.0ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.450)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #89 rms=0.00168 kazanç=30.5 ön=1.0ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.318)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #90 rms=0.00133 kazanç=38.5 ön=1.1ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.298)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #91 rms=0.00122 kazanç=41.9 ön=1.1ms model=20.7ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.297)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #92 rms=0.00138 kazanç=37.0 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.443)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #93 rms=0.00118 kazanç=43.5 ön=1.1ms model=20.0ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.377)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #94 rms=0.00182 kazanç=28.2 ön=1.1ms model=20.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.535)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #95 rms=0.00369 kazanç=13.9 ön=1.0ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.573)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #96 rms=0.00837 kazanç=6.1 ön=1.0ms model=21.9ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.487)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #97 rms=0.01585 kazanç=3.2 ön=1.4ms model=24.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.516)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #98 rms=0.01926 kazanç=2.7 ön=1.3ms model=23.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.577)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #99 rms=0.01973 kazanç=2.6 ön=1.1ms model=21.9ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.636)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #100 rms=0.01866 kazanç=2.7 ön=1.1ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.706)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #101 rms=0.01418 kazanç=3.6 ön=1.1ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.863)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #102 rms=0.01174 kazanç=4.4 ön=1.1ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.869)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #103 rms=0.01101 kazanç=4.7 ön=1.0ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.860)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #104 rms=0.01139 kazanç=4.5 ön=1.1ms model=19.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.748)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #105 rms=0.01008 kazanç=5.1 ön=1.0ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.788)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #106 rms=0.00768 kazanç=6.7 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.832)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #107 rms=0.00689 kazanç=7.4 ön=1.0ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.795)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #108 rms=0.00462 kazanç=11.1 ön=1.3ms model=20.5ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.846)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #109 rms=0.00358 kazanç=14.3 ön=1.1ms model=20.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.864)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #110 rms=0.00292 kazanç=17.6 ön=1.0ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.869)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #111 rms=0.00334 kazanç=15.3 ön=1.1ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.902)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #112 rms=0.00515 kazanç=9.9 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.908)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #113 rms=0.00996 kazanç=5.1 ön=1.6ms model=22.6ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.803)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #114 rms=0.01179 kazanç=4.3 ön=1.2ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.767)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #115 rms=0.01437 kazanç=3.6 ön=1.1ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.528)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #116 rms=0.01454 kazanç=3.5 ön=1.0ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.326)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #117 rms=0.01273 kazanç=4.0 ön=0.9ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.264)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #118 rms=0.01106 kazanç=4.6 ön=1.0ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.372)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #119 rms=0.00711 kazanç=7.2 ön=1.1ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.464)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #120 rms=0.00564 kazanç=9.1 ön=1.0ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.457)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #121 rms=0.00343 kazanç=14.9 ön=1.3ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.315)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #122 rms=0.00263 kazanç=19.5 ön=1.2ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.371)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #123 rms=0.00230 kazanç=22.2 ön=1.0ms model=20.9ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.460)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #124 rms=0.00142 kazanç=36.1 ön=1.1ms model=21.4ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.563)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #125 rms=0.00111 kazanç=46.4 ön=1.0ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.494)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #126 rms=0.00072 kazanç=70.9 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.657)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #127 rms=0.00033 kazanç=156.9 ön=1.0ms model=20.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.442)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #128 rms=0.00040 kazanç=128.7 ön=1.1ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.635)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #129 rms=0.00047 kazanç=108.5 ön=1.1ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.712)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #130 rms=0.00050 kazanç=103.0 ön=1.1ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.745)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #131 rms=0.00049 kazanç=104.4 ön=1.0ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.654)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #132 rms=0.00050 kazanç=103.3 ön=1.2ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.775)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #133 rms=0.00049 kazanç=104.7 ön=1.0ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.736)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #134 rms=0.00048 kazanç=106.0 ön=1.1ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.800)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #135 rms=0.00049 kazanç=104.7 ön=1.1ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.728)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #136 rms=0.00049 kazanç=105.4 ön=1.0ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.762)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #137 rms=0.00050 kazanç=103.1 ön=1.0ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.695)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #138 rms=0.00050 kazanç=102.6 ön=1.0ms model=20.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.757)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #139 rms=0.00050 kazanç=102.8 ön=1.1ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.741)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #140 rms=0.00050 kazanç=101.8 ön=1.0ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.827)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #141 rms=0.00051 kazanç=100.9 ön=0.9ms model=21.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.826)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #142 rms=0.00047 kazanç=109.5 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.812)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #143 rms=0.00039 kazanç=131.3 ön=1.0ms model=22.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.822)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #144 rms=0.00030 kazanç=169.1 ön=1.0ms model=21.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.836)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #145 rms=0.00057 kazanç=90.7 ön=1.0ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.623)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #146 rms=0.00095 kazanç=54.1 ön=1.1ms model=23.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.321)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #147 rms=0.00122 kazanç=42.2 ön=1.2ms model=23.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.610)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #148 rms=0.00146 kazanç=35.2 ön=1.1ms model=21.8ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.670)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #149 rms=0.00155 kazanç=33.1 ön=1.0ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.536)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #150 rms=0.00158 kazanç=32.5 ön=1.0ms model=21.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.505)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #151 rms=0.00158 kazanç=32.5 ön=0.9ms model=22.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.632)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #152 rms=0.00157 kazanç=32.6 ön=0.9ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.614)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #153 rms=0.00157 kazanç=32.7 ön=1.2ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.691)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #154 rms=0.00153 kazanç=33.4 ön=0.9ms model=22.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.711)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #155 rms=0.00157 kazanç=32.7 ön=1.1ms model=21.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.709)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #156 rms=0.00156 kazanç=32.8 ön=2.4ms model=21.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.740)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #157 rms=0.00152 kazanç=33.6 ön=0.9ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.654)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #158 rms=0.00158 kazanç=32.5 ön=1.0ms model=22.3ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.740)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #159 rms=0.00158 kazanç=32.4 ön=1.1ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.750)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #160 rms=0.00158 kazanç=32.4 ön=1.0ms model=19.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.712)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #161 rms=0.00148 kazanç=34.5 ön=1.0ms model=19.7ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.727)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #162 rms=0.00121 kazanç=42.3 ön=1.0ms model=18.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.722)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #163 rms=0.00091 kazanç=56.6 ön=1.1ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.854)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #164 rms=0.00041 kazanç=126.3 ön=1.1ms model=21.3ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.690)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #165 rms=0.00175 kazanç=29.3 ön=1.1ms model=21.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.598)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #166 rms=0.00293 kazanç=17.5 ön=1.4ms model=21.6ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.726)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #167 rms=0.00383 kazanç=13.4 ön=1.1ms model=22.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.674)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #168 rms=0.00443 kazanç=11.6 ön=1.2ms model=21.4ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.728)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #169 rms=0.00465 kazanç=11.0 ön=1.0ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.648)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #170 rms=0.00471 kazanç=10.9 ön=1.1ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.684)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #171 rms=0.00452 kazanç=11.3 ön=1.0ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.630)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #172 rms=0.00462 kazanç=11.1 ön=1.0ms model=23.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.577)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #173 rms=0.00463 kazanç=11.1 ön=1.1ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.751)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #174 rms=0.00463 kazanç=11.1 ön=1.0ms model=22.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.731)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #175 rms=0.00473 kazanç=10.8 ön=1.0ms model=21.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.722)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #176 rms=0.00479 kazanç=10.7 ön=1.1ms model=21.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.726)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #177 rms=0.00481 kazanç=10.7 ön=1.2ms model=24.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.762)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #178 rms=0.00472 kazanç=10.9 ön=1.1ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.726)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #179 rms=0.00470 kazanç=10.9 ön=1.0ms model=21.1ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.582)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #180 rms=0.00467 kazanç=11.0 ön=1.0ms model=22.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.641)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #181 rms=0.00418 kazanç=12.3 ön=1.0ms model=24.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.737)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #182 rms=0.00353 kazanç=14.5 ön=1.7ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.815)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #183 rms=0.00261 kazanç=19.7 ön=1.0ms model=22.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.699)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #184 rms=0.00098 kazanç=52.1 ön=1.1ms model=22.9ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.755)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #185 rms=0.00271 kazanç=18.9 ön=1.0ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.561)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #186 rms=0.00446 kazanç=11.5 ön=1.0ms model=22.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.355)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #187 rms=0.00577 kazanç=8.9 ön=1.1ms model=23.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.501)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #188 rms=0.00699 kazanç=7.3 ön=1.0ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.593)
+INFO:     127.0.0.1:62334 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #189 rms=0.00731 kazanç=7.0 ön=1.0ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.476)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #190 rms=0.00739 kazanç=6.9 ön=1.3ms model=21.1ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.460)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #191 rms=0.00750 kazanç=6.8 ön=1.3ms model=20.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.631)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #192 rms=0.00728 kazanç=7.0 ön=1.2ms model=22.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.634)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #193 rms=0.00726 kazanç=7.1 ön=1.0ms model=22.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.666)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #194 rms=0.00742 kazanç=6.9 ön=1.0ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.732)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #195 rms=0.00723 kazanç=7.1 ön=1.0ms model=21.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.692)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #196 rms=0.00735 kazanç=7.0 ön=1.3ms model=21.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.629)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #197 rms=0.00765 kazanç=6.7 ön=1.3ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.572)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #198 rms=0.00745 kazanç=6.9 ön=1.4ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.637)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #199 rms=0.00767 kazanç=6.7 ön=1.1ms model=20.1ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.745)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #200 rms=0.00764 kazanç=6.7 ön=1.2ms model=22.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.645)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #201 rms=0.00660 kazanç=7.8 ön=1.0ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.679)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #202 rms=0.00557 kazanç=9.2 ön=1.6ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.834)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #203 rms=0.00401 kazanç=12.8 ön=1.2ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.797)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #204 rms=0.00137 kazanç=37.5 ön=1.0ms model=21.7ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.401)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #205 rms=0.00031 kazanç=166.8 ön=1.0ms model=23.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.374)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #206 rms=0.00040 kazanç=129.6 ön=1.1ms model=23.9ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.531)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #207 rms=0.00046 kazanç=111.5 ön=1.1ms model=21.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.682)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #208 rms=0.00049 kazanç=103.7 ön=1.1ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.701)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #209 rms=0.00050 kazanç=102.3 ön=1.0ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.767)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #210 rms=0.00050 kazanç=102.1 ön=1.1ms model=21.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.796)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #211 rms=0.00052 kazanç=99.2 ön=1.1ms model=19.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.827)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #212 rms=0.00050 kazanç=101.7 ön=1.0ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.748)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #213 rms=0.00050 kazanç=102.6 ön=0.9ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.744)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #214 rms=0.00049 kazanç=103.9 ön=1.3ms model=22.2ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.594)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #215 rms=0.00048 kazanç=106.4 ön=1.4ms model=20.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.699)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #216 rms=0.00047 kazanç=108.3 ön=1.0ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.734)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #217 rms=0.00047 kazanç=109.2 ön=1.0ms model=20.7ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.726)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #218 rms=0.00047 kazanç=108.2 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.765)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #219 rms=0.00047 kazanç=108.1 ön=1.3ms model=21.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.779)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #220 rms=0.00044 kazanç=117.3 ön=1.0ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.678)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #221 rms=0.00037 kazanç=139.9 ön=1.1ms model=21.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.680)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #222 rms=0.00031 kazanç=166.5 ön=1.0ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.394)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #223 rms=0.00032 kazanç=160.7 ön=1.3ms model=21.2ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.455)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #224 rms=0.00032 kazanç=159.8 ön=1.1ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.728)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #225 rms=0.00032 kazanç=162.1 ön=1.2ms model=20.4ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.919)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #226 rms=0.00032 kazanç=161.5 ön=1.1ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.940)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #227 rms=0.00031 kazanç=162.7 ön=1.1ms model=20.3ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.914)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #228 rms=0.00032 kazanç=159.1 ön=1.0ms model=20.1ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.932)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #229 rms=0.00032 kazanç=157.9 ön=1.1ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.919)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #230 rms=0.00032 kazanç=159.0 ön=1.1ms model=21.3ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.924)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #231 rms=0.00030 kazanç=170.1 ön=1.1ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.945)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #232 rms=0.00082 kazanç=62.2 ön=1.1ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> air_conditioner (0.515)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #233 rms=0.00142 kazanç=36.2 ön=1.0ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> air_conditioner (0.664)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #234 rms=0.00182 kazanç=28.1 ön=1.1ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> air_conditioner (0.455)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #235 rms=0.00208 kazanç=24.7 ön=1.1ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> air_conditioner (0.329)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #236 rms=0.00228 kazanç=22.5 ön=1.1ms model=21.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.337)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #237 rms=0.00227 kazanç=22.6 ön=1.1ms model=21.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.366)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #238 rms=0.00227 kazanç=22.5 ön=1.1ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.313)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #239 rms=0.00227 kazanç=22.5 ön=1.1ms model=19.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.356)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #240 rms=0.00227 kazanç=22.5 ön=1.1ms model=21.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.292)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #241 rms=0.00227 kazanç=22.5 ön=1.0ms model=19.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.298)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #242 rms=0.00227 kazanç=22.5 ön=1.1ms model=20.3ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.213)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #243 rms=0.00227 kazanç=22.5 ön=1.1ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.212)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #244 rms=0.00204 kazanç=25.2 ön=1.0ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.208)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #245 rms=0.00168 kazanç=30.5 ön=1.1ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> gun_shot (0.232)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #246 rms=0.00136 kazanç=37.8 ön=1.1ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.157)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #247 rms=0.00071 kazanç=71.7 ön=0.9ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.249)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #248 rms=0.00572 kazanç=9.0 ön=1.4ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> car_horn (0.362)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #249 rms=0.00991 kazanç=5.2 ön=1.0ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> car_horn (0.321)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #250 rms=0.01285 kazanç=4.0 ön=1.0ms model=20.7ms kuyruk=0.2ms sim=0.0ms ses=none -> car_horn (0.252)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #251 rms=0.01524 kazanç=3.4 ön=1.1ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> car_horn (0.361)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #252 rms=0.01615 kazanç=3.2 ön=1.0ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.437)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #253 rms=0.01619 kazanç=3.2 ön=1.1ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.451)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #254 rms=0.01617 kazanç=3.2 ön=1.0ms model=20.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.486)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #255 rms=0.01600 kazanç=3.2 ön=1.1ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.544)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #256 rms=0.01586 kazanç=3.2 ön=1.2ms model=20.1ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.423)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #257 rms=0.01581 kazanç=3.2 ön=1.1ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.576)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #258 rms=0.01577 kazanç=3.3 ön=1.2ms model=21.3ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.624)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #259 rms=0.01589 kazanç=3.2 ön=1.0ms model=19.7ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.554)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #260 rms=0.01455 kazanç=3.5 ön=1.0ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.216)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #261 rms=0.01208 kazanç=4.2 ön=1.0ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.258)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #262 rms=0.00897 kazanç=5.7 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> car_horn (0.346)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #263 rms=0.00371 kazanç=13.8 ön=1.1ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.515)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #264 rms=0.00263 kazanç=19.5 ön=1.2ms model=20.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.227)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #265 rms=0.00432 kazanç=11.9 ön=1.0ms model=19.8ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.279)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #266 rms=0.00553 kazanç=9.3 ön=1.1ms model=20.4ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.470)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #267 rms=0.00628 kazanç=8.2 ön=1.0ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.261)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #268 rms=0.00677 kazanç=7.6 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.399)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #269 rms=0.00681 kazanç=7.5 ön=1.1ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.520)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #270 rms=0.00685 kazanç=7.5 ön=1.0ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.425)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #271 rms=0.00691 kazanç=7.4 ön=1.1ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.481)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #272 rms=0.00697 kazanç=7.4 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.363)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #273 rms=0.00700 kazanç=7.3 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.292)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #274 rms=0.00700 kazanç=7.3 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> children_playing (0.273)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #275 rms=0.00699 kazanç=7.3 ön=1.1ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> children_playing (0.259)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #276 rms=0.00623 kazanç=8.2 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.542)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #277 rms=0.00513 kazanç=10.0 ön=1.1ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.690)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #278 rms=0.00412 kazanç=12.5 ön=1.0ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.663)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #279 rms=0.00209 kazanç=24.5 ön=1.1ms model=19.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.536)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #280 rms=0.00626 kazanç=8.2 ön=0.9ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.524)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #281 rms=0.00984 kazanç=5.2 ön=1.0ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.362)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #282 rms=0.01241 kazanç=4.1 ön=1.0ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.342)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #283 rms=0.01454 kazanç=3.5 ön=1.1ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.369)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #284 rms=0.01495 kazanç=3.4 ön=1.1ms model=21.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.555)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #285 rms=0.01492 kazanç=3.4 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.607)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #286 rms=0.01491 kazanç=3.4 ön=1.2ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.380)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #287 rms=0.01491 kazanç=3.4 ön=1.0ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.328)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #288 rms=0.01493 kazanç=3.4 ön=0.9ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.316)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #289 rms=0.01497 kazanç=3.4 ön=1.2ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.332)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #290 rms=0.01502 kazanç=3.4 ön=1.0ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.412)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #291 rms=0.01502 kazanç=3.4 ön=1.4ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> car_horn (0.304)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #292 rms=0.01358 kazanç=3.8 ön=1.1ms model=19.2ms kuyruk=0.0ms sim=0.0ms ses=none -> car_horn (0.410)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #293 rms=0.01124 kazanç=4.6 ön=1.2ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> car_horn (0.290)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #294 rms=0.00827 kazanç=6.2 ön=1.2ms model=22.7ms kuyruk=0.0ms sim=0.0ms ses=none -> car_horn (0.340)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #295 rms=0.00332 kazanç=15.4 ön=1.0ms model=19.6ms kuyruk=0.0ms sim=0.0ms ses=none -> car_horn (0.219)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #296 rms=0.00295 kazanç=17.4 ön=1.1ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.440)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #297 rms=0.00455 kazanç=11.3 ön=1.0ms model=21.3ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.308)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #298 rms=0.00570 kazanç=9.0 ön=1.1ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.337)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #299 rms=0.00643 kazanç=8.0 ön=1.0ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.254)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #300 rms=0.00682 kazanç=7.5 ön=1.0ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.261)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #301 rms=0.00680 kazanç=7.5 ön=1.1ms model=19.7ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.416)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #302 rms=0.00681 kazanç=7.5 ön=1.1ms model=19.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.273)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #303 rms=0.00685 kazanç=7.5 ön=0.9ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.268)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #304 rms=0.00691 kazanç=7.4 ön=1.2ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.269)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #305 rms=0.00697 kazanç=7.4 ön=1.2ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.231)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #306 rms=0.00703 kazanç=7.3 ön=1.0ms model=19.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.270)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #307 rms=0.00707 kazanç=7.3 ön=0.9ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.299)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #308 rms=0.00707 kazanç=7.2 ön=1.0ms model=19.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.243)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #309 rms=0.00706 kazanç=7.3 ön=1.3ms model=19.9ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.301)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #310 rms=0.00704 kazanç=7.3 ön=1.0ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.247)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #311 rms=0.00702 kazanç=7.3 ön=1.2ms model=19.9ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.230)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #312 rms=0.00701 kazanç=7.3 ön=1.0ms model=19.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.284)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #313 rms=0.00700 kazanç=7.3 ön=1.2ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> children_playing (0.196)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #314 rms=0.00701 kazanç=7.3 ön=0.9ms model=19.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.196)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #315 rms=0.00702 kazanç=7.3 ön=1.0ms model=19.4ms kuyruk=0.0ms sim=0.0ms ses=none -> children_playing (0.188)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #316 rms=0.00704 kazanç=7.3 ön=1.0ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.267)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #317 rms=0.00706 kazanç=7.3 ön=1.0ms model=19.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.267)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #318 rms=0.00707 kazanç=7.2 ön=1.0ms model=19.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.370)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #319 rms=0.00709 kazanç=7.2 ön=1.0ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.399)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #320 rms=0.00710 kazanç=7.2 ön=1.0ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.408)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #321 rms=0.00712 kazanç=7.2 ön=1.2ms model=19.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.467)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #322 rms=0.00714 kazanç=7.2 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.431)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #323 rms=0.00718 kazanç=7.1 ön=1.1ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.415)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #324 rms=0.00721 kazanç=7.1 ön=1.0ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.417)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #325 rms=0.00723 kazanç=7.1 ön=1.3ms model=19.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.365)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #326 rms=0.00724 kazanç=7.1 ön=1.1ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.324)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #327 rms=0.00723 kazanç=7.1 ön=1.1ms model=19.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.320)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #328 rms=0.00722 kazanç=7.1 ön=1.0ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.314)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #329 rms=0.00720 kazanç=7.1 ön=1.0ms model=22.0ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.329)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #330 rms=0.00720 kazanç=7.1 ön=1.2ms model=19.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.282)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #331 rms=0.00720 kazanç=7.1 ön=1.0ms model=20.3ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.279)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #332 rms=0.00721 kazanç=7.1 ön=1.0ms model=23.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.250)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #333 rms=0.00722 kazanç=7.1 ön=1.3ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.301)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #334 rms=0.00722 kazanç=7.1 ön=1.0ms model=20.0ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.304)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #335 rms=0.00722 kazanç=7.1 ön=1.3ms model=20.5ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.290)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #336 rms=0.00653 kazanç=7.9 ön=1.1ms model=21.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.728)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #337 rms=0.00541 kazanç=9.5 ön=1.1ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.752)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #338 rms=0.00399 kazanç=12.8 ön=1.2ms model=19.9ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.707)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #339 rms=0.00162 kazanç=31.7 ön=1.0ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.610)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #340 rms=0.00033 kazanç=154.5 ön=1.2ms model=19.4ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.689)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #341 rms=0.00050 kazanç=102.1 ön=1.1ms model=23.4ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.603)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #342 rms=0.00060 kazanç=85.5 ön=1.2ms model=22.1ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.460)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #343 rms=0.00071 kazanç=72.3 ön=1.0ms model=22.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.204)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #344 rms=0.00075 kazanç=68.2 ön=1.2ms model=23.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.208)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #345 rms=0.00075 kazanç=68.1 ön=1.4ms model=28.1ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.237)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #346 rms=0.00075 kazanç=67.9 ön=1.7ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.311)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #347 rms=0.00076 kazanç=67.7 ön=1.2ms model=22.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.341)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #348 rms=0.00076 kazanç=67.5 ön=1.1ms model=21.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.414)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #349 rms=0.00076 kazanç=67.4 ön=1.1ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.444)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #350 rms=0.00076 kazanç=67.2 ön=1.1ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.613)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #351 rms=0.00076 kazanç=67.2 ön=1.1ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.421)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #352 rms=0.00071 kazanç=72.4 ön=1.0ms model=22.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.334)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #353 rms=0.00060 kazanç=86.1 ön=1.1ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.246)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #354 rms=0.00046 kazanç=112.3 ön=1.2ms model=23.1ms kuyruk=0.1ms sim=0.0ms ses=none -> street_music (0.229)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #355 rms=0.00310 kazanç=16.5 ön=1.0ms model=20.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.601)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #356 rms=0.00310 kazanç=16.5 ön=1.0ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.695)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #357 rms=0.00435 kazanç=11.8 ön=1.1ms model=20.1ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.599)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #358 rms=0.00438 kazanç=11.7 ön=1.0ms model=21.9ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.419)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #359 rms=0.00310 kazanç=16.6 ön=1.0ms model=19.4ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.577)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #360 rms=0.00438 kazanç=11.7 ön=1.0ms model=19.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.349)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #361 rms=0.00312 kazanç=16.4 ön=1.2ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.427)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #362 rms=0.00310 kazanç=16.5 ön=1.0ms model=21.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.602)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #363 rms=0.00438 kazanç=11.7 ön=1.2ms model=21.0ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.460)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #364 rms=0.00309 kazanç=16.6 ön=1.2ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.493)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #365 rms=0.00437 kazanç=11.7 ön=1.1ms model=22.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.443)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #366 rms=0.00437 kazanç=11.7 ön=1.1ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.396)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #367 rms=0.00309 kazanç=16.6 ön=1.2ms model=19.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.355)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #368 rms=0.00437 kazanç=11.7 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.526)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #369 rms=0.00309 kazanç=16.6 ön=1.2ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.406)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #370 rms=0.00309 kazanç=16.6 ön=1.1ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.449)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #371 rms=0.00437 kazanç=11.7 ön=1.1ms model=21.7ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.415)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #372 rms=0.00309 kazanç=16.6 ön=1.2ms model=21.1ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.496)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #373 rms=0.00437 kazanç=11.7 ön=1.1ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.469)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #374 rms=0.00437 kazanç=11.7 ön=1.3ms model=21.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.457)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #375 rms=0.00310 kazanç=16.5 ön=1.1ms model=20.7ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.347)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #376 rms=0.00310 kazanç=16.5 ön=1.3ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.659)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #377 rms=0.00154 kazanç=33.2 ön=1.1ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.812)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #378 rms=0.00309 kazanç=16.6 ön=1.1ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.402)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #379 rms=0.00412 kazanç=12.4 ön=1.1ms model=20.4ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.647)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #380 rms=0.00489 kazanç=10.5 ön=1.0ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.760)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #381 rms=0.00522 kazanç=9.8 ön=1.2ms model=20.7ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.723)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #382 rms=0.00518 kazanç=9.9 ön=1.2ms model=22.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.821)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #383 rms=0.00518 kazanç=9.9 ön=1.0ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.798)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #384 rms=0.00524 kazanç=9.8 ön=1.0ms model=23.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.824)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #385 rms=0.00536 kazanç=9.6 ön=1.0ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.837)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #386 rms=0.00538 kazanç=9.5 ön=1.6ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.791)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #387 rms=0.00541 kazanç=9.5 ön=1.1ms model=21.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.817)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #388 rms=0.00539 kazanç=9.5 ön=1.2ms model=21.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.739)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #389 rms=0.00511 kazanç=10.0 ön=1.3ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.684)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #390 rms=0.00438 kazanç=11.7 ön=1.1ms model=21.3ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.767)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #391 rms=0.00334 kazanç=15.3 ön=1.2ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.829)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #392 rms=0.00199 kazanç=25.8 ön=1.0ms model=21.7ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.492)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #393 rms=0.00104 kazanç=49.5 ön=1.1ms model=22.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.905)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #394 rms=0.00253 kazanç=20.2 ön=1.0ms model=23.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.628)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #395 rms=0.00370 kazanç=13.9 ön=1.1ms model=19.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.481)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #396 rms=0.00456 kazanç=11.2 ön=1.3ms model=22.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.492)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #397 rms=0.00521 kazanç=9.8 ön=1.0ms model=21.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.726)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #398 rms=0.00523 kazanç=9.8 ön=1.3ms model=20.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.788)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #399 rms=0.00524 kazanç=9.8 ön=1.1ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.808)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #400 rms=0.00529 kazanç=9.7 ön=1.0ms model=21.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.791)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #401 rms=0.00539 kazanç=9.5 ön=1.2ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.826)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #402 rms=0.00539 kazanç=9.5 ön=1.0ms model=19.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.811)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #403 rms=0.00544 kazanç=9.4 ön=1.1ms model=22.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.813)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #404 rms=0.00542 kazanç=9.5 ön=1.0ms model=23.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.800)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #405 rms=0.00541 kazanç=9.5 ön=1.0ms model=19.3ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.822)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #406 rms=0.00476 kazanç=10.8 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.758)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #407 rms=0.00384 kazanç=13.4 ön=1.0ms model=19.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.708)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #408 rms=0.00268 kazanç=19.1 ön=1.0ms model=19.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.709)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #409 rms=0.00032 kazanç=161.7 ön=1.1ms model=22.0ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.494)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #410 rms=0.00259 kazanç=19.8 ön=1.1ms model=19.7ms kuyruk=0.0ms sim=0.0ms ses=none -> gun_shot (0.535)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #411 rms=0.00307 kazanç=16.7 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> air_conditioner (0.310)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #412 rms=0.00307 kazanç=16.7 ön=1.1ms model=20.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.562)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #413 rms=0.00433 kazanç=11.8 ön=1.0ms model=21.3ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.572)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #414 rms=0.00434 kazanç=11.8 ön=1.1ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.324)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #415 rms=0.00307 kazanç=16.7 ön=1.0ms model=24.3ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.589)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #416 rms=0.00307 kazanç=16.7 ön=1.0ms model=21.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.501)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #417 rms=0.00310 kazanç=16.5 ön=1.0ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.357)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #418 rms=0.00307 kazanç=16.7 ön=1.0ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.464)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #419 rms=0.00435 kazanç=11.8 ön=1.0ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.397)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #420 rms=0.00435 kazanç=11.8 ön=1.1ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.293)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #421 rms=0.00308 kazanç=16.7 ön=0.9ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.390)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #422 rms=0.00434 kazanç=11.8 ön=1.1ms model=22.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.440)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #423 rms=0.00307 kazanç=16.7 ön=1.2ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.401)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #424 rms=0.00430 kazanç=11.9 ön=1.1ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.640)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #425 rms=0.00435 kazanç=11.8 ön=0.9ms model=23.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.372)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #426 rms=0.00309 kazanç=16.6 ön=1.1ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.368)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #427 rms=0.00435 kazanç=11.8 ön=1.1ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.527)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #428 rms=0.00435 kazanç=11.8 ön=1.0ms model=22.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.416)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #429 rms=0.00308 kazanç=16.6 ön=1.1ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.538)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #430 rms=0.00434 kazanç=11.8 ön=1.4ms model=20.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.733)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #431 rms=0.00309 kazanç=16.6 ön=1.1ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.399)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #432 rms=0.00308 kazanç=16.6 ön=1.2ms model=20.3ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.570)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #433 rms=0.00308 kazanç=16.6 ön=1.0ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.670)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #434 rms=0.00073 kazanç=70.6 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.634)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #435 rms=0.00123 kazanç=41.7 ön=1.0ms model=20.5ms kuyruk=0.1ms sim=0.0ms ses=none -> air_conditioner (0.257)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #436 rms=0.00189 kazanç=27.2 ön=1.0ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> air_conditioner (0.218)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #437 rms=0.00201 kazanç=25.5 ön=1.0ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.319)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #438 rms=0.00194 kazanç=26.4 ön=1.0ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.438)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #439 rms=0.00175 kazanç=29.2 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.319)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #440 rms=0.00129 kazanç=39.8 ön=1.0ms model=20.4ms kuyruk=0.1ms sim=0.0ms ses=none -> street_music (0.342)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #441 rms=0.00119 kazanç=43.2 ön=1.1ms model=22.5ms kuyruk=0.1ms sim=0.0ms ses=none -> street_music (0.441)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #442 rms=0.00132 kazanç=38.9 ön=1.1ms model=21.9ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.525)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #443 rms=0.00116 kazanç=44.1 ön=1.1ms model=22.0ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.347)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #444 rms=0.00171 kazanç=30.0 ön=1.0ms model=21.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.545)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #445 rms=0.00314 kazanç=16.3 ön=1.0ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.540)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #446 rms=0.00738 kazanç=6.9 ön=1.0ms model=21.7ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.624)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #447 rms=0.01518 kazanç=3.4 ön=1.0ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.483)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #448 rms=0.01893 kazanç=2.7 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.401)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #449 rms=0.01958 kazanç=2.6 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.626)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #450 rms=0.01881 kazanç=2.7 ön=1.1ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.752)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #451 rms=0.01452 kazanç=3.5 ön=1.3ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.875)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #452 rms=0.01169 kazanç=4.4 ön=1.1ms model=21.0ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.864)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #453 rms=0.01099 kazanç=4.7 ön=1.2ms model=20.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.856)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #454 rms=0.01087 kazanç=4.7 ön=1.4ms model=20.7ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.862)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #455 rms=0.00949 kazanç=5.4 ön=1.1ms model=21.9ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.891)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #456 rms=0.00681 kazanç=7.5 ön=1.1ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.882)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #457 rms=0.00570 kazanç=9.0 ön=1.0ms model=19.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.857)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #458 rms=0.00465 kazanç=11.0 ön=1.1ms model=20.6ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.853)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #459 rms=0.00367 kazanç=14.0 ön=1.1ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.858)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #460 rms=0.00292 kazanç=17.6 ön=1.2ms model=20.0ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.876)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #461 rms=0.00335 kazanç=15.3 ön=1.0ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.905)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #462 rms=0.00589 kazanç=8.7 ön=1.0ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.850)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #463 rms=0.01018 kazanç=5.0 ön=1.1ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.783)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #464 rms=0.01220 kazanç=4.2 ön=1.1ms model=19.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.591)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #465 rms=0.01434 kazanç=3.6 ön=1.1ms model=20.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.480)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #466 rms=0.01459 kazanç=3.5 ön=1.0ms model=21.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.433)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #467 rms=0.01273 kazanç=4.0 ön=1.0ms model=19.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.289)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #468 rms=0.01121 kazanç=4.6 ön=1.0ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.288)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #469 rms=0.00735 kazanç=7.0 ön=1.1ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.360)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #470 rms=0.00570 kazanç=9.0 ön=1.0ms model=19.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.310)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #471 rms=0.00346 kazanç=14.8 ön=1.0ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.466)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #472 rms=0.00262 kazanç=19.6 ön=1.0ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.624)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #473 rms=0.00222 kazanç=23.1 ön=1.0ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.374)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #474 rms=0.00126 kazanç=40.7 ön=1.1ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.785)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #475 rms=0.00106 kazanç=48.5 ön=1.0ms model=20.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.897)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #476 rms=0.00074 kazanç=69.6 ön=1.0ms model=20.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.886)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #477 rms=0.00083 kazanç=61.5 ön=1.0ms model=19.9ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.358)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #478 rms=0.00138 kazanç=37.2 ön=1.1ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.351)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #479 rms=0.00193 kazanç=26.6 ön=1.1ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.419)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #480 rms=0.00205 kazanç=24.9 ön=1.0ms model=19.8ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.294)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #481 rms=0.00195 kazanç=26.3 ön=1.1ms model=21.2ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.450)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #482 rms=0.00168 kazanç=30.5 ön=1.0ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.318)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #483 rms=0.00133 kazanç=38.5 ön=1.0ms model=21.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.298)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #484 rms=0.00122 kazanç=41.9 ön=1.1ms model=19.9ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.297)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #485 rms=0.00138 kazanç=37.0 ön=0.9ms model=19.8ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.443)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #486 rms=0.00118 kazanç=43.5 ön=1.0ms model=19.9ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.377)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #487 rms=0.00182 kazanç=28.2 ön=0.9ms model=19.9ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.535)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #488 rms=0.00369 kazanç=13.9 ön=1.1ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.573)
+INFO:     127.0.0.1:62353 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #489 rms=0.00837 kazanç=6.1 ön=1.0ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.487)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #490 rms=0.01585 kazanç=3.2 ön=2.4ms model=28.8ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.516)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #491 rms=0.01926 kazanç=2.7 ön=1.1ms model=19.3ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.577)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #492 rms=0.01973 kazanç=2.6 ön=1.1ms model=24.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.636)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #493 rms=0.01866 kazanç=2.7 ön=1.1ms model=26.9ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.706)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #494 rms=0.01418 kazanç=3.6 ön=2.2ms model=29.7ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.863)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #495 rms=0.01174 kazanç=4.4 ön=1.1ms model=29.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.869)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #496 rms=0.01101 kazanç=4.7 ön=1.4ms model=44.7ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.860)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #497 rms=0.01139 kazanç=4.5 ön=2.0ms model=43.9ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.748)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #498 rms=0.01008 kazanç=5.1 ön=2.0ms model=38.7ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.788)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #499 rms=0.00768 kazanç=6.7 ön=1.2ms model=27.0ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.832)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #500 rms=0.00689 kazanç=7.4 ön=1.2ms model=25.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.795)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #501 rms=0.00462 kazanç=11.1 ön=1.3ms model=22.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.846)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #502 rms=0.00358 kazanç=14.3 ön=1.2ms model=24.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.864)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #503 rms=0.00292 kazanç=17.6 ön=1.8ms model=22.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.869)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #504 rms=0.00334 kazanç=15.3 ön=1.2ms model=22.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.902)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #505 rms=0.00515 kazanç=9.9 ön=1.0ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.908)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #506 rms=0.00996 kazanç=5.1 ön=1.1ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.803)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #507 rms=0.01179 kazanç=4.3 ön=1.0ms model=19.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.767)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #508 rms=0.01437 kazanç=3.6 ön=0.9ms model=22.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.528)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #509 rms=0.01454 kazanç=3.5 ön=1.2ms model=24.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.326)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #510 rms=0.01273 kazanç=4.0 ön=2.1ms model=28.2ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.264)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #511 rms=0.01106 kazanç=4.6 ön=1.3ms model=33.4ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.372)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #512 rms=0.00711 kazanç=7.2 ön=1.8ms model=46.6ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.464)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #513 rms=0.00564 kazanç=9.1 ön=2.1ms model=42.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.457)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #514 rms=0.00343 kazanç=14.9 ön=1.3ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.315)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #515 rms=0.00263 kazanç=19.5 ön=1.2ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.371)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #516 rms=0.00230 kazanç=22.2 ön=1.3ms model=23.2ms kuyruk=0.2ms sim=0.0ms ses=none -> drilling (0.460)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #517 rms=0.00142 kazanç=36.1 ön=1.1ms model=24.3ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.563)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #518 rms=0.00111 kazanç=46.4 ön=1.0ms model=22.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.494)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #519 rms=0.00072 kazanç=70.9 ön=1.4ms model=20.1ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.657)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #520 rms=0.00033 kazanç=156.9 ön=1.0ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.442)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #521 rms=0.00040 kazanç=128.7 ön=1.4ms model=22.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.635)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #522 rms=0.00047 kazanç=108.5 ön=1.3ms model=25.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.712)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #523 rms=0.00050 kazanç=103.0 ön=2.7ms model=41.5ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.745)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #524 rms=0.00049 kazanç=104.4 ön=2.0ms model=47.8ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.654)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #525 rms=0.00050 kazanç=103.3 ön=1.8ms model=44.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.775)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #526 rms=0.00049 kazanç=104.7 ön=1.8ms model=44.8ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.736)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #527 rms=0.00048 kazanç=106.0 ön=1.9ms model=34.9ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.800)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #528 rms=0.00049 kazanç=104.7 ön=1.8ms model=34.8ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.728)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #529 rms=0.00049 kazanç=105.4 ön=1.3ms model=21.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.762)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #530 rms=0.00050 kazanç=103.1 ön=1.1ms model=21.6ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.695)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #531 rms=0.00050 kazanç=102.6 ön=1.0ms model=20.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.757)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #532 rms=0.00050 kazanç=102.8 ön=1.1ms model=20.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.741)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #533 rms=0.00050 kazanç=101.8 ön=1.1ms model=22.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.827)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #534 rms=0.00051 kazanç=100.9 ön=1.2ms model=22.2ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.826)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #535 rms=0.00047 kazanç=109.5 ön=1.0ms model=21.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.812)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #536 rms=0.00039 kazanç=131.3 ön=1.8ms model=27.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.822)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #537 rms=0.00030 kazanç=169.1 ön=1.9ms model=27.8ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.836)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #538 rms=0.00057 kazanç=90.7 ön=1.3ms model=26.5ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.623)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #539 rms=0.00095 kazanç=54.1 ön=1.8ms model=27.7ms kuyruk=0.2ms sim=0.0ms ses=none -> drilling (0.321)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #540 rms=0.00122 kazanç=42.2 ön=1.4ms model=27.7ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.610)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #541 rms=0.00146 kazanç=35.2 ön=1.2ms model=33.5ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.670)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #542 rms=0.00155 kazanç=33.1 ön=1.3ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.536)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #543 rms=0.00158 kazanç=32.5 ön=1.4ms model=20.6ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.505)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #544 rms=0.00158 kazanç=32.5 ön=1.1ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.632)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #545 rms=0.00157 kazanç=32.6 ön=1.4ms model=19.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.614)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #546 rms=0.00157 kazanç=32.7 ön=1.0ms model=19.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.691)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #547 rms=0.00153 kazanç=33.4 ön=1.0ms model=20.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.711)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #548 rms=0.00157 kazanç=32.7 ön=1.1ms model=22.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.709)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #549 rms=0.00156 kazanç=32.8 ön=1.2ms model=21.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.740)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #550 rms=0.00152 kazanç=33.6 ön=1.0ms model=21.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.654)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #551 rms=0.00158 kazanç=32.5 ön=0.9ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.740)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #552 rms=0.00158 kazanç=32.4 ön=1.1ms model=23.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.750)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #553 rms=0.00158 kazanç=32.4 ön=0.9ms model=19.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.712)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #554 rms=0.00148 kazanç=34.5 ön=1.0ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.727)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #555 rms=0.00121 kazanç=42.3 ön=1.0ms model=21.1ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.722)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #556 rms=0.00091 kazanç=56.6 ön=1.5ms model=19.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.854)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #557 rms=0.00041 kazanç=126.3 ön=1.0ms model=19.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.690)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #558 rms=0.00175 kazanç=29.3 ön=1.0ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.598)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #559 rms=0.00293 kazanç=17.5 ön=1.0ms model=19.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.726)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #560 rms=0.00383 kazanç=13.4 ön=1.5ms model=24.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.674)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #561 rms=0.00443 kazanç=11.6 ön=1.1ms model=19.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.728)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #562 rms=0.00465 kazanç=11.0 ön=1.0ms model=19.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.648)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #563 rms=0.00471 kazanç=10.9 ön=1.0ms model=22.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.684)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #564 rms=0.00452 kazanç=11.3 ön=1.2ms model=21.4ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.630)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #565 rms=0.00462 kazanç=11.1 ön=1.1ms model=23.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.577)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #566 rms=0.00463 kazanç=11.1 ön=1.1ms model=20.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.751)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #567 rms=0.00463 kazanç=11.1 ön=1.4ms model=20.2ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.731)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #568 rms=0.00473 kazanç=10.8 ön=1.1ms model=20.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.722)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #569 rms=0.00479 kazanç=10.7 ön=1.8ms model=20.9ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.726)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #570 rms=0.00481 kazanç=10.7 ön=1.2ms model=21.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.762)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #571 rms=0.00472 kazanç=10.9 ön=1.0ms model=19.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.726)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #572 rms=0.00470 kazanç=10.9 ön=1.0ms model=20.9ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.582)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #573 rms=0.00467 kazanç=11.0 ön=0.9ms model=21.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.641)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #574 rms=0.00418 kazanç=12.3 ön=1.1ms model=21.3ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.737)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #575 rms=0.00353 kazanç=14.5 ön=0.9ms model=23.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.815)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #576 rms=0.00261 kazanç=19.7 ön=1.1ms model=25.3ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.699)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #577 rms=0.00098 kazanç=52.1 ön=1.9ms model=19.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.755)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #578 rms=0.00271 kazanç=18.9 ön=0.9ms model=19.1ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.561)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #579 rms=0.00446 kazanç=11.5 ön=1.0ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.355)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #580 rms=0.00577 kazanç=8.9 ön=1.0ms model=19.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.501)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #581 rms=0.00699 kazanç=7.3 ön=1.1ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.593)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #582 rms=0.00731 kazanç=7.0 ön=1.0ms model=21.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.476)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #583 rms=0.00739 kazanç=6.9 ön=1.1ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.460)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #584 rms=0.00750 kazanç=6.8 ön=1.0ms model=20.9ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.631)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #585 rms=0.00728 kazanç=7.0 ön=1.1ms model=25.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.634)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #586 rms=0.00726 kazanç=7.1 ön=1.0ms model=21.1ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.666)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #587 rms=0.00742 kazanç=6.9 ön=1.2ms model=23.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.732)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #588 rms=0.00723 kazanç=7.1 ön=1.2ms model=27.4ms kuyruk=0.2ms sim=0.0ms ses=none -> drilling (0.692)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #589 rms=0.00735 kazanç=7.0 ön=1.3ms model=21.5ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.629)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #590 rms=0.00765 kazanç=6.7 ön=1.0ms model=26.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.572)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #591 rms=0.00745 kazanç=6.9 ön=0.9ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.637)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #592 rms=0.00767 kazanç=6.7 ön=1.2ms model=20.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.745)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #593 rms=0.00764 kazanç=6.7 ön=1.1ms model=19.9ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.645)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #594 rms=0.00660 kazanç=7.8 ön=1.2ms model=23.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.679)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #595 rms=0.00557 kazanç=9.2 ön=1.0ms model=22.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.834)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #596 rms=0.00401 kazanç=12.8 ön=1.4ms model=22.1ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.797)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #597 rms=0.00137 kazanç=37.5 ön=1.0ms model=20.3ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.401)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #598 rms=0.00031 kazanç=166.8 ön=1.0ms model=20.1ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.374)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #599 rms=0.00040 kazanç=129.6 ön=1.0ms model=26.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.531)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #600 rms=0.00046 kazanç=111.5 ön=0.9ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.682)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #601 rms=0.00049 kazanç=103.7 ön=1.1ms model=20.8ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.701)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #602 rms=0.00050 kazanç=102.3 ön=1.0ms model=25.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.767)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #603 rms=0.00050 kazanç=102.1 ön=0.9ms model=22.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.796)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #604 rms=0.00052 kazanç=99.2 ön=1.2ms model=21.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.827)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #605 rms=0.00050 kazanç=101.7 ön=1.0ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.748)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #606 rms=0.00050 kazanç=102.6 ön=1.6ms model=19.5ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.744)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #607 rms=0.00049 kazanç=103.9 ön=1.0ms model=24.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.594)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #608 rms=0.00048 kazanç=106.4 ön=1.0ms model=21.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.699)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #609 rms=0.00047 kazanç=108.3 ön=1.0ms model=23.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.734)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #610 rms=0.00047 kazanç=109.2 ön=1.1ms model=22.6ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.726)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #611 rms=0.00047 kazanç=108.2 ön=1.1ms model=23.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.765)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #612 rms=0.00047 kazanç=108.1 ön=1.0ms model=26.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.779)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #613 rms=0.00044 kazanç=117.3 ön=1.6ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.678)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #614 rms=0.00037 kazanç=139.9 ön=1.1ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.680)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #615 rms=0.00031 kazanç=166.5 ön=1.1ms model=22.2ms kuyruk=0.1ms sim=0.0ms ses=none -> street_music (0.394)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #616 rms=0.00032 kazanç=160.7 ön=1.0ms model=22.0ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.455)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #617 rms=0.00032 kazanç=159.8 ön=1.1ms model=20.4ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.728)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #618 rms=0.00032 kazanç=162.1 ön=1.0ms model=22.8ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.919)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #619 rms=0.00032 kazanç=161.5 ön=1.0ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.940)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #620 rms=0.00031 kazanç=162.7 ön=1.3ms model=23.0ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.914)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #621 rms=0.00032 kazanç=159.1 ön=1.0ms model=32.8ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.932)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #622 rms=0.00032 kazanç=157.9 ön=1.5ms model=21.8ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.919)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #623 rms=0.00032 kazanç=159.0 ön=1.1ms model=22.8ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.924)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #624 rms=0.00030 kazanç=170.1 ön=2.1ms model=20.8ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.945)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #625 rms=0.00082 kazanç=62.2 ön=1.3ms model=22.2ms kuyruk=0.1ms sim=0.0ms ses=none -> air_conditioner (0.515)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #626 rms=0.00142 kazanç=36.2 ön=1.0ms model=19.9ms kuyruk=0.1ms sim=0.0ms ses=none -> air_conditioner (0.664)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #627 rms=0.00182 kazanç=28.1 ön=1.3ms model=19.6ms kuyruk=0.1ms sim=0.0ms ses=none -> air_conditioner (0.455)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #628 rms=0.00208 kazanç=24.7 ön=1.0ms model=25.7ms kuyruk=0.0ms sim=0.0ms ses=none -> air_conditioner (0.329)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #629 rms=0.00228 kazanç=22.5 ön=2.0ms model=21.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.337)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #630 rms=0.00227 kazanç=22.6 ön=1.6ms model=20.6ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.366)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #631 rms=0.00227 kazanç=22.5 ön=1.6ms model=23.5ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.313)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #632 rms=0.00227 kazanç=22.5 ön=1.0ms model=21.2ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.356)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #633 rms=0.00227 kazanç=22.5 ön=1.1ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.292)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #634 rms=0.00227 kazanç=22.5 ön=1.1ms model=22.4ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.298)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #635 rms=0.00227 kazanç=22.5 ön=1.5ms model=20.1ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.213)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #636 rms=0.00227 kazanç=22.5 ön=1.0ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.212)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #637 rms=0.00204 kazanç=25.2 ön=1.2ms model=20.8ms kuyruk=0.1ms sim=0.0ms ses=none -> street_music (0.208)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #638 rms=0.00168 kazanç=30.5 ön=0.9ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> gun_shot (0.232)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #639 rms=0.00136 kazanç=37.8 ön=1.4ms model=21.7ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.157)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #640 rms=0.00071 kazanç=71.7 ön=0.9ms model=19.4ms kuyruk=0.0ms sim=0.0ms ses=none -> street_music (0.249)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #641 rms=0.00572 kazanç=9.0 ön=2.2ms model=22.3ms kuyruk=0.1ms sim=0.0ms ses=none -> car_horn (0.362)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #642 rms=0.00991 kazanç=5.2 ön=3.3ms model=25.5ms kuyruk=0.1ms sim=0.0ms ses=none -> car_horn (0.321)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #643 rms=0.01285 kazanç=4.0 ön=2.4ms model=37.9ms kuyruk=0.1ms sim=0.0ms ses=none -> car_horn (0.252)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #644 rms=0.01524 kazanç=3.4 ön=3.4ms model=26.5ms kuyruk=0.2ms sim=0.0ms ses=none -> car_horn (0.361)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #645 rms=0.01615 kazanç=3.2 ön=1.3ms model=21.7ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.437)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #646 rms=0.01619 kazanç=3.2 ön=1.0ms model=21.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.451)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #647 rms=0.01617 kazanç=3.2 ön=1.0ms model=22.3ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.486)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #648 rms=0.01600 kazanç=3.2 ön=1.0ms model=20.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.544)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #649 rms=0.01586 kazanç=3.2 ön=1.1ms model=23.1ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.423)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #650 rms=0.01581 kazanç=3.2 ön=1.3ms model=18.6ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.576)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #651 rms=0.01577 kazanç=3.3 ön=1.8ms model=20.1ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.624)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #652 rms=0.01589 kazanç=3.2 ön=1.4ms model=18.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.554)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #653 rms=0.01455 kazanç=3.5 ön=3.6ms model=21.8ms kuyruk=0.5ms sim=0.0ms ses=none -> dog_bark (0.216)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #654 rms=0.01208 kazanç=4.2 ön=1.9ms model=18.9ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.258)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #655 rms=0.00897 kazanç=5.7 ön=1.5ms model=21.8ms kuyruk=0.0ms sim=0.0ms ses=none -> car_horn (0.346)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #656 rms=0.00371 kazanç=13.8 ön=1.2ms model=19.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.515)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #657 rms=0.00263 kazanç=19.5 ön=1.3ms model=20.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.227)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #658 rms=0.00432 kazanç=11.9 ön=1.0ms model=20.0ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.279)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #659 rms=0.00553 kazanç=9.3 ön=1.4ms model=21.4ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.470)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #660 rms=0.00628 kazanç=8.2 ön=1.3ms model=19.0ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.261)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #661 rms=0.00677 kazanç=7.6 ön=1.2ms model=19.7ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.399)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #662 rms=0.00681 kazanç=7.5 ön=1.0ms model=17.9ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.520)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #663 rms=0.00685 kazanç=7.5 ön=2.6ms model=22.3ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.425)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #664 rms=0.00691 kazanç=7.4 ön=1.5ms model=23.3ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.481)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #665 rms=0.00697 kazanç=7.4 ön=2.0ms model=24.9ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.363)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #666 rms=0.00700 kazanç=7.3 ön=1.6ms model=29.6ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.292)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #667 rms=0.00700 kazanç=7.3 ön=1.6ms model=38.2ms kuyruk=0.1ms sim=0.0ms ses=none -> children_playing (0.273)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #668 rms=0.00699 kazanç=7.3 ön=3.8ms model=43.3ms kuyruk=0.2ms sim=0.0ms ses=none -> children_playing (0.259)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #669 rms=0.00623 kazanç=8.2 ön=1.2ms model=25.9ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.542)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #670 rms=0.00513 kazanç=10.0 ön=1.2ms model=30.4ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.690)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #671 rms=0.00412 kazanç=12.5 ön=3.9ms model=38.1ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.663)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #672 rms=0.00209 kazanç=24.5 ön=2.1ms model=32.0ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.536)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #673 rms=0.00626 kazanç=8.2 ön=1.4ms model=37.1ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.524)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #674 rms=0.00984 kazanç=5.2 ön=3.5ms model=31.2ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.362)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #675 rms=0.01241 kazanç=4.1 ön=3.5ms model=39.2ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.342)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #676 rms=0.01454 kazanç=3.5 ön=1.2ms model=21.7ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.369)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #677 rms=0.01495 kazanç=3.4 ön=3.7ms model=31.1ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.555)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #678 rms=0.01492 kazanç=3.4 ön=3.5ms model=35.6ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.607)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #679 rms=0.01491 kazanç=3.4 ön=3.4ms model=38.6ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.380)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #680 rms=0.01491 kazanç=3.4 ön=5.0ms model=28.8ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.328)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #681 rms=0.01493 kazanç=3.4 ön=4.3ms model=41.7ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.316)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #682 rms=0.01497 kazanç=3.4 ön=3.1ms model=41.5ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.332)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #683 rms=0.01502 kazanç=3.4 ön=1.3ms model=23.5ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.412)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #684 rms=0.01502 kazanç=3.4 ön=1.1ms model=28.5ms kuyruk=0.1ms sim=0.0ms ses=none -> car_horn (0.304)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #685 rms=0.01358 kazanç=3.8 ön=1.2ms model=28.4ms kuyruk=0.1ms sim=0.0ms ses=none -> car_horn (0.410)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #686 rms=0.01124 kazanç=4.6 ön=3.8ms model=35.3ms kuyruk=0.1ms sim=0.0ms ses=none -> car_horn (0.290)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #687 rms=0.00827 kazanç=6.2 ön=4.6ms model=45.3ms kuyruk=0.1ms sim=0.0ms ses=none -> car_horn (0.340)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #688 rms=0.00332 kazanç=15.4 ön=1.1ms model=30.8ms kuyruk=0.1ms sim=0.0ms ses=none -> car_horn (0.219)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #689 rms=0.00295 kazanç=17.4 ön=4.1ms model=35.6ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.440)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #690 rms=0.00455 kazanç=11.3 ön=1.5ms model=26.4ms kuyruk=0.0ms sim=0.0ms ses=none -> engine_idling (0.308)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #691 rms=0.00570 kazanç=9.0 ön=4.1ms model=32.8ms kuyruk=0.6ms sim=0.0ms ses=none -> siren (0.337)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #692 rms=0.00643 kazanç=8.0 ön=1.4ms model=31.0ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.254)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #693 rms=0.00682 kazanç=7.5 ön=3.9ms model=37.5ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.261)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #694 rms=0.00680 kazanç=7.5 ön=1.5ms model=29.4ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.416)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #695 rms=0.00681 kazanç=7.5 ön=3.0ms model=29.3ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.273)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #696 rms=0.00685 kazanç=7.5 ön=2.8ms model=37.4ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.268)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #697 rms=0.00691 kazanç=7.4 ön=1.1ms model=21.1ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.269)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #698 rms=0.00697 kazanç=7.4 ön=2.5ms model=32.8ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.231)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #699 rms=0.00703 kazanç=7.3 ön=2.6ms model=32.8ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.270)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #700 rms=0.00707 kazanç=7.3 ön=1.2ms model=30.2ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.299)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #701 rms=0.00707 kazanç=7.2 ön=1.5ms model=26.6ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.243)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #702 rms=0.00706 kazanç=7.3 ön=2.1ms model=35.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.301)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #703 rms=0.00704 kazanç=7.3 ön=2.2ms model=32.6ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.247)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #704 rms=0.00702 kazanç=7.3 ön=4.2ms model=29.4ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.230)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #705 rms=0.00701 kazanç=7.3 ön=1.2ms model=28.5ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.284)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #706 rms=0.00700 kazanç=7.3 ön=2.3ms model=33.9ms kuyruk=0.1ms sim=0.0ms ses=none -> children_playing (0.196)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #707 rms=0.00701 kazanç=7.3 ön=4.2ms model=37.9ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.196)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #708 rms=0.00702 kazanç=7.3 ön=1.3ms model=27.8ms kuyruk=0.1ms sim=0.0ms ses=none -> children_playing (0.188)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #709 rms=0.00704 kazanç=7.3 ön=3.0ms model=32.3ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.267)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #710 rms=0.00706 kazanç=7.3 ön=1.4ms model=30.1ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.267)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #711 rms=0.00707 kazanç=7.2 ön=2.7ms model=36.8ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.370)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #712 rms=0.00709 kazanç=7.2 ön=1.7ms model=28.0ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.399)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #713 rms=0.00710 kazanç=7.2 ön=2.1ms model=47.2ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.408)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #714 rms=0.00712 kazanç=7.2 ön=1.7ms model=30.1ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.467)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #715 rms=0.00714 kazanç=7.2 ön=2.3ms model=43.5ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.431)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #716 rms=0.00718 kazanç=7.1 ön=1.3ms model=20.4ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.415)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #717 rms=0.00721 kazanç=7.1 ön=2.3ms model=29.1ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.417)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #718 rms=0.00723 kazanç=7.1 ön=4.1ms model=41.3ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.365)
+INFO:     127.0.0.1:62379 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #719 rms=0.00724 kazanç=7.1 ön=1.8ms model=30.7ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.324)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #720 rms=0.00723 kazanç=7.1 ön=5.0ms model=23.9ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.320)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #721 rms=0.00722 kazanç=7.1 ön=8.6ms model=30.3ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.314)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #722 rms=0.00720 kazanç=7.1 ön=8.0ms model=30.0ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.329)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #723 rms=0.00720 kazanç=7.1 ön=3.8ms model=27.9ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.282)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #724 rms=0.00720 kazanç=7.1 ön=5.4ms model=27.5ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.279)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #725 rms=0.00721 kazanç=7.1 ön=5.1ms model=25.6ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.250)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #726 rms=0.00722 kazanç=7.1 ön=7.4ms model=38.5ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.301)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #727 rms=0.00722 kazanç=7.1 ön=4.1ms model=33.9ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.304)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #728 rms=0.00722 kazanç=7.1 ön=4.4ms model=28.1ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.290)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #729 rms=0.00653 kazanç=7.9 ön=4.6ms model=29.1ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.728)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #730 rms=0.00541 kazanç=9.5 ön=4.2ms model=35.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.752)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #731 rms=0.00399 kazanç=12.8 ön=6.7ms model=42.7ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.707)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #732 rms=0.00162 kazanç=31.7 ön=8.6ms model=49.7ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.610)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #733 rms=0.00033 kazanç=154.5 ön=5.7ms model=32.2ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.689)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #734 rms=0.00050 kazanç=102.1 ön=5.0ms model=33.5ms kuyruk=0.2ms sim=0.0ms ses=none -> engine_idling (0.603)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #735 rms=0.00060 kazanç=85.5 ön=5.9ms model=29.1ms kuyruk=0.1ms sim=0.0ms ses=none -> engine_idling (0.460)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #736 rms=0.00071 kazanç=72.3 ön=3.7ms model=23.2ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.204)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #737 rms=0.00075 kazanç=68.2 ön=10.1ms model=26.7ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.208)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #738 rms=0.00075 kazanç=68.1 ön=5.2ms model=35.7ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.237)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #739 rms=0.00075 kazanç=67.9 ön=8.4ms model=23.8ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.311)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #740 rms=0.00076 kazanç=67.7 ön=4.9ms model=23.4ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.341)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #741 rms=0.00076 kazanç=67.5 ön=3.8ms model=29.8ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.414)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #742 rms=0.00076 kazanç=67.4 ön=4.1ms model=28.4ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.444)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #743 rms=0.00076 kazanç=67.2 ön=7.7ms model=31.2ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.613)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #744 rms=0.00076 kazanç=67.2 ön=11.5ms model=47.9ms kuyruk=0.1ms sim=0.0ms ses=none -> siren (0.421)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #745 rms=0.00071 kazanç=72.4 ön=10.0ms model=30.9ms kuyruk=0.2ms sim=0.0ms ses=none -> siren (0.334)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #746 rms=0.00060 kazanç=86.1 ön=5.7ms model=32.3ms kuyruk=0.0ms sim=0.0ms ses=none -> siren (0.246)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #747 rms=0.00046 kazanç=112.3 ön=9.5ms model=25.4ms kuyruk=0.1ms sim=0.0ms ses=none -> street_music (0.229)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #748 rms=0.00310 kazanç=16.5 ön=8.0ms model=41.9ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.601)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #749 rms=0.00310 kazanç=16.5 ön=9.5ms model=27.0ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.695)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #750 rms=0.00435 kazanç=11.8 ön=4.8ms model=29.1ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.599)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #751 rms=0.00438 kazanç=11.7 ön=9.5ms model=31.0ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.419)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #752 rms=0.00310 kazanç=16.6 ön=4.7ms model=28.7ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.577)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #753 rms=0.00438 kazanç=11.7 ön=4.5ms model=31.7ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.349)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #754 rms=0.00312 kazanç=16.4 ön=9.5ms model=40.9ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.427)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #755 rms=0.00310 kazanç=16.5 ön=11.8ms model=39.9ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.602)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #756 rms=0.00438 kazanç=11.7 ön=7.9ms model=23.2ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.460)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #757 rms=0.00309 kazanç=16.6 ön=8.3ms model=33.9ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.493)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #758 rms=0.00437 kazanç=11.7 ön=3.7ms model=27.4ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.443)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #759 rms=0.00437 kazanç=11.7 ön=4.2ms model=25.0ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.396)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #760 rms=0.00309 kazanç=16.6 ön=8.0ms model=24.2ms kuyruk=0.0ms sim=0.0ms ses=none -> dog_bark (0.355)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #761 rms=0.00437 kazanç=11.7 ön=4.5ms model=21.6ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.526)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #762 rms=0.00309 kazanç=16.6 ön=11.9ms model=32.2ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.406)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #763 rms=0.00309 kazanç=16.6 ön=9.9ms model=24.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.449)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #764 rms=0.00437 kazanç=11.7 ön=10.6ms model=23.4ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.415)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #765 rms=0.00309 kazanç=16.6 ön=4.5ms model=27.7ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.496)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #766 rms=0.00437 kazanç=11.7 ön=8.1ms model=27.0ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.469)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #767 rms=0.00437 kazanç=11.7 ön=10.6ms model=29.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.457)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #768 rms=0.00310 kazanç=16.5 ön=10.2ms model=27.0ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.347)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #769 rms=0.00310 kazanç=16.5 ön=6.6ms model=38.0ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.659)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #770 rms=0.00154 kazanç=33.2 ön=9.9ms model=46.9ms kuyruk=0.2ms sim=0.0ms ses=none -> dog_bark (0.812)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #771 rms=0.00309 kazanç=16.6 ön=4.3ms model=25.5ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.402)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #772 rms=0.00412 kazanç=12.4 ön=4.6ms model=38.5ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.647)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #773 rms=0.00489 kazanç=10.5 ön=5.8ms model=33.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.760)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #774 rms=0.00522 kazanç=9.8 ön=7.1ms model=37.9ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.723)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #775 rms=0.00518 kazanç=9.9 ön=6.9ms model=25.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.821)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #776 rms=0.00518 kazanç=9.9 ön=5.4ms model=35.9ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.798)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #777 rms=0.00524 kazanç=9.8 ön=3.9ms model=28.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.824)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #778 rms=0.00536 kazanç=9.6 ön=4.2ms model=25.3ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.837)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #779 rms=0.00538 kazanç=9.5 ön=4.8ms model=25.0ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.791)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #780 rms=0.00541 kazanç=9.5 ön=3.9ms model=23.7ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.817)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #781 rms=0.00539 kazanç=9.5 ön=4.9ms model=37.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.739)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #782 rms=0.00511 kazanç=10.0 ön=8.7ms model=27.7ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.684)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #783 rms=0.00438 kazanç=11.7 ön=6.6ms model=31.7ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.767)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #784 rms=0.00334 kazanç=15.3 ön=7.6ms model=26.5ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.829)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #785 rms=0.00199 kazanç=25.8 ön=12.8ms model=35.8ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.492)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #786 rms=0.00104 kazanç=49.5 ön=4.5ms model=29.1ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.905)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #787 rms=0.00253 kazanç=20.2 ön=10.7ms model=24.4ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.628)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #788 rms=0.00370 kazanç=13.9 ön=11.4ms model=49.6ms kuyruk=0.1ms sim=0.0ms ses=none -> dog_bark (0.481)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #789 rms=0.00456 kazanç=11.2 ön=5.1ms model=28.9ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.492)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #790 rms=0.00521 kazanç=9.8 ön=7.9ms model=28.2ms kuyruk=0.2ms sim=0.0ms ses=none -> drilling (0.726)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #791 rms=0.00523 kazanç=9.8 ön=5.8ms model=26.4ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.788)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #792 rms=0.00524 kazanç=9.8 ön=5.2ms model=41.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.808)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #793 rms=0.00529 kazanç=9.7 ön=7.0ms model=51.0ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.791)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #794 rms=0.00539 kazanç=9.5 ön=6.0ms model=46.3ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.826)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #795 rms=0.00539 kazanç=9.5 ön=3.9ms model=28.3ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.811)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #796 rms=0.00544 kazanç=9.4 ön=5.6ms model=40.9ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.813)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #797 rms=0.00542 kazanç=9.5 ön=3.7ms model=28.8ms kuyruk=0.0ms sim=0.0ms ses=none -> drilling (0.800)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #798 rms=0.00541 kazanç=9.5 ön=5.3ms model=28.4ms kuyruk=0.1ms sim=0.0ms ses=none -> drilling (0.822)
+INFO:     127.0.0.1:62489 - "POST /predict_raw HTTP/1.1" 200 OK
+[predict_raw] #799 rms=0.00476 kazanç=10.8 ön=6.2ms model=36.0ms kuyruk=0.2ms sim=0.0ms ses=none -> drilling (0.758)

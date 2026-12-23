@@ -1,0 +1,73 @@
+{
+  "tarih": "2026-12-16 19:01:24",
+  "sure_sn": 40,
+  "ozet_ms": {
+    "yeni/bosta": {
+      "n": 385,
+      "p50": 0.79,
+      "p95": 1.41,
+      "p99": 1.81,
+      "max": 11.56,
+      "cikarim_per_sn": 0.0
+    },
+    "yeni/ham_4hz": {
+      "n": 401,
+      "p50": 0.83,
+      "p95": 1.38,
+      "p99": 1.66,
+      "max": 11.58,
+      "cikarim_per_sn": 4.0
+    },
+    "yeni/ham_surekli": {
+      "n": 397,
+      "p50": 1.02,
+      "p95": 1.59,
+      "p99": 1.94,
+      "max": 2.51,
+      "cikarim_per_sn": 20.0
+    },
+    "yeni/mel_surekli": {
+      "n": 392,
+      "p50": 0.95,
+      "p95": 1.77,
+      "p99": 2.3,
+      "max": 2.84,
+      "cikarim_per_sn": 572.1
+    },
+    "eski/bosta": {
+      "n": 385,
+      "p50": 0.84,
+      "p95": 1.63,
+      "p99": 2.13,
+      "max": 12.07,
+      "cikarim_per_sn": 0.0
+    },
+    "eski/ham_4hz": {
+      "n": 392,
+      "p50": 0.89,
+      "p95": 19.64,
+      "p99": 35.6,
+      "max": 63.04,
+      "cikarim_per_sn": 4.0
+    },
+    "eski/ham_surekli": {
+      "n": 334,
+      "p50": 18.96,
+      "p95": 43.54,
+      "p99": 62.35,
+      "max": 63.65,
+      "cikarim_per_sn": 29.2
+    },
+    "eski/mel_surekli": {
+      "n": 390,
+      "p50": 1.55,
+      "p95": 2.82,
+      "p99": 3.48,
+      "max": 16.18,
+      "cikarim_per_sn": 467.6
+    }
+  },
+  "p95_artis_ms": 0.18,
+  "sinir_ms": 5.0,
+  "gecti": true
+}

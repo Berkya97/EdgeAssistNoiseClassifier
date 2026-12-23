@@ -1,0 +1,3 @@
+pencere 5314 | |x|>1 olan ornek iceren pencere: 159
+islemci, float: ayni karar 1000/1000 | fark medyan 1.0e-04 %99 2.4e-03 en buyuk 7.0e-03
+islemci, 16 bit: ayni karar 1000/1000 | fark medyan 2.1e-04 %99 6.0e-03 en buyuk 2.2e-02

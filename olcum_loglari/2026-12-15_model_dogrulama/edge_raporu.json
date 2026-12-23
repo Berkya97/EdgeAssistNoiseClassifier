@@ -1,0 +1,208 @@
+{
+  "cikarim_suresi": [
+    {
+      "log": "yeni model, edge oturumu (inference_log_20261215_115633.csv)",
+      "edge_pencere": 383,
+      "inference_ms_ortalama": 2.078,
+      "medyan": 2.0,
+      "p95": 2.8999999999999773,
+      "en_yuksek": 6.0,
+      "5ms_ustu": 1,
+      "dagilim_ms": {
+        "2": 363,
+        "3": 13,
+        "4": 5,
+        "5": 1,
+        "6": 1
+      },
+      "mel_ms_medyan": 24.0,
+      "toplam_ms_medyan": 32.0
+    },
+    {
+      "log": "yeni model, cloud oturumu (inference_log_20261215_115633.csv)",
+      "edge_pencere": 107,
+      "inference_ms_ortalama": 2.075,
+      "medyan": 2.0,
+      "p95": 3.0,
+      "en_yuksek": 3.0,
+      "5ms_ustu": 0,
+      "dagilim_ms": {
+        "2": 99,
+        "3": 8
+      },
+      "mel_ms_medyan": 24.0,
+      "toplam_ms_medyan": 63.0
+    },
+    {
+      "log": "eski model (inference_log_20261213_122913.csv)",
+      "edge_pencere": 135,
+      "inference_ms_ortalama": 3.296,
+      "medyan": 2.0,
+      "p95": 3.0,
+      "en_yuksek": 136.0,
+      "5ms_ustu": 1,
+      "dagilim_ms": {
+        "2": 96,
+        "3": 36,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "mel_ms_medyan": 25.0,
+      "toplam_ms_medyan": 34.0
+    },
+    {
+      "log": "eski model (inference_log_20261213_131835.csv)",
+      "edge_pencere": 0,
+      "inference_ms_ortalama": NaN,
+      "medyan": NaN,
+      "p95": NaN,
+      "en_yuksek": NaN,
+      "5ms_ustu": 0,
+      "dagilim_ms": {},
+      "mel_ms_medyan": NaN,
+      "toplam_ms_medyan": NaN
+    }
+  ],
+  "bolumler": [
+    {
+      "baslangic_sn": 0.8,
+      "sure_sn": 19.7,
+      "sesli_pencere": 77,
+      "ham_etiket_yuzde": {
+        "dog_bark": 100.0
+      },
+      "gosterilen_etiket_yuzde": {
+        "dog_bark": 100.0
+      },
+      "guven_medyan": 0.886
+    },
+    {
+      "baslangic_sn": 35.0,
+      "sure_sn": 20.7,
+      "sesli_pencere": 84,
+      "ham_etiket_yuzde": {
+        "siren": 95.2,
+        "dog_bark": 2.4,
+        "children_playing": 2.4
+      },
+      "gosterilen_etiket_yuzde": {
+        "siren": 96.4,
+        "dog_bark": 3.6
+      },
+      "guven_medyan": 0.818
+    },
+    {
+      "baslangic_sn": 70.8,
+      "sure_sn": 11.5,
+      "sesli_pencere": 44,
+      "ham_etiket_yuzde": {
+        "drilling": 59.1,
+        "jackhammer": 25.0,
+        "dog_bark": 15.9
+      },
+      "gosterilen_etiket_yuzde": {
+        "drilling": 59.1,
+        "Unknown": 15.9,
+        "dog_bark": 13.6,
+        "jackhammer": 11.4
+      },
+      "guven_medyan": 0.488
+    },
+    {
+      "baslangic_sn": 83.5,
+      "sure_sn": 2.5,
+      "sesli_pencere": 11,
+      "ham_etiket_yuzde": {
+        "jackhammer": 54.5,
+        "dog_bark": 18.2,
+        "drilling": 18.2,
+        "siren": 9.1
+      },
+      "gosterilen_etiket_yuzde": {
+        "jackhammer": 45.5,
+        "drilling": 36.4,
+        "Unknown": 18.2
+      },
+      "guven_medyan": 0.375
+    },
+    {
+      "baslangic_sn": 91.0,
+      "sure_sn": 4.3,
+      "sesli_pencere": 17,
+      "ham_etiket_yuzde": {
+        "drilling": 64.7,
+        "dog_bark": 35.3
+      },
+      "gosterilen_etiket_yuzde": {
+        "drilling": 58.8,
+        "dog_bark": 41.2
+      },
+      "guven_medyan": 0.727
+    },
+    {
+      "baslangic_sn": 96.5,
+      "sure_sn": 8.2,
+      "sesli_pencere": 34,
+      "ham_etiket_yuzde": {
+        "drilling": 94.1,
+        "dog_bark": 5.9
+      },
+      "gosterilen_etiket_yuzde": {
+        "drilling": 100.0
+      },
+      "guven_medyan": 0.96
+    },
+    {
+      "baslangic_sn": 124.3,
+      "sure_sn": 2.2,
+      "sesli_pencere": 10,
+      "ham_etiket_yuzde": {
+        "car_horn": 80.0,
+        "dog_bark": 10.0,
+        "street_music": 10.0
+      },
+      "gosterilen_etiket_yuzde": {
+        "car_horn": 80.0,
+        "dog_bark": 20.0
+      },
+      "guven_medyan": 0.87
+    },
+    {
+      "baslangic_sn": 134.5,
+      "sure_sn": 3.7,
+      "sesli_pencere": 16,
+      "ham_etiket_yuzde": {
+        "car_horn": 37.5,
+        "dog_bark": 31.2,
+        "drilling": 25.0,
+        "street_music": 6.2
+      },
+      "gosterilen_etiket_yuzde": {
+        "car_horn": 37.5,
+        "Unknown": 37.5,
+        "dog_bark": 18.8,
+        "drilling": 6.2
+      },
+      "guven_medyan": 0.341
+    },
+    {
+      "baslangic_sn": 142.8,
+      "sure_sn": 23.5,
+      "sesli_pencere": 90,
+      "ham_etiket_yuzde": {
+        "car_horn": 48.9,
+        "street_music": 24.4,
+        "drilling": 12.2,
+        "dog_bark": 11.1
+      },
+      "gosterilen_etiket_yuzde": {
+        "car_horn": 50.0,
+        "street_music": 17.8,
+        "Unknown": 14.4,
+        "dog_bark": 8.9
+      },
+      "guven_medyan": 0.592
+    }
+  ]
+}

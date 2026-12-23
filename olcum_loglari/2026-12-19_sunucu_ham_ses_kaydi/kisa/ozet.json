@@ -1,0 +1,342 @@
+{
+  "windows_file": "olcum_loglari\\2026-12-19_tv_kalibrasyon\\cloud_1797686502894\\ses\\1797686502894.pcm",
+  "distinct_windows": 393,
+  "servers": {
+    "saklamali": {
+      "port": 8011,
+      "raw_model": "cnn14_ince_ayar_fold10",
+      "device": null
+    },
+    "saklamasiz": {
+      "port": 8012,
+      "raw_model": "cnn14_ince_ayar_fold10",
+      "device": null
+    }
+  },
+  "saved_audio": {
+    "windows_sent": 800,
+    "windows_saved": 800,
+    "bytes_identical": true,
+    "index_rows": 800
+  },
+  "regimes": {
+    "art_arda": {
+      "servers": {
+        "saklamali": {
+          "roundtrip_ms": {
+            "n": 600,
+            "median": 23.82,
+            "mean": 24.759,
+            "p95": 29.187
+          },
+          "handler_ms": {
+            "n": 600,
+            "median": 22.236,
+            "mean": 23.163,
+            "p95": 27.809
+          },
+          "queue_ms": {
+            "n": 600,
+            "median": 0.043,
+            "mean": 0.05,
+            "p95": 0.087
+          },
+          "model_ms": {
+            "n": 600,
+            "median": 20.83,
+            "mean": 21.731,
+            "p95": 26.476
+          }
+        },
+        "saklamasiz": {
+          "roundtrip_ms": {
+            "n": 600,
+            "median": 23.808,
+            "mean": 25.486,
+            "p95": 40.164
+          },
+          "handler_ms": {
+            "n": 600,
+            "median": 22.287,
+            "mean": 23.923,
+            "p95": 38.707
+          },
+          "queue_ms": {
+            "n": 600,
+            "median": 0.044,
+            "mean": 0.051,
+            "p95": 0.075
+          },
+          "model_ms": {
+            "n": 600,
+            "median": 20.899,
+            "mean": 22.462,
+            "p95": 36.928
+          }
+        }
+      },
+      "pairs": [
+        {
+          "a": "saklamali",
+          "b": "saklamasiz",
+          "what": "saklamanin_etkisi",
+          "roundtrip_ms": {
+            "block_level": {
+              "blocks": 4,
+              "mean_diff_ms": 0.036,
+              "ci95": [
+                -0.541,
+                0.613
+              ],
+              "sd_ms": 0.363,
+              "median_diff_ms": -0.031,
+              "min_ms": -0.33,
+              "max_ms": 0.54,
+              "a_slower_in_blocks": 1
+            },
+            "request_level": {
+              "median_diff_ms": 0.012,
+              "median_diff_ci95": [
+                -0.138,
+                0.165
+              ],
+              "p95_diff_ms": -10.977,
+              "p95_diff_ci95": [
+                -14.555,
+                -2.875
+              ]
+            }
+          },
+          "handler_ms": {
+            "block_level": {
+              "blocks": 4,
+              "mean_diff_ms": 0.028,
+              "ci95": [
+                -0.507,
+                0.564
+              ],
+              "sd_ms": 0.337,
+              "median_diff_ms": -0.053,
+              "min_ms": -0.28,
+              "max_ms": 0.5,
+              "a_slower_in_blocks": 2
+            },
+            "request_level": {
+              "median_diff_ms": -0.051,
+              "median_diff_ci95": [
+                -0.188,
+                0.134
+              ],
+              "p95_diff_ms": -10.898,
+              "p95_diff_ci95": [
+                -14.363,
+                -2.555
+              ]
+            }
+          },
+          "queue_ms": {
+            "block_level": {
+              "blocks": 4,
+              "mean_diff_ms": -0.002,
+              "ci95": [
+                -0.006,
+                0.002
+              ],
+              "sd_ms": 0.003,
+              "median_diff_ms": -0.002,
+              "min_ms": -0.01,
+              "max_ms": 0.0,
+              "a_slower_in_blocks": 1
+            },
+            "request_level": {
+              "median_diff_ms": -0.001,
+              "median_diff_ci95": [
+                -0.003,
+                0.001
+              ],
+              "p95_diff_ms": 0.012,
+              "p95_diff_ci95": [
+                -0.001,
+                0.03
+              ]
+            }
+          },
+          "model_ms": {
+            "block_level": {
+              "blocks": 4,
+              "mean_diff_ms": -0.026,
+              "ci95": [
+                -0.407,
+                0.355
+              ],
+              "sd_ms": 0.24,
+              "median_diff_ms": -0.015,
+              "min_ms": -0.32,
+              "max_ms": 0.25,
+              "a_slower_in_blocks": 2
+            },
+            "request_level": {
+              "median_diff_ms": -0.069,
+              "median_diff_ci95": [
+                -0.204,
+                0.139
+              ],
+              "p95_diff_ms": -10.452,
+              "p95_diff_ci95": [
+                -13.877,
+                -2.651
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "4_pencere_sn": {
+      "servers": {
+        "saklamali": {
+          "roundtrip_ms": {
+            "n": 160,
+            "median": 37.184,
+            "mean": 37.684,
+            "p95": 53.64
+          },
+          "handler_ms": {
+            "n": 160,
+            "median": 34.233,
+            "mean": 35.233,
+            "p95": 50.283
+          },
+          "queue_ms": {
+            "n": 160,
+            "median": 0.079,
+            "mean": 0.099,
+            "p95": 0.201
+          },
+          "model_ms": {
+            "n": 160,
+            "median": 29.096,
+            "mean": 30.403,
+            "p95": 43.544
+          }
+        },
+        "saklamasiz": {
+          "roundtrip_ms": {
+            "n": 160,
+            "median": 38.102,
+            "mean": 38.8,
+            "p95": 52.647
+          },
+          "handler_ms": {
+            "n": 160,
+            "median": 35.599,
+            "mean": 36.138,
+            "p95": 48.939
+          },
+          "queue_ms": {
+            "n": 160,
+            "median": 0.089,
+            "mean": 0.102,
+            "p95": 0.181
+          },
+          "model_ms": {
+            "n": 160,
+            "median": 30.405,
+            "mean": 31.5,
+            "p95": 41.806
+          }
+        }
+      },
+      "pairs": [
+        {
+          "a": "saklamali",
+          "b": "saklamasiz",
+          "what": "saklamanin_etkisi",
+          "roundtrip_ms": {
+            "block_level": {
+              "blocks": 2
+            },
+            "request_level": {
+              "median_diff_ms": -0.918,
+              "median_diff_ci95": [
+                -3.946,
+                1.024
+              ],
+              "p95_diff_ms": 0.993,
+              "p95_diff_ci95": [
+                -4.702,
+                7.55
+              ]
+            }
+          },
+          "handler_ms": {
+            "block_level": {
+              "blocks": 2
+            },
+            "request_level": {
+              "median_diff_ms": -1.366,
+              "median_diff_ci95": [
+                -3.243,
+                0.768
+              ],
+              "p95_diff_ms": 1.344,
+              "p95_diff_ci95": [
+                -3.916,
+                9.567
+              ]
+            }
+          },
+          "queue_ms": {
+            "block_level": {
+              "blocks": 2
+            },
+            "request_level": {
+              "median_diff_ms": -0.01,
+              "median_diff_ci95": [
+                -0.026,
+                0.005
+              ],
+              "p95_diff_ms": 0.02,
+              "p95_diff_ci95": [
+                -0.032,
+                0.04
+              ]
+            }
+          },
+          "model_ms": {
+            "block_level": {
+              "blocks": 2
+            },
+            "request_level": {
+              "median_diff_ms": -1.309,
+              "median_diff_ci95": [
+                -2.712,
+                0.457
+              ],
+              "p95_diff_ms": 1.738,
+              "p95_diff_ci95": [
+                -4.332,
+                5.988
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "rule": "blok bazında eşli fark (saklamalı - saklamasız, gidiş-dönüş): %95 güven aralığı sıfırı içermiyorsa 'fark var'; ±0.5 ms içindeyse 'etkilemiyor'; sıfırı içeriyor ama daha genişse 'fark saptanmadı' (çözünürlük aralığın yarı genişliği)",
+  "dump_effect": [
+    {
+      "regime": "art_arda",
+      "a": "saklamali",
+      "b": "saklamasiz",
+      "blocks": 4,
+      "diff_ms": 0.036,
+      "ci95": [
+        -0.541,
+        0.613
+      ]
+    }
+  ],
+  "same_setting_processes": [],
+  "verdict": "fark saptanmadı (çözünürlük ±0.6 ms)"
+}

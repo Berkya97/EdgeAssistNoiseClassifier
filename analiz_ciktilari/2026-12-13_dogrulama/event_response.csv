@@ -1,0 +1,7 @@
+session,event,value,note,event_phone_ms,t_rel_s,search_window_s,path_before,rtt_regime_before,ms_to_rtt_regime_change,rtt_regime_after,ms_to_cpu_regime_change,ms_to_path_change,path_after,reason_after,windows_on_old_path,old_path_total_ms_median,old_path_network_ms_median,inferred_windows_in_search,note_auto
+S02,netem_delay_ms,200.0,,1797154880234,82.852,30.018,cloud,normal,1920.348,yuksek,,,,,0,,,0,olaydan sonra çıkarım yapılan pencere yok (sessizlik); karar gözlenemedi
+S02,netem_delay_ms,0.0,,1797154910252,112.87,21.231,,yuksek,381.348,normal,,,,,0,,,22,olaydan önceki 30 sn'de çıkarım yok; önceki yol bilinmiyor
+S02,server_stop,,sunucu sureci durduruldu,1797154931483,134.101,47.268,cloud,normal,3150.348,yok,,13067.348,edge,rtt_unavailable,0,,,19,"arada sessizlik var; süre kararın değil, ilk sesli pencerenin zamanıdır"
+S02,server_up,,bilgisayardan ilk basarili /ping; sunucu en cok 2.5 sn once hazir olmus olabilir,1797154978751,181.369,36.903,edge,yok,2163.348,normal,,8127.348,cloud,default,0,,,24,"arada sessizlik var; süre kararın değil, ilk sesli pencerenin zamanıdır"
+S03,netem_delay_ms,200.0,,1797155420650,68.524,30.115,cloud,normal,1852.348,yuksek,,1852.348,edge,rtt_high,7,259.0,226.0,121,
+S03,netem_delay_ms,0.0,,1797155450765,98.639,42.441,edge,yuksek,619.348,normal,,619.348,cloud,default,2,33.5,0.0,170,

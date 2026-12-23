@@ -1,0 +1,2 @@
+session,mode,program,paths,clock_offset_ms,align_lag_ms,align_corr,align_used_ms,clips_in_program,clips_recorded,clips_without_window,ref_start_db,ref_end_db,quiet_db_median,queue_ms_p95,volume_percent,position,underflows
+S01,cloud,program_20261220_121726,cloud_raw,-66.19,75.0,0.94,75.0,100,100,0,-40.037,-40.261,-83.449,15.455,70,"laptopun sol yanında, kenarından 2 cm, ekran yukarı",0

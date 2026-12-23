@@ -1,0 +1,277 @@
+{
+  "settle_s": 4.0,
+  "bootstrap": 4000,
+  "runs": [
+    {
+      "run": "edge",
+      "folder": "olcum_loglari/2026-12-19_cpu_esigi/edge_1797706251536",
+      "session_id": 1797706251536,
+      "rows": 1907,
+      "duration_s": 476.5,
+      "expected_windows": 1907,
+      "lost_windows": 0,
+      "queue_max_ms": 1744.93,
+      "transition_late_ms_max": 48,
+      "temp_start_c": 27.0,
+      "temp_end_c": 31.0,
+      "temp_max_c": 31.0,
+      "cloud_fallback_rows": 0,
+      "fold": 10,
+      "levels": "0,1,2,4,6,8,12,16,32",
+      "hold_s": 12.0,
+      "rest_s": 4.5,
+      "order_mode": "random",
+      "steps_total": 27,
+      "steps_used": 23,
+      "steps_disturbed": [
+        {
+          "step": 11,
+          "t_s": 191.5,
+          "threads": 12,
+          "duty": 100,
+          "why": {
+            "ag_yok": 5
+          }
+        },
+        {
+          "step": 12,
+          "t_s": 208.0,
+          "threads": 0,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 48,
+            "ag_yok": 48
+          }
+        },
+        {
+          "step": 13,
+          "t_s": 224.5,
+          "threads": 2,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 48,
+            "ag_yok": 48
+          }
+        },
+        {
+          "step": 14,
+          "t_s": 241.0,
+          "threads": 4,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 1
+          }
+        }
+      ]
+    },
+    {
+      "run": "cloud_raw",
+      "folder": "olcum_loglari/2026-12-19_cpu_esigi/cloud_1797708072640",
+      "session_id": 1797708072640,
+      "rows": 2207,
+      "duration_s": 552.3,
+      "expected_windows": 2210,
+      "lost_windows": 0,
+      "queue_max_ms": 17843.8,
+      "transition_late_ms_max": 38,
+      "temp_start_c": 26.0,
+      "temp_end_c": 31.0,
+      "temp_max_c": 31.0,
+      "cloud_fallback_rows": 3,
+      "fold": 10,
+      "levels": "0,1,2,4,6,8,12,16,32",
+      "hold_s": 12.0,
+      "rest_s": 4.5,
+      "order_mode": "random",
+      "steps_total": 27,
+      "steps_used": 25,
+      "steps_disturbed": [
+        {
+          "step": 17,
+          "t_s": 290.5,
+          "threads": 32,
+          "duty": 100,
+          "why": {
+            "ag_yok": 3,
+            "cloud_istegi_basarisiz": 2
+          }
+        },
+        {
+          "step": 18,
+          "t_s": 307.0,
+          "threads": 1,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 57,
+            "cloud_istegi_basarisiz": 1
+          }
+        }
+      ]
+    },
+    {
+      "run": "cloud_mel",
+      "folder": "olcum_loglari/2026-12-19_cpu_esigi/cloud_1797709402182",
+      "session_id": 1797709402182,
+      "rows": 1767,
+      "duration_s": 477.5,
+      "expected_windows": 1911,
+      "lost_windows": 0,
+      "queue_max_ms": 53120.07,
+      "transition_late_ms_max": 63,
+      "temp_start_c": 31.0,
+      "temp_end_c": 32.0,
+      "temp_max_c": 32.0,
+      "cloud_fallback_rows": 10,
+      "fold": 10,
+      "levels": "0,1,2,4,6,8,12,16,32",
+      "hold_s": 12.0,
+      "rest_s": 4.5,
+      "order_mode": "random",
+      "steps_total": 27,
+      "steps_used": 13,
+      "steps_disturbed": [
+        {
+          "step": 3,
+          "t_s": 59.5,
+          "threads": 6,
+          "duty": 100,
+          "why": {
+            "ag_yok": 2,
+            "cloud_istegi_basarisiz": 2
+          }
+        },
+        {
+          "step": 4,
+          "t_s": 76.0,
+          "threads": 2,
+          "duty": 100,
+          "why": {
+            "ag_yok": 2,
+            "cloud_istegi_basarisiz": 2
+          }
+        },
+        {
+          "step": 5,
+          "t_s": 92.5,
+          "threads": 8,
+          "duty": 100,
+          "why": {
+            "ag_yok": 2,
+            "cloud_istegi_basarisiz": 2
+          }
+        },
+        {
+          "step": 6,
+          "t_s": 109.1,
+          "threads": 32,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 36,
+            "ag_yok": 37,
+            "cloud_istegi_basarisiz": 1
+          }
+        },
+        {
+          "step": 7,
+          "t_s": 125.5,
+          "threads": 12,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 48,
+            "ag_yok": 48
+          }
+        },
+        {
+          "step": 8,
+          "t_s": 142.0,
+          "threads": 4,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 49,
+            "ag_yok": 49
+          }
+        },
+        {
+          "step": 9,
+          "t_s": 158.5,
+          "threads": 1,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 48,
+            "ag_yok": 48
+          }
+        },
+        {
+          "step": 10,
+          "t_s": 175.0,
+          "threads": 16,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 47,
+            "ag_yok": 47
+          }
+        },
+        {
+          "step": 11,
+          "t_s": 191.5,
+          "threads": 12,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 47,
+            "ag_yok": 47
+          }
+        },
+        {
+          "step": 12,
+          "t_s": 208.0,
+          "threads": 0,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 48,
+            "ag_yok": 48
+          }
+        },
+        {
+          "step": 13,
+          "t_s": 224.5,
+          "threads": 2,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 49,
+            "ag_yok": 49
+          }
+        },
+        {
+          "step": 14,
+          "t_s": 241.0,
+          "threads": 4,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 47,
+            "ag_yok": 47
+          }
+        },
+        {
+          "step": 15,
+          "t_s": 257.5,
+          "threads": 6,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 48,
+            "ag_yok": 48
+          }
+        },
+        {
+          "step": 16,
+          "t_s": 274.0,
+          "threads": 8,
+          "duty": 100,
+          "why": {
+            "mikrofon_sessiz": 47,
+            "ag_yok": 47
+          }
+        }
+      ]
+    }
+  ]
+}

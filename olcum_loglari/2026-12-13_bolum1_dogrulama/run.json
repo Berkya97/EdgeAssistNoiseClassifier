@@ -1,0 +1,54 @@
+{
+  "tarih": "2026-12-13",
+  "senaryo": "bolum1_dogrulama",
+  "amac": "YAPILACAKLAR 1. bölümdeki düzeltmelerin telefonda doğrulanması: akımın 1 sn'de bir örneklenmesi, tüketimin akımdan hesaplanması, kayıt durunca logun diske yazılması, sessizlik hariç ortalamalar, eski başlıklı özet dosyasının kenara alınması. Performans ölçümü değildir.",
+  "cihaz": {
+    "uretici": "Xiaomi",
+    "model": "23106RN0DA",
+    "android": "15",
+    "sdk": 35,
+    "build": "AP3A.240905.015.A2",
+    "soc": "MT6769V/CZ"
+  },
+  "uygulama": {
+    "git_temel_commit": "0a180d3",
+    "not": "1. bölüm değişiklikleri henüz commit edilmemiş çalışma kopyasından derlendi (assembleDebug), 13:15'te temiz kurulum",
+    "ASYNC_PROBING": true
+  },
+  "model": {
+    "dosya": "model.tflite",
+    "sha256_ilk16": "1cad3e67d781036c"
+  },
+  "sunucu": {
+    "adres": "http://<server-ip>:8000",
+    "yapay_gecikme_ms": 0,
+    "jitter_ms": 0
+  },
+  "ag": "Wi-Fi, sunucuyla aynı yerel ağ",
+  "yuk_duzeyi": "yok",
+  "calma_programi": null,
+  "usb": "takılı; akımın işareti kayıt içinde değişiyor, tüketim sayıları temsilî değil",
+  "oturumlar": [
+    {
+      "session_id": 1797157124402,
+      "mod": "adaptive",
+      "sure_sn": 85.969,
+      "pencere": 341,
+      "ozet_dosyasi": "session_summary_v2_dogrulama1.csv"
+    },
+    {
+      "session_id": 1797157395650,
+      "mod": "adaptive",
+      "sure_sn": 28.75,
+      "pencere": 113,
+      "ozet_dosyasi": "session_summary_v2.csv",
+      "not": "Kayıttan önce telefona 13 Aralık'ın 21 sütunlu session_summary_v2.csv dosyası elle geri kondu; uygulama onu session_summary_v2_20261213_132344_eski.csv adıyla kenara aldı"
+    }
+  ],
+  "dosyalar": {
+    "inference_log_20261213_131835.csv": "iki oturumun pencere logu (454 satır)",
+    "session_summary_v2_dogrulama1.csv": "ilk oturumun özeti; ikinci sınamadan önce telefonda bu adla saklandı",
+    "session_summary_v2.csv": "ikinci oturumun özeti (yeni başlık)",
+    "session_summary_v2_20261213_132344_eski.csv": "uygulamanın kenara aldığı eski başlıklı dosya; olcum_loglari/session_summary_v2.csv ile bayt bayt aynı"
+  }
+}

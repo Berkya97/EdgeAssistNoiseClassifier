@@ -1,0 +1,110 @@
+{
+  "totals": [
+    {
+      "mode": "cloud",
+      "condition": "duzey",
+      "clip_acc": 0.85,
+      "windows": 512,
+      "windows_correct": 418,
+      "no_decision": 2,
+      "window_acc": 0.8164
+    },
+    {
+      "mode": "cloud",
+      "condition": "ozgun",
+      "clip_acc": 0.86,
+      "windows": 535,
+      "windows_correct": 443,
+      "no_decision": 0,
+      "window_acc": 0.828
+    },
+    {
+      "mode": "cloud",
+      "condition": "yanit",
+      "clip_acc": 0.74,
+      "windows": 503,
+      "windows_correct": 357,
+      "no_decision": 3,
+      "window_acc": 0.7097
+    },
+    {
+      "mode": "cloud",
+      "condition": "yanit_duz_alcak",
+      "clip_acc": 0.83,
+      "windows": 517,
+      "windows_correct": 414,
+      "no_decision": 2,
+      "window_acc": 0.8008
+    },
+    {
+      "mode": "edge",
+      "condition": "duzey",
+      "clip_acc": 0.75,
+      "windows": 512,
+      "windows_correct": 358,
+      "no_decision": 2,
+      "window_acc": 0.6992
+    },
+    {
+      "mode": "edge",
+      "condition": "ozgun",
+      "clip_acc": 0.77,
+      "windows": 535,
+      "windows_correct": 371,
+      "no_decision": 0,
+      "window_acc": 0.6935
+    },
+    {
+      "mode": "edge",
+      "condition": "yanit",
+      "clip_acc": 0.64,
+      "windows": 503,
+      "windows_correct": 284,
+      "no_decision": 3,
+      "window_acc": 0.5646
+    },
+    {
+      "mode": "edge",
+      "condition": "yanit_duz_alcak",
+      "clip_acc": 0.74,
+      "windows": 517,
+      "windows_correct": 354,
+      "no_decision": 2,
+      "window_acc": 0.6847
+    }
+  ],
+  "pattern": {
+    "edge_ozgun": {
+      "r": 0.4688872708726537,
+      "mean_abs_diff_points": 35.0
+    },
+    "edge_duzey": {
+      "r": 0.45926138722428245,
+      "mean_abs_diff_points": 32.99999999999999
+    },
+    "edge_yanit": {
+      "r": 0.4411480421732851,
+      "mean_abs_diff_points": 24.000000000000004
+    },
+    "edge_yanit_duz_alcak": {
+      "r": 0.46593335209722564,
+      "mean_abs_diff_points": 31.999999999999996
+    },
+    "cloud_ozgun": {
+      "r": 0.2689911061975061,
+      "mean_abs_diff_points": 32.99999999999999
+    },
+    "cloud_duzey": {
+      "r": 0.599945150379262,
+      "mean_abs_diff_points": 29.999999999999993
+    },
+    "cloud_yanit": {
+      "r": 0.8390238896814759,
+      "mean_abs_diff_points": 17.0
+    },
+    "cloud_yanit_duz_alcak": {
+      "r": 0.6005325641789632,
+      "mean_abs_diff_points": 27.999999999999996
+    }
+  }
+}

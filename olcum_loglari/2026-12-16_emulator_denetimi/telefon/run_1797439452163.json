@@ -1,0 +1,63 @@
+{
+  "session_id": 1797439452163,
+  "mode": "adaptive",
+  "inference_log": "inference_log_20261216_163652.csv",
+  "config": {
+    "cloud_path": "raw",
+    "server_url": "http://10.0.2.2:8011",
+    "load": {
+      "threads": 0,
+      "duty_percent": 100
+    },
+    "rules": [
+      {
+        "signal": "rtt_ms",
+        "when": "above",
+        "threshold": 150.0,
+        "route": "edge"
+      },
+      {
+        "signal": "battery_percent",
+        "when": "below",
+        "threshold": 25.0,
+        "route": "edge"
+      },
+      {
+        "signal": "cpu_pressure_percent",
+        "when": "above",
+        "threshold": 80.0,
+        "route": "cloud"
+      }
+    ],
+    "default_route": "cloud"
+  },
+  "rules_id": "c7e9a0a8",
+  "async_probing": true,
+  "device": {
+    "manufacturer": "Google",
+    "model": "sdk_gphone64_x86_64",
+    "android": "15",
+    "sdk": 35,
+    "cores": 4
+  },
+  "app_version": "1.0",
+  "phone_model_sha256": "b7a96b36fb9d7c6e5d737a34304960029e87c20e4dc0d7fbc6cdb08898021313",
+  "pipeline": {
+    "sample_rate": 16000,
+    "window_seconds": 1.0,
+    "stride_seconds": 0.25,
+    "silence_gate": "rms < 3.0E-4",
+    "cpu_pressure_sample_interval_ms": 1000,
+    "cpu_pressure_samples": 4,
+    "rtt_probe_interval_ms": 2000,
+    "rtt_max_age_ms": 6000,
+    "battery_probe_interval_ms": 5000
+  },
+  "audio": {
+    "source": "UNPROCESSED",
+    "sample_rate": 16000
+  },
+  "server": null,
+  "end_timestamp": 1797439481406,
+  "windows": 116
+}

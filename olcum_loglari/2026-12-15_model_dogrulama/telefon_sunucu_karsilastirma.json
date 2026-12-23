@@ -1,0 +1,21 @@
+{
+  "model_sha256": "b7a96b36fb9d7c6e5d737a34304960029e87c20e4dc0d7fbc6cdb08898021313",
+  "sunucu": "http://127.0.0.1:8001",
+  "yakalanan_istek": 107,
+  "karsilastirilan": 107,
+  "logcat_cikarim_blogu": 490,
+  "logcat_fallback_blogu": 107,
+  "telefonla_eslesen": 107,
+  "ayni_etiket": 107,
+  "guven_farki_max": 0.002108808135986351,
+  "guven_farki_ortalama": 4.596155647919177e-05,
+  "ilk5_olasilik_max_fark": 0.002108808135986351,
+  "sunucu_ile_pc_yerel_ayni_etiket": 107,
+  "sunucu_pc_yerel_guven_farki_max": 0.0,
+  "etiket_dagilimi_sunucu": {
+    "dog_bark": 107
+  },
+  "log_cloud_fallback_satiri": 107,
+  "log_ham_etiket_sunucuyla_ayni": 107,
+  "log_fallback_inference_ms_medyan": 2.0
+}

@@ -1,0 +1,88 @@
+{
+  "program": "program_20261217_213916.csv",
+  "position": "laptopun hemen sol yanında (uzaklık, ekran ve mikrofon yönü kayda geçmedi)",
+  "volume": {
+    "percent": 70,
+    "db": -5.33,
+    "muted": false
+  },
+  "volume_after": {
+    "percent": 70,
+    "db": -5.33,
+    "muted": false
+  },
+  "note": "Ses düzeyi, konum ve hizalama denemesi. Fold 9, telefon modelinin eğitim verisi: doğruluk için kullanılmaz.",
+  "silent_test": false,
+  "seed": 1,
+  "fold": 9,
+  "per_class": 2,
+  "repeat": 1,
+  "gap_s": 1.5,
+  "gain_db": -3.0,
+  "clips_planned": 20,
+  "clips_played": 20,
+  "sources_per_class": {
+    "air_conditioner": 2,
+    "car_horn": 2,
+    "children_playing": 2,
+    "dog_bark": 2,
+    "drilling": 2,
+    "engine_idling": 2,
+    "gun_shot": 2,
+    "jackhammer": 2,
+    "siren": 2,
+    "street_music": 2
+  },
+  "audio_sha256": "7783076c6b4279277aef48b6dcfe77dd5661eb9c1098a0a2c919262664ed2d8c",
+  "clipped_samples": 0,
+  "phone_run_file": "run_1797532752832.json",
+  "clock_offset_ms": -595.83,
+  "clock_before": {
+    "offset_ms": -595.43,
+    "max_error_ms": 0.59,
+    "n": 50,
+    "median_of_best_10_ms": -595.42,
+    "at_pc_ms": 1797532650228
+  },
+  "clock_after": {
+    "offset_ms": -596.22,
+    "max_error_ms": 0.7,
+    "n": 50,
+    "median_of_best_10_ms": -596.19,
+    "at_pc_ms": 1797532862373
+  },
+  "clock_after_error": null,
+  "playback": {
+    "start_ms": 1797532757325.7375,
+    "ms_per_sample": 0.02083333,
+    "played": 4979346,
+    "interrupted": false,
+    "device": "Hoparlörler (2- Realtek(R) Audio)",
+    "stream_latency_s": 0.022,
+    "clock_drift_ppm": -0.3,
+    "timing_residual_ms": {
+      "p50": 1.41,
+      "max": 4.07
+    },
+    "underflows": 0,
+    "underflow_at_samples": []
+  },
+  "computer": "Yavuz",
+  "command": [
+    "--out",
+    "olcum_loglari/2026-12-17_saha_deneme",
+    "--fold",
+    "9",
+    "--per-class",
+    "2",
+    "--seed",
+    "1",
+    "--volume",
+    "70",
+    "--position",
+    "deneme; konum kullanıcıdan alınıp eklenecek",
+    "--note",
+    "Ses düzeyi, konum ve hizalama denemesi. Fold 9, telefon modelinin eğitim verisi: doğruluk için kullanılmaz.",
+    "--wait-recording"
+  ]
+}

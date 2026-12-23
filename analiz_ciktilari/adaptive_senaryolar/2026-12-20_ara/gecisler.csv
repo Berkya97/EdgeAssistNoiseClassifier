@@ -1,0 +1,16 @@
+arm,kind,session,cycle,segment,cls,from,to,delay_s,settled_share
+adaptive,kotulesen_ag,1797763388832,1,125+40,125+40,cloud_raw,edge,3.451419921875,0.6730769230769231
+adaptive,kotulesen_ag,1797763388832,1,200,200,cloud_raw,edge,1.685419921875,1.0
+adaptive,kotulesen_ag,1797763388832,1,0,toparlanma,edge,cloud_raw,0.348419921875,1.0
+adaptive,kotulesen_ag,1797763388832,2,125+40,125+40,cloud_raw,edge,1.830419921875,0.8372093023255814
+adaptive,kotulesen_ag,1797763388832,2,0,toparlanma,edge,cloud_raw,0.389419921875,1.0
+adaptive,kotulesen_ag,1797763388832,3,125+40,125+40,cloud_raw,edge,1.096419921875,0.6428571428571429
+adaptive,kotulesen_ag,1797763388832,3,200,200,cloud_raw,edge,1.487419921875,1.0
+adaptive,kotulesen_ag,1797763388832,3,0,toparlanma,edge,cloud_raw,2.371419921875,1.0
+adaptive_sync,kotulesen_ag,1797763956823,1,125+40,125+40,cloud_raw,edge,2.02775,0.7307692307692307
+adaptive_sync,kotulesen_ag,1797763956823,1,0,toparlanma,edge,cloud_raw,1.528719970703125,1.0
+adaptive_sync,kotulesen_ag,1797763956823,2,125+40,125+40,cloud_raw,edge,2.04875,0.52
+adaptive_sync,kotulesen_ag,1797763956823,2,200,200,cloud_raw,edge,4.80975,1.0
+adaptive_sync,kotulesen_ag,1797763956823,2,0,toparlanma,edge,cloud_raw,1.54675,1.0
+adaptive_sync,kotulesen_ag,1797763956823,3,125+40,125+40,cloud_raw,edge,0.55475,0.5833333333333334
+adaptive_sync,kotulesen_ag,1797763956823,3,0,toparlanma,edge,cloud_raw,1.31385009765625,1.0

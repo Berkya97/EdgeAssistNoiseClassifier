@@ -1,0 +1,1390 @@
+{
+  "scenario": "cpu_esigi",
+  "mode": "cloud",
+  "session_id": 1797708072640,
+  "note": "7.2 CPU eşiği: Cloud + ham ses yolu. Yük düzeyleri ön denemeden (2026-12-19_cpu_esigi_on_deneme) seçildi.",
+  "dry_run": false,
+  "device": {
+    "manufacturer": "Xiaomi",
+    "model": "23106RN0DA",
+    "android": "15",
+    "sdk": 35,
+    "cores": 8,
+    "market_name": "Redmi 13C",
+    "soc": "MT6769V/CZ",
+    "build": "AP3A.240905.015.A2",
+    "adb_serial": "<phone-serial>"
+  },
+  "phone_state_after": [
+    "AC powered: true",
+    "USB powered: true",
+    "level: 94",
+    "255",
+    "0"
+  ],
+  "audio": {
+    "requested_source": "UNPROCESSED",
+    "sample_rate": 16000,
+    "device_declares_unprocessed_support": false,
+    "framework_record_log": [
+      "12-19 22:30:23:194 rec update riid:4919 uid:10400 session:5225 src:UNPROCESSED not silenced pack:com.edgeassist.noiseclassifier",
+      "12-19 22:30:25:709 rec stop riid:4919 uid:10400 session:5225 src:UNPROCESSED not silenced pack:com.edgeassist.noiseclassifier"
+    ],
+    "framework_preprocess_config": [
+      "<stream type=\"voice_communication\">",
+      "<apply effect=\"aec\"/>",
+      "<apply effect=\"ns\"/>",
+      "<apply effect=\"agc\"/>"
+    ],
+    "app_attached_effects": "yok (uygulama NoiseSuppressor / AutomaticGainControl / AcousticEchoCanceler eklemiyor)"
+  },
+  "calibration": false,
+  "speaker": null,
+  "playback_device": "Hoparlörler (2- Realtek(R) Audio)",
+  "playback_processing": {
+    "read_at": "2026-12-19 22:16:49",
+    "method": "kayıt defteri (MMDevices FxProperties, Dolby), WinRT (varsayılan çıkış, uzamsal ses), Get-AppxPackage, Get-Service; salt okunur",
+    "packages": [
+      "RealtekSemiconductorCorp.RealtekAudioControl 1.52.363.0",
+      "DolbyLaboratories.DolbyDigitalPlusDecoderOEM 1.2.591.0",
+      "DolbyLaboratories.DolbyAccess 3.27.12250.0"
+    ],
+    "services": [
+      "DolbyDAXAPI: Running",
+      "IgoAudioService: Running",
+      "RtkAudioUniversalService: Running"
+    ],
+    "spatial_sound": {
+      "supported": true,
+      "active_format": "{00000000-0000-0000-0000-000000000000}",
+      "state": "kapalı"
+    },
+    "endpoint": {
+      "id": "{9dd0d66d-8851-486b-8199-7368e6a29118}",
+      "name": "Hoparlörler",
+      "device": "Realtek(R) Audio"
+    },
+    "windows_enhancements": {
+      "state": "açık (aygıt varsayılanı)",
+      "disable_sysfx_flag": null,
+      "apo_chain": [
+        {
+          "stage": "akış, bileşik (SFX)",
+          "clsid": "{0EBD8505-17BB-4AE7-AD76-E86F99A425E9}",
+          "name": "DolbyAPO WRAPPER",
+          "dll": "DolbyDax3Apo.dll"
+        },
+        {
+          "stage": "akış, bileşik (SFX)",
+          "clsid": "{FC6D7D4E-5D4B-4CF6-AC04-7A585769B45F}",
+          "name": "intelliGo SFX2",
+          "dll": "IGOAPO2.dll"
+        },
+        {
+          "stage": "kip, bileşik (MFX)",
+          "clsid": "{FD278210-3175-4909-B46A-DF2CA8C20D46}",
+          "name": "intelliGo MFX2 for Render",
+          "dll": "IGOAPO2.dll"
+        },
+        {
+          "stage": "uç nokta, bileşik (EFX)",
+          "clsid": "{0EBD8507-17BB-4AE7-AD76-E86F99A425E9}",
+          "name": "DolbyAPO WRAPPER",
+          "dll": "DolbyDax3Apo.dll"
+        },
+        {
+          "stage": "uç nokta, bileşik (EFX)",
+          "clsid": "{90705486-CFCC-4D2F-9671-B62846279A2C}",
+          "name": "RtkAPOEFX2 Class",
+          "dll": "RltkAPOU642.dll"
+        },
+        {
+          "stage": "yük boşaltmalı akış, bileşik (SFX)",
+          "clsid": "{0EBD8511-17BB-4AE7-AD76-E86F99A425E9}",
+          "name": "DolbyAPO WRAPPER",
+          "dll": "DolbyDax3Apo.dll"
+        }
+      ],
+      "fx_properties_last_write": "2026-12-19 22:16:40",
+      "fx_properties_sha256": "b0c58baa4cb667db81a753259063da1b4ea3718425bcdaf8ac068435c1349370",
+      "fx_property_count": 164,
+      "volatile_values": {
+        "{00123682-6AD4-4737-98CC-6092E12453CC},0": "2"
+      },
+      "fingerprint_excludes": [
+        "{00123682-6ad4-4737-98cc-6092e12453cc},0"
+      ]
+    },
+    "dolby": {
+      "installed": true,
+      "enabled": 1,
+      "runtime_xml_modified": "2026-12-19 15:53:41",
+      "runtime_xml_sha256": "f2aceb476ff8b65062dd981e2dcc2a0f22ada259576a2e7c11b92b2c79ecc286",
+      "selected_profile": "game",
+      "personalize_settings": {
+        "volume-leveler-enable": "1",
+        "graphic-equalizer-bands": "2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+        "output-mode-partial-surround-virtualizer-enable": "1"
+      }
+    },
+    "summary": "Windows geliştirmeleri açık (aygıt varsayılanı); zincirde DolbyAPO, RtkAPOEFX2, intelliGo; uzamsal ses kapalı; Dolby etkin, profil game",
+    "unchanged_during_measurement": true,
+    "changed_during_measurement": []
+  },
+  "playback_complete": true,
+  "raw_audio": {
+    "dir": "ses",
+    "windows": 1619,
+    "format": "16 kHz, 16 bit, tek kanal; pencereler art arda (32 000 bayt)"
+  },
+  "async_probing": true,
+  "load": {
+    "threads": 0,
+    "duty_percent": 100,
+    "schedule": [
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 10.0
+      },
+      {
+        "threads": 16,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 1,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 6,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 2,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 8,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 32,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 12,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 4,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 1,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 16,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 12,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 2,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 4,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 6,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 8,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 32,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 1,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 4,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 12,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 16,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 6,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 8,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 32,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      },
+      {
+        "threads": 2,
+        "duty_percent": 100,
+        "seconds": 12.0
+      },
+      {
+        "threads": 0,
+        "duty_percent": 100,
+        "seconds": 4.5
+      }
+    ]
+  },
+  "config": {
+    "cloud_path": "raw",
+    "server_url": "http://<server-ip>:8000",
+    "load": {
+      "threads": 0,
+      "duty_percent": 100,
+      "schedule": [
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 10.0
+        },
+        {
+          "threads": 16,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 1,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 6,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 2,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 8,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 32,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 12,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 4,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 1,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 16,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 12,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 2,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 4,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 6,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 8,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 32,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 1,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 4,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 12,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 16,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 6,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 8,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 32,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        },
+        {
+          "threads": 2,
+          "duty_percent": 100,
+          "seconds": 12.0
+        },
+        {
+          "threads": 0,
+          "duty_percent": 100,
+          "seconds": 4.5
+        }
+      ]
+    },
+    "rules": [
+      {
+        "signal": "rtt_ms",
+        "when": "above",
+        "threshold": 150.0,
+        "route": "edge"
+      },
+      {
+        "signal": "battery_percent",
+        "when": "below",
+        "threshold": 25.0,
+        "route": "edge"
+      },
+      {
+        "signal": "cpu_pressure_percent",
+        "when": "above",
+        "threshold": 80.0,
+        "route": "cloud"
+      }
+    ],
+    "default_route": "cloud"
+  },
+  "rules_id": "c7e9a0a8",
+  "phone_model_sha256": "b7a96b36fb9d7c6e5d737a34304960029e87c20e4dc0d7fbc6cdb08898021313",
+  "server": {
+    "mel_model": {
+      "endpoint": "/predict",
+      "file": "model.tflite",
+      "sha256": "b7a96b36fb9d7c6e5d737a34304960029e87c20e4dc0d7fbc6cdb08898021313",
+      "threads": 4
+    },
+    "raw_model": {
+      "endpoint": "/predict_raw",
+      "name": "cnn14_ince_ayar_fold10",
+      "sha256": "2a26b228de222b96a5a27be1e63149f89b107e5febdf6cbba1fc55ce91072d37",
+      "threads": 4,
+      "target_rms": 0.051255,
+      "rms_floor": 0.0003
+    },
+    "raw_model_error": null,
+    "sim": {
+      "delay_ms": 0.0,
+      "jitter_ms": 0.0
+    },
+    "inline_inference": false,
+    "server_time": 1797707809.6148179
+  },
+  "delay_plan": {
+    "levels_ms": "",
+    "hold_s": 12.0,
+    "rest_s": 4.5,
+    "reps": 3,
+    "seed": 1,
+    "order_ms": []
+  },
+  "load_plan": {
+    "levels": "0,1,2,4,6,8,12,16,32",
+    "default_duty_percent": 100,
+    "hold_s": 12.0,
+    "rest_s": 4.5,
+    "reps": 3,
+    "seed": 1,
+    "order_mode": "random",
+    "lead_s": 10.0,
+    "order_threads_duty": [
+      [
+        16,
+        100
+      ],
+      [
+        0,
+        100
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        6,
+        100
+      ],
+      [
+        2,
+        100
+      ],
+      [
+        8,
+        100
+      ],
+      [
+        32,
+        100
+      ],
+      [
+        12,
+        100
+      ],
+      [
+        4,
+        100
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        16,
+        100
+      ],
+      [
+        12,
+        100
+      ],
+      [
+        0,
+        100
+      ],
+      [
+        2,
+        100
+      ],
+      [
+        4,
+        100
+      ],
+      [
+        6,
+        100
+      ],
+      [
+        8,
+        100
+      ],
+      [
+        32,
+        100
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        4,
+        100
+      ],
+      [
+        12,
+        100
+      ],
+      [
+        0,
+        100
+      ],
+      [
+        16,
+        100
+      ],
+      [
+        6,
+        100
+      ],
+      [
+        8,
+        100
+      ],
+      [
+        32,
+        100
+      ],
+      [
+        2,
+        100
+      ]
+    ],
+    "step_index": "0: baştaki yüksüz bekleme; 1 + 2k: k. düzey; 2 + 2k: ardından yüksüz ara; son: sabit düzey (yüksüz)"
+  },
+  "load_steps": [
+    {
+      "index": 0,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 0,
+      "actual_offset_ms": 0,
+      "timestamp": 1797708072651
+    },
+    {
+      "index": 1,
+      "threads": 16,
+      "duty_percent": 100,
+      "planned_offset_ms": 10000,
+      "actual_offset_ms": 10010,
+      "timestamp": 1797708082660
+    },
+    {
+      "index": 2,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 22000,
+      "actual_offset_ms": 22007,
+      "timestamp": 1797708094658
+    },
+    {
+      "index": 3,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 26500,
+      "actual_offset_ms": 26500,
+      "timestamp": 1797708099151
+    },
+    {
+      "index": 4,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 38500,
+      "actual_offset_ms": 38500,
+      "timestamp": 1797708111151
+    },
+    {
+      "index": 5,
+      "threads": 1,
+      "duty_percent": 100,
+      "planned_offset_ms": 43000,
+      "actual_offset_ms": 43001,
+      "timestamp": 1797708115651
+    },
+    {
+      "index": 6,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 55000,
+      "actual_offset_ms": 55000,
+      "timestamp": 1797708127651
+    },
+    {
+      "index": 7,
+      "threads": 6,
+      "duty_percent": 100,
+      "planned_offset_ms": 59500,
+      "actual_offset_ms": 59502,
+      "timestamp": 1797708132152
+    },
+    {
+      "index": 8,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 71500,
+      "actual_offset_ms": 71501,
+      "timestamp": 1797708144151
+    },
+    {
+      "index": 9,
+      "threads": 2,
+      "duty_percent": 100,
+      "planned_offset_ms": 76000,
+      "actual_offset_ms": 76001,
+      "timestamp": 1797708148651
+    },
+    {
+      "index": 10,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 88000,
+      "actual_offset_ms": 88000,
+      "timestamp": 1797708160651
+    },
+    {
+      "index": 11,
+      "threads": 8,
+      "duty_percent": 100,
+      "planned_offset_ms": 92500,
+      "actual_offset_ms": 92503,
+      "timestamp": 1797708165153
+    },
+    {
+      "index": 12,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 104500,
+      "actual_offset_ms": 104500,
+      "timestamp": 1797708177151
+    },
+    {
+      "index": 13,
+      "threads": 32,
+      "duty_percent": 100,
+      "planned_offset_ms": 109000,
+      "actual_offset_ms": 109038,
+      "timestamp": 1797708181688
+    },
+    {
+      "index": 14,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 121000,
+      "actual_offset_ms": 121001,
+      "timestamp": 1797708193652
+    },
+    {
+      "index": 15,
+      "threads": 12,
+      "duty_percent": 100,
+      "planned_offset_ms": 125500,
+      "actual_offset_ms": 125509,
+      "timestamp": 1797708198160
+    },
+    {
+      "index": 16,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 137500,
+      "actual_offset_ms": 137510,
+      "timestamp": 1797708210160
+    },
+    {
+      "index": 17,
+      "threads": 4,
+      "duty_percent": 100,
+      "planned_offset_ms": 142000,
+      "actual_offset_ms": 142002,
+      "timestamp": 1797708214652
+    },
+    {
+      "index": 18,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 154000,
+      "actual_offset_ms": 154000,
+      "timestamp": 1797708226651
+    },
+    {
+      "index": 19,
+      "threads": 1,
+      "duty_percent": 100,
+      "planned_offset_ms": 158500,
+      "actual_offset_ms": 158501,
+      "timestamp": 1797708231152
+    },
+    {
+      "index": 20,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 170500,
+      "actual_offset_ms": 170501,
+      "timestamp": 1797708243151
+    },
+    {
+      "index": 21,
+      "threads": 16,
+      "duty_percent": 100,
+      "planned_offset_ms": 175000,
+      "actual_offset_ms": 175008,
+      "timestamp": 1797708247659
+    },
+    {
+      "index": 22,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 187000,
+      "actual_offset_ms": 187000,
+      "timestamp": 1797708259651
+    },
+    {
+      "index": 23,
+      "threads": 12,
+      "duty_percent": 100,
+      "planned_offset_ms": 191500,
+      "actual_offset_ms": 191503,
+      "timestamp": 1797708264154
+    },
+    {
+      "index": 24,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 203500,
+      "actual_offset_ms": 203501,
+      "timestamp": 1797708276151
+    },
+    {
+      "index": 25,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 208000,
+      "actual_offset_ms": 208000,
+      "timestamp": 1797708280651
+    },
+    {
+      "index": 26,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 220000,
+      "actual_offset_ms": 220000,
+      "timestamp": 1797708292651
+    },
+    {
+      "index": 27,
+      "threads": 2,
+      "duty_percent": 100,
+      "planned_offset_ms": 224500,
+      "actual_offset_ms": 224501,
+      "timestamp": 1797708297151
+    },
+    {
+      "index": 28,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 236500,
+      "actual_offset_ms": 236500,
+      "timestamp": 1797708309151
+    },
+    {
+      "index": 29,
+      "threads": 4,
+      "duty_percent": 100,
+      "planned_offset_ms": 241000,
+      "actual_offset_ms": 241004,
+      "timestamp": 1797708313654
+    },
+    {
+      "index": 30,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 253000,
+      "actual_offset_ms": 253000,
+      "timestamp": 1797708325651
+    },
+    {
+      "index": 31,
+      "threads": 6,
+      "duty_percent": 100,
+      "planned_offset_ms": 257500,
+      "actual_offset_ms": 257502,
+      "timestamp": 1797708330153
+    },
+    {
+      "index": 32,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 269500,
+      "actual_offset_ms": 269500,
+      "timestamp": 1797708342151
+    },
+    {
+      "index": 33,
+      "threads": 8,
+      "duty_percent": 100,
+      "planned_offset_ms": 274000,
+      "actual_offset_ms": 274002,
+      "timestamp": 1797708346653
+    },
+    {
+      "index": 34,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 286000,
+      "actual_offset_ms": 286000,
+      "timestamp": 1797708358651
+    },
+    {
+      "index": 35,
+      "threads": 32,
+      "duty_percent": 100,
+      "planned_offset_ms": 290500,
+      "actual_offset_ms": 290518,
+      "timestamp": 1797708363169
+    },
+    {
+      "index": 36,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 302500,
+      "actual_offset_ms": 302501,
+      "timestamp": 1797708375152
+    },
+    {
+      "index": 37,
+      "threads": 1,
+      "duty_percent": 100,
+      "planned_offset_ms": 307000,
+      "actual_offset_ms": 307001,
+      "timestamp": 1797708379652
+    },
+    {
+      "index": 38,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 319000,
+      "actual_offset_ms": 319000,
+      "timestamp": 1797708391650
+    },
+    {
+      "index": 39,
+      "threads": 4,
+      "duty_percent": 100,
+      "planned_offset_ms": 323500,
+      "actual_offset_ms": 323501,
+      "timestamp": 1797708396151
+    },
+    {
+      "index": 40,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 335500,
+      "actual_offset_ms": 335500,
+      "timestamp": 1797708408151
+    },
+    {
+      "index": 41,
+      "threads": 12,
+      "duty_percent": 100,
+      "planned_offset_ms": 340000,
+      "actual_offset_ms": 340013,
+      "timestamp": 1797708412663
+    },
+    {
+      "index": 42,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 352000,
+      "actual_offset_ms": 352000,
+      "timestamp": 1797708424650
+    },
+    {
+      "index": 43,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 356500,
+      "actual_offset_ms": 356500,
+      "timestamp": 1797708429150
+    },
+    {
+      "index": 44,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 368500,
+      "actual_offset_ms": 368500,
+      "timestamp": 1797708441151
+    },
+    {
+      "index": 45,
+      "threads": 16,
+      "duty_percent": 100,
+      "planned_offset_ms": 373000,
+      "actual_offset_ms": 373010,
+      "timestamp": 1797708445661
+    },
+    {
+      "index": 46,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 385000,
+      "actual_offset_ms": 385001,
+      "timestamp": 1797708457651
+    },
+    {
+      "index": 47,
+      "threads": 6,
+      "duty_percent": 100,
+      "planned_offset_ms": 389500,
+      "actual_offset_ms": 389505,
+      "timestamp": 1797708462155
+    },
+    {
+      "index": 48,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 401500,
+      "actual_offset_ms": 401500,
+      "timestamp": 1797708474150
+    },
+    {
+      "index": 49,
+      "threads": 8,
+      "duty_percent": 100,
+      "planned_offset_ms": 406000,
+      "actual_offset_ms": 406005,
+      "timestamp": 1797708478656
+    },
+    {
+      "index": 50,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 418000,
+      "actual_offset_ms": 418000,
+      "timestamp": 1797708490651
+    },
+    {
+      "index": 51,
+      "threads": 32,
+      "duty_percent": 100,
+      "planned_offset_ms": 422500,
+      "actual_offset_ms": 422515,
+      "timestamp": 1797708495166
+    },
+    {
+      "index": 52,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 434500,
+      "actual_offset_ms": 434504,
+      "timestamp": 1797708507155
+    },
+    {
+      "index": 53,
+      "threads": 2,
+      "duty_percent": 100,
+      "planned_offset_ms": 439000,
+      "actual_offset_ms": 439001,
+      "timestamp": 1797708511651
+    },
+    {
+      "index": 54,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 451000,
+      "actual_offset_ms": 451000,
+      "timestamp": 1797708523651
+    },
+    {
+      "index": 55,
+      "threads": 0,
+      "duty_percent": 100,
+      "planned_offset_ms": 455500,
+      "actual_offset_ms": 455500,
+      "timestamp": 1797708528150
+    }
+  ],
+  "load_complete": true,
+  "phone_config": {
+    "written_for_this_run": true,
+    "restored": true,
+    "sha256_before": "277f5d3f02b7b0eca3d86b1fc0c07e66c0545bdafda7a390aa076b8db86f350d",
+    "sha256_after": "277f5d3f02b7b0eca3d86b1fc0c07e66c0545bdafda7a390aa076b8db86f350d"
+  },
+  "program": "program_20261219_222116.csv",
+  "program_info": {
+    "position": "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+    "volume": {
+      "percent": 70,
+      "db": -5.33,
+      "muted": false
+    },
+    "seed": 1,
+    "fold": 10,
+    "per_class": 10,
+    "repeat": 1,
+    "audio_sha256": "1a14d4a0f4787bb0cd896178fcd49793917075747193e179add0a83fcea8d150",
+    "clock_offset_ms": -230.31
+  },
+  "phone_rows": 2207,
+  "server_rows": 1619,
+  "command": [
+    "--scenario",
+    "cpu_esigi",
+    "--mode",
+    "cloud",
+    "--cloud-path",
+    "raw",
+    "--volume",
+    "70",
+    "--position",
+    "laptopun sol yanında, kenarından 2 cm, ekran yukarı",
+    "--per-class",
+    "10",
+    "--seed",
+    "1",
+    "--load-levels",
+    "0,1,2,4,6,8,12,16,32",
+    "--hold",
+    "12",
+    "--rest",
+    "4.5",
+    "--reps",
+    "3",
+    "--load-seed",
+    "1",
+    "--serial",
+    "<phone-serial>",
+    "--dump-dir",
+    "ham_ses",
+    "--note",
+    "7.2 CPU eşiği: Cloud + ham ses yolu. Yük düzeyleri ön denemeden (2026-12-19_cpu_esigi_on_deneme) seçildi."
+  ],
+  "git_commit": "15702f6",
+  "git_dirty": true
+}

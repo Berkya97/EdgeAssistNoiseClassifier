@@ -1,0 +1,5 @@
+session,time_ms,t_rel_s,from_path,to_path,reason_after,rtt_ms_after,rtt_regime_before,rtt_regime_after,cpu_pressure_after,gap_since_prev_inferred_ms,silent_windows_between,ms_since_rtt_sample,run_windows,run_duration_s
+S02,1797154944551,147.168,cloud,edge,rtt_unavailable,,normal,yok,9.7,17615,69,9934,19,4.375
+S02,1797154986879,189.496,edge,cloud,default,10.0,yok,normal,5.52,37953,151,6171,24,16.787
+S03,1797155422503,70.376,cloud,edge,rtt_high,209.0,normal,yuksek,5.05,43,0,159,116,28.621
+S03,1797155451385,99.258,edge,cloud,default,12.0,yuksek,normal,5.64,261,0,161,168,41.822

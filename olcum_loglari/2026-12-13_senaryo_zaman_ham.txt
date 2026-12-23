@@ -1,0 +1,20 @@
+﻿1797154820737  12:40:20.737  FAZ1 basladi: normal (60 sn)
+1797154880830  12:41:20.830  FAZ2 netem 200 ms (30 sn) -> {"delay_ms":200.0,"jitter_ms":0.0}
+1797154910848  12:41:50.848  FAZ3 netem 0 ms (20 sn) -> {"delay_ms":0.0,"jitter_ms":0.0}
+1797154932079  12:42:12.079  FAZ4 sunucu durduruldu (pid 23884) (20 sn)
+1797154952083  12:42:32.083  FAZ4 bekleme bitti, sunucu yeniden baslatilacak
+1797154979347  12:42:59.347  FAZ5 sunucu yeniden ayakta, /ping OK -> {"status":"ok","timestamp":1797154979.305147,"sim_delay_ms":0.0}
+1797155401147  12:50:01.147  TEKRAR FAZ-A normal (20 sn)  [predict toplam=532]
+1797155421246  12:50:21.246  TEKRAR FAZ-B netem 200 ms (30 sn) -> {"delay_ms":200.0,"jitter_ms":0.0}  [predict toplam=612]
+1797155426265  12:50:26.265    ...200 ms fazi, 5. sn  [predict toplam=619]
+1797155431288  12:50:31.288    ...200 ms fazi, 10. sn  [predict toplam=619]
+1797155436294  12:50:36.294    ...200 ms fazi, 15. sn  [predict toplam=619]
+1797155441313  12:50:41.313    ...200 ms fazi, 20. sn  [predict toplam=619]
+1797155446337  12:50:46.337    ...200 ms fazi, 25. sn  [predict toplam=619]
+1797155451353  12:50:51.353    ...200 ms fazi, 30. sn  [predict toplam=619]
+1797155451361  12:50:51.361  TEKRAR FAZ-C netem 0 ms (20 sn) -> {"delay_ms":0.0,"jitter_ms":0.0}  [predict toplam=619]
+1797155456390  12:50:56.390    ...0 ms fazi, 5. sn  [predict toplam=637]
+1797155461413  12:51:01.413    ...0 ms fazi, 10. sn  [predict toplam=657]
+1797155466448  12:51:06.448    ...0 ms fazi, 15. sn  [predict toplam=677]
+1797155471475  12:51:11.475    ...0 ms fazi, 20. sn  [predict toplam=698]
+1797155471491  12:51:11.491  TEKRAR bitti  [predict toplam=698]

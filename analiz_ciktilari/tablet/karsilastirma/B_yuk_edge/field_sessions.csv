@@ -1,0 +1,2 @@
+session,mode,program,paths,clock_offset_ms,align_lag_ms,align_corr,align_used_ms,clips_in_program,clips_recorded,clips_without_window,ref_start_db,ref_end_db,quiet_db_median,queue_ms_p95,volume_percent,position,underflows
+S01,edge,program_20261221_211951,edge,454.92,70.0,0.936,70.0,100,100,0,-33.05,-32.729,-75.891,1130.21,70,"laptopun sol yanında, kenarından 2 cm, ekran yukarı; tablet, uzun kenarı laptopun kenarına paralel",0

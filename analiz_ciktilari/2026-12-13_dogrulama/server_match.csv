@@ -1,0 +1,4 @@
+session,phone_cloud_rows,server_rows_in_window,matched,server_inference_ms_median,server_inference_ms_mean,server_handler_ms_median,sim_delay_ms_median,sim_delay_share,phone_network_ms_median,network_minus_server_ms_median,network_minus_server_ms_p95,clock_offset_est_ms,clock_offset_iqr_ms
+S01,207,239,207,0.319,0.792,0.448,0.0,0.0,27.0,26.024,51.524,-595.333,4.083
+S02,132,169,132,0.305,0.749,0.424,0.0,0.0,23.0,22.516,34.952,-595.348,1.801
+S03,448,450,448,0.344,0.55,0.512,0.0,0.016,24.0,23.638,39.372,-596.445,2.746

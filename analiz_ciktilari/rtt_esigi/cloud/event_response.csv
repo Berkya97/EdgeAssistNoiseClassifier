@@ -1,0 +1,56 @@
+session,event,value,note,event_phone_ms,t_rel_s,search_window_s,path_before,rtt_regime_before,ms_to_rtt_regime_change,rtt_regime_after,ms_to_cpu_regime_change,ms_to_path_change,path_after,reason_after,windows_on_old_path,old_path_total_ms_median,old_path_network_ms_median,inferred_windows_in_search,note_auto
+S01,netem_delay_ms,300,basamak 1/27,1797680915832,9.562,11.994,cloud_raw,yok,,,,,,,0,,,26,yol değişmedi
+S01,netem_delay_ms,0,ara,1797680927826,21.556,4.482,cloud_raw,yok,,,,,,,0,,,32,yol değişmedi
+S01,netem_delay_ms,0,basamak 2/27,1797680932308,26.038,12.021,cloud_raw,yok,,,,,,,0,,,39,yol değişmedi
+S01,netem_delay_ms,0,ara,1797680944329,38.059,4.5,cloud_raw,yok,,,,,,,0,,,15,yol değişmedi
+S01,netem_delay_ms,25,basamak 3/27,1797680948829,42.559,11.979,cloud_raw,yok,,,,,,,0,,,40,yol değişmedi
+S01,netem_delay_ms,0,ara,1797680960808,54.538,4.512,cloud_raw,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,100,basamak 4/27,1797680965320,59.05,11.988,cloud_raw,yok,,,,,,,0,,,43,yol değişmedi
+S01,netem_delay_ms,0,ara,1797680977308,71.038,4.512,cloud_raw,yok,,,,,,,0,,,15,yol değişmedi
+S01,netem_delay_ms,50,basamak 5/27,1797680981820,75.55,11.987,cloud_raw,yok,,,,,,,0,,,36,yol değişmedi
+S01,netem_delay_ms,0,ara,1797680993807,87.537,4.519,cloud_raw,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,150,basamak 6/27,1797680998326,92.056,11.981,cloud_raw,yok,,,,,,,0,,,42,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681010307,104.037,4.517,cloud_raw,yok,,,,,,,0,,,17,yol değişmedi
+S01,netem_delay_ms,400,basamak 7/27,1797681014824,108.554,11.983,cloud_raw,yok,,,,,,,0,,,21,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681026807,120.537,4.523,cloud_raw,yok,,,,,,,0,,,34,yol değişmedi
+S01,netem_delay_ms,200,basamak 8/27,1797681031330,125.06,11.977,cloud_raw,yok,,,,,,,0,,,36,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681043307,137.037,4.519,cloud_raw,yok,,,,,,,0,,,22,yol değişmedi
+S01,netem_delay_ms,75,basamak 9/27,1797681047826,141.556,11.992,cloud_raw,yok,,,,,,,0,,,41,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681059818,153.548,4.515,cloud_raw,yok,,,,,,,0,,,19,yol değişmedi
+S01,netem_delay_ms,25,basamak 10/27,1797681064333,158.063,11.974,cloud_raw,yok,,,,,,,0,,,37,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681076307,170.037,4.517,cloud_raw,yok,,,,,,,0,,,17,yol değişmedi
+S01,netem_delay_ms,300,basamak 11/27,1797681080824,174.554,11.997,cloud_raw,yok,,,,,,,0,,,27,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681092821,186.551,4.486,cloud_raw,yok,,,,,,,0,,,31,yol değişmedi
+S01,netem_delay_ms,200,basamak 12/27,1797681097307,191.037,12.003,cloud_raw,yok,,,,,,,0,,,35,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681109310,203.04,4.498,cloud_raw,yok,,,,,,,0,,,18,yol değişmedi
+S01,netem_delay_ms,0,basamak 13/27,1797681113808,207.538,11.999,cloud_raw,yok,,,,,,,0,,,45,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681125807,219.537,4.513,cloud_raw,yok,,,,,,,0,,,15,yol değişmedi
+S01,netem_delay_ms,50,basamak 14/27,1797681130320,224.05,11.988,cloud_raw,yok,,,,,,,0,,,39,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681142308,236.038,4.499,cloud_raw,yok,,,,,,,0,,,11,yol değişmedi
+S01,netem_delay_ms,75,basamak 15/27,1797681146807,240.537,12.011,cloud_raw,yok,,,,,,,0,,,29,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681158818,252.548,4.507,cloud_raw,yok,,,,,,,0,,,10,yol değişmedi
+S01,netem_delay_ms,100,basamak 16/27,1797681163325,257.055,12.001,cloud_raw,yok,,,,,,,0,,,41,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681175326,269.056,4.481,cloud_raw,yok,,,,,,,0,,,15,yol değişmedi
+S01,netem_delay_ms,150,basamak 17/27,1797681179807,273.537,12.004,cloud_raw,yok,,,,,,,0,,,41,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681191811,285.541,4.515,cloud_raw,yok,,,,,,,0,,,18,yol değişmedi
+S01,netem_delay_ms,400,basamak 18/27,1797681196326,290.056,12.009,cloud_raw,yok,,,,,,,0,,,20,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681208335,302.065,4.488,cloud_raw,yok,,,,,,,0,,,38,yol değişmedi
+S01,netem_delay_ms,25,basamak 19/27,1797681212823,306.553,11.995,cloud_raw,yok,,,,,,,0,,,39,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681224818,318.548,4.489,cloud_raw,yok,,,,,,,0,,,19,yol değişmedi
+S01,netem_delay_ms,75,basamak 20/27,1797681229307,323.037,12.012,cloud_raw,yok,,,,,,,0,,,41,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681241319,335.049,4.488,cloud_raw,yok,,,,,,,0,,,18,yol değişmedi
+S01,netem_delay_ms,200,basamak 21/27,1797681245807,339.537,12.0,cloud_raw,yok,,,,,,,0,,,34,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681257807,351.537,4.502,cloud_raw,yok,,,,,,,0,,,18,yol değişmedi
+S01,netem_delay_ms,0,basamak 22/27,1797681262309,356.039,12.02,cloud_raw,yok,,,,,,,0,,,42,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681274329,368.059,4.498,cloud_raw,yok,,,,,,,0,,,17,yol değişmedi
+S01,netem_delay_ms,300,basamak 23/27,1797681278827,372.557,11.983,cloud_raw,yok,,,,,,,0,,,26,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681290810,384.54,4.499,cloud_raw,yok,,,,,,,0,,,22,yol değişmedi
+S01,netem_delay_ms,100,basamak 24/27,1797681295309,389.039,12.001,cloud_raw,yok,,,,,,,0,,,41,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681307310,401.04,4.498,cloud_raw,yok,,,,,,,0,,,17,yol değişmedi
+S01,netem_delay_ms,150,basamak 25/27,1797681311808,405.538,12.02,cloud_raw,yok,,,,,,,0,,,40,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681323828,417.558,4.479,cloud_raw,yok,,,,,,,0,,,16,yol değişmedi
+S01,netem_delay_ms,400,basamak 26/27,1797681328307,422.037,12.002,cloud_raw,yok,,,,,,,0,,,22,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681340309,434.039,4.498,cloud_raw,yok,,,,,,,0,,,38,yol değişmedi
+S01,netem_delay_ms,50,basamak 27/27,1797681344807,438.537,12.003,cloud_raw,yok,,,,,,,0,,,44,yol değişmedi
+S01,netem_delay_ms,0,ara,1797681356810,450.54,24.0,cloud_raw,yok,,,,,,,0,,,71,yol değişmedi
+S01,netem_delay_ms,0,bitiş,1797681380810,474.54,7.247,cloud_raw,yok,,,,,,,0,,,4,yol değişmedi
