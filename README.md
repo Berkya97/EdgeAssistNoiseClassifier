@@ -1,175 +1,92 @@
 # EdgeAssistNoiseClassifier
 
-Mobil cihazda **Edge (on-device TFLite)**, **Cloud (FastAPI inference server)** ve **Adaptive** çalışma modlarını karşılaştıran çevresel ses sınıflandırma sistemi. UrbanSound8K üzerinde eğitilmiş 64×30 Mel-Spectrogram tabanlı bir CNN modelini Android tarafında TFLite ile, sunucu tarafında ise aynı `.tflite` ağırlığıyla servis ederek **latency**, **bandwidth**, **batarya** ve **doğruluk** ölçümlerini almak için tasarlandı.
+Environmental sound classification on Android with three operating modes: **Edge** (on the device), **Cloud** (inference server) and **Adaptive** (rule-based choice between the two). This repository contains the application, the server, the training and analysis scripts, and the measurement logs.
 
-> Mobil Programlama dersi kapsamında geliştirilmiştir.
+**Authors:** Berkay Yavuz, Yusuf Özçevik
 
----
+## System
 
-## Sistem Mimarisi
+- **Edge:** a compact CNN (286,090 parameters, 295 KB TFLite) on 64×30 Mel spectrograms of one-second windows; one window every 0.25 s.
+- **Cloud:** raw audio is sent to a FastAPI server that runs CNN14, pre-trained on AudioSet and fine-tuned on UrbanSound8K. A second endpoint accepts Mel spectrograms and runs the on-device model.
+- **Adaptive:** the first matching rule decides; otherwise the window goes to the server.
 
-```
-┌────────────────────────────┐         ┌────────────────────────┐
-│   Android App (Kotlin)     │         │   FastAPI Server       │
-│  ┌──────────────────────┐  │         │  ┌──────────────────┐  │
-│  │ AudioRecorder        │  │         │  │  /predict        │  │
-│  │ MelSpectrogram (64×30)│ │  HTTP   │  │  /ping           │  │
-│  │ TFLiteClassifier      ├──┼────────►│  TFLite Interpreter│  │
-│  │ AdaptiveDecisionEngine│ │         │  │  (num_threads=4) │  │
-│  │ MetricsLogger / CSV   │ │         │  │  server_metrics  │  │
-│  └──────────────────────┘  │         │  └──────────────────┘  │
-└────────────────────────────┘         └────────────────────────┘
-        Edge / Adaptive                       Cloud / Adaptive
-```
+| Signal | Condition | Route |
+|---|---|---|
+| Round-trip time | > 150 ms | Edge |
+| Battery level | < 25% | Edge |
+| CPU pressure | > 80% | Cloud |
 
-**Üç çalışma modu:**
-- **Edge** — Tahmin tamamen telefonda, `model.tflite` ile yapılır.
-- **Cloud** — Mel-spectrogram FastAPI sunucusuna gönderilir, sonuç döner.
-- **Adaptive** — `AdaptiveDecisionEngine` ağ koşullarına ve sessizliğe bakarak Edge/Cloud arasında otomatik seçim yapar.
+## Results
 
----
+UrbanSound8K, official 10-fold cross-validation, window voting (mean ± standard deviation over the folds):
 
-## Veri Seti & Model
-
-- **Veri seti:** UrbanSound8K (10 sınıf)
-- **Test seti:** Fold 10 (eğitimde tutuldu)
-- **Giriş:** 64-band Mel-spectrogram, 30 frame, Slaney norm, dB ölçek (`librosa.power_to_db(ref=np.max)`)
-- **Normalizasyon:** min-max — `x_min = -80.0`, `x_max = 3.815e-06` (`norm_params.json`)
-- **Çıkış:** 10 sınıf softmax (bkz. `labels.txt`)
-- **Model formatı:** TFLite float32, 4 thread
-
-### Sınıflar
-`air_conditioner`, `car_horn`, `children_playing`, `dog_bark`, `drilling`, `engine_idling`, `gun_shot`, `jackhammer`, `siren`, `street_music`
-
-### Doğruluk (Test — Fold 10, 837 örnek)
-| Metrik | Değer |
+| Model | Accuracy (%) |
 |---|---|
-| Accuracy | **%76.22** |
-| Macro F1 | 0.7773 |
-| Weighted F1 | 0.7614 |
-| Inference süresi | ~25.2 ms/örnek (batch=1, CPU) |
+| On-device CNN | 72.9 ± 5.8 |
+| Server CNN14 | 81.5 ± 4.0 |
 
-Detay: [model_evaluation.md](model_evaluation.md)
+Device measurements (Xiaomi Redmi 13C):
 
----
+| | Edge | Cloud | Adaptive |
+|---|---|---|---|
+| Result age, good Wi-Fi, median / 95th percentile (ms) | 35 / 46 | 56 / 73 | 58 / 87 |
+| Result age, degrading network, median / 95th percentile (ms) | 35 / 46 | 218 / 9,324 | 53 / 210 |
+| Mean device power including the display (mW) | 1420 | 1611 | 1563 |
 
-## Latency & Enerji Karşılaştırması
+Edge mode is the fastest mode on an idle phone and draws the least power. Adaptive mode gives access to the more accurate server model and avoids the long delays of cloud-only operation when the network degrades. When the clips were replayed through a loudspeaker and recorded by the devices, accuracy fell to 40–57%, so the cross-validation values should not be expected in the field.
 
-Telefon üzerinde 6424 inference (~28 dk, WiFi):
+All results, including deviations from the measurement plan, are documented in [olcum_loglari/SONUCLAR.md](olcum_loglari/SONUCLAR.md) (in Turkish).
 
-| Mod | Ortalama (ms) | Medyan (ms) | P95 (ms) | Batarya (%/dk) |
-|---|---|---|---|---|
-| Edge | **35.9** | 34.0 | 44.0 | -0.24 |
-| Cloud | 81.8 | 63.0 | 121.7 | **-0.13** |
-| Adaptive | 89.7 | 73.0 | 206.9 | -0.19 |
+## Repository layout
 
-- Cloud, Edge'e göre ~**2.3× daha yavaş** ama batarya açısından daha hafif.
-- Cloud bandwidth: ~**20.14 KB/inference** (4 inference/sn ⇒ ~80.6 KB/sn).
-- Adaptive WiFi'de %91.7 cloud, %8.3 edge seçti.
+| Path | Content |
+|---|---|
+| `app/` | Android application (Kotlin, Jetpack Compose, TFLite) |
+| `server.py`, `raw_audio.py`, `cnn14_server.py` | Inference server and server model |
+| `train.py`, `train_10fold_v2.py` | Training and cross-validation of the on-device model |
+| `run_measurement.py`, `play_known_sounds.py` | Controlled device measurements |
+| `analyze_*.py`, `compare_*.py`, `diagnose_field_drop.py` | Analysis scripts |
+| `results_10fold_v2/`, `results_10fold_server/`, `results_10fold_server_rms/` | Cross-validation results |
+| `olcum_loglari/` | Measurement logs, one folder per recording |
+| `analiz_ciktilari/` | Tables and figures computed from the logs |
+| `results_10fold/`, `analysis_output/`, `model_evaluation.md` | Results of the first version, superseded and kept for reference |
 
-Detay: [analysis_output/summary.txt](analysis_output/summary.txt)
+## Getting started
 
----
-
-## Proje Yapısı
-
-```
-mobil makine/
-├── app/                        # Android uygulaması (Kotlin + Compose)
-│   └── src/main/java/com/edgeassist/noiseclassifier/
-│       ├── audio/              # AudioRecorder (16 kHz PCM)
-│       ├── ml/                 # MelSpectrogramExtractor, TFLiteClassifier, smoothing
-│       ├── network/            # CloudApiClient (Retrofit)
-│       ├── adaptive/           # AdaptiveDecisionEngine
-│       ├── metrics/            # CSV logger (latency, bandwidth, battery)
-│       └── ui/                 # Jetpack Compose ekranları
-├── server.py                   # FastAPI cloud inference sunucusu
-├── train.py                    # Model eğitim scripti
-├── evaluate_model.py           # Fold 10 test seti değerlendirmesi
-├── analyze_results.py          # Edge/Cloud/Adaptive log analizi + grafikler
-├── verify_mel.py               # Android ↔ Python mel-spectrogram eşitlik testi
-├── model.tflite                # Eğitilmiş TFLite model
-├── labels.txt                  # 10 sınıf etiketleri
-├── norm_params.json            # x_min / x_max
-├── requirements.txt
-├── README_SERVER.md            # Sunucu özelinde detaylı doküman
-└── model_evaluation.md         # Doğruluk raporu
-```
-
----
-
-## Kurulum
-
-### 1) Cloud Inference Sunucusu
+**Server** (Python 3.9 or later):
 
 ```bash
 pip install -r requirements.txt
 python server.py
-```
-
-Sunucu `http://0.0.0.0:8000` adresinde başlar. Endpoint detayları ve LAN üzerinden gerçek cihaza bağlama adımları için **[README_SERVER.md](README_SERVER.md)** dosyasına bakın.
-
-Hızlı sağlık kontrolü:
-```bash
 curl http://localhost:8000/ping
 ```
 
-### 2) Android Uygulaması
+The Mel endpoint works with the included `model.tflite`. The raw-audio endpoint also needs the fine-tuned CNN14 weights (320 MB), which are not in this repository; without them the server reports the endpoint as unavailable. Fine-tuning starts from the PANNs checkpoint `Cnn14_16k_mAP=0.438.pth` (Zenodo record 3987831); see the header of `cnn14_server.py`. Endpoints and settings are described in [README_SERVER.md](README_SERVER.md) (in Turkish). The server has no authentication and is meant for a trusted local network.
 
-**Gereksinimler:** Android Studio (Giraffe+), JDK 17, Android SDK 34, minSdk 26.
+**Android application** (JDK 17, Android SDK 34, minimum SDK 26):
 
 ```bash
 ./gradlew :app:assembleDebug
-# veya Android Studio'da "Run 'app'"
 ```
 
-Bağlantı:
-- **Emülatör:** `CloudApiClient.kt` içinde `DEFAULT_BASE_URL = "http://10.0.2.2:8000"` zaten ayarlı, ekstra ayar gerekmez.
-- **Gerçek telefon (LAN):** Bilgisayarın LAN IP'sini (`ipconfig`) `DEFAULT_BASE_URL`'e yazıp 8000/TCP portunu firewall'da açın. Telefon ile bilgisayar aynı Wi-Fi'da olmalı.
+Set `server_url` in the configuration file of the application to the address of the server (see README_SERVER.md). An emulator reaches the host at `http://10.0.2.2:8000`.
 
-### 3) Modeli Yeniden Eğitmek (opsiyonel)
+**Training** (place UrbanSound8K in `./UrbanSound8K/`):
 
 ```bash
-# UrbanSound8K'i indirip ./UrbanSound8K/ olarak yerleştirin
-python train.py            # model.tflite + norm_params.json üretir
-python evaluate_model.py   # fold 10 üzerinde doğruluk raporu
-python verify_mel.py       # Android ↔ Python preprocess parite testi
+python train_10fold_v2.py --fixed-epochs 30
 ```
 
----
+**Measurements:** see [OLCUM_REHBERI.md](OLCUM_REHBERI.md) (in Turkish).
 
-## Ölçüm & Analiz
+## What is not included
 
-Uygulama her inference'ı CSV'ye yazar (`MetricsLogger`). Toplanan loglarla grafik üretmek için:
+- UrbanSound8K, which has to be obtained from its authors.
+- The raw audio recorded by the devices (about 2 GB) and the Mel features derived from it, because of the dataset licence, privacy and size. Analyses that need them cannot be repeated from this repository alone.
+- System logs of the phone and internal planning notes that some documents and scripts mention.
 
-```bash
-python analyze_results.py
-```
+Serial numbers, network addresses and local paths in the logs were replaced by placeholders such as `<phone-serial>`. The `git_commit` fields refer to the local development history, which is not published here.
 
-Çıktılar `analysis_output/`:
-- `latency_comparison.png`, `latency_distribution.png`, `latency_breakdown.png`
-- `bandwidth_usage.png`
-- `battery_timeline.png`
-- `adaptive_decisions.png`
-- `accuracy_comparison.png`, `confusion_matrix.png`
-- `summary.txt` (sayısal özet)
+## Licence
 
----
-
-## Edge ↔ Cloud Preprocess Eşitliği
-
-Karşılaştırmanın adil olabilmesi için **Android `MelSpectrogramExtractor.kt`** ile **`server.py` / `train.py`** içindeki mel-spectrogram çıkarımı bire bir aynıdır:
-
-- 16 kHz mono PCM
-- 64 mel bandı, 30 frame, Slaney norm
-- `librosa.power_to_db(ref=np.max)` ile aynı dB davranışı
-- `(x − x_min) / (x_max − x_min)` ile min-max normalizasyon
-- TFLite girişi: `(1, 64, 30, 1)` float32
-
-`train.py` veya `MelSpectrogramExtractor.kt` değişirse `server.py` de eşzamanlı güncellenmeli — `verify_mel.py` bu pariteyi otomatik kontrol eder.
-
----
-
-## Lisans
-
-Akademik amaçlı, ders kapsamında geliştirilmiştir. UrbanSound8K veri seti kendi lisansına tabidir.
+Developed for academic purposes. UrbanSound8K and the PANNs weights are subject to their own licences.
