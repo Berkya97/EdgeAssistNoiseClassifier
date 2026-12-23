@@ -46,7 +46,49 @@ object MetricsLogger {
         val confidence: Float,
         val entropy: Float?,
         val isSilence: Boolean,
-        val isUnknown: Boolean
+        val isUnknown: Boolean,
+        // --- Aşağıdaki alanlar sonradan eklendi; CSV'de mevcut sütunların sonuna yazılır. ---
+        /** Çıkarımın gerçekte yapıldığı yer: edge | cloud (Mel) | cloud_raw (ham ses) | none (sessizlik, çıkarım yok). */
+        val path: String = "",
+        /** Uyarlanabilir kararı tetikleyen kural (rtt_high, battery_low, cpu_high, default...). */
+        val adaptiveReason: String? = null,
+        /** Karar fonksiyonunda geçen süre (µs). */
+        val decisionMicros: Long? = null,
+        /** RTT örneğinin yaşı (ms). */
+        val rttAgeMs: Long? = null,
+        val cpuPressurePercent: Float? = null,
+        val processCpuPercent: Float? = null,
+        val chargeCounterUah: Int? = null,
+        val currentNowUa: Int? = null,
+        val batteryVoltageMv: Int? = null,
+        val batteryTempC: Float? = null,
+        /** Cloud çağrısı başarısız oldu, çıkarım cihazda yapıldı. */
+        val cloudFallback: Boolean = false,
+        // --- 16 Aralık 2026'da eklendi (ham ses yolu); yine sona yazılır. ---
+        /** Oturum kimliği: session_summary ve run_<oturum>.json ile eşleşir. */
+        val sessionId: Long? = null,
+        /** Pencerenin kayıttaki sırası; sunucu log'undaki window_id ile eşleşir. */
+        val windowIndex: Long? = null,
+        /** Pencerenin işlenmeden önce beklediği süre (ms). total_latency_ms'e dahil DEĞİLDİR. */
+        val queueMs: Float? = null,
+        val rms: Float? = null,
+        val serverPreprocessMs: Float? = null,
+        val serverModelMs: Float? = null,
+        val serverQueueMs: Float? = null,
+        val serverHandlerMs: Float? = null,
+        /** Sunucunun ses denetimi: ok ya da uyuşmayan alanlar. */
+        val audioCheck: String? = null,
+        /** Başarısız cloud isteğinde kaybedilen süre (ms). */
+        val cloudFailedMs: Long? = null,
+        /** CPU baskısı ölçümü için sonuçtan sonra çıkarılan Mel'in süresi (ms); yapılmadıysa boş. */
+        val cpuProbeMs: Float? = null,
+        /** cpu_pressure_pct değerinin dayandığı örnek sayısı. */
+        val cpuPressureSamples: Int? = null,
+        /** Yapay CPU yükü. */
+        val loadThreads: Int? = null,
+        val loadDutyPercent: Int? = null,
+        /** Kural sırası ve eşiklerin özeti (ayrıntı run_<oturum>.json içinde). */
+        val rulesId: String? = null
     )
 
     private val lock = Any()
@@ -72,7 +114,33 @@ object MetricsLogger {
         "confidence",
         "entropy",
         "is_silence",
-        "is_unknown"
+        "is_unknown",
+        "path",
+        "adaptive_reason",
+        "decision_us",
+        "rtt_age_ms",
+        "cpu_pressure_pct",
+        "proc_cpu_pct",
+        "charge_uah",
+        "current_ua",
+        "battery_mv",
+        "battery_temp_c",
+        "cloud_fallback",
+        "session_id",
+        "window_index",
+        "queue_ms",
+        "rms",
+        "server_preprocess_ms",
+        "server_model_ms",
+        "server_queue_ms",
+        "server_handler_ms",
+        "audio_check",
+        "cloud_failed_ms",
+        "cpu_probe_ms",
+        "cpu_pressure_samples",
+        "load_threads",
+        "load_duty_pct",
+        "rules_id"
     )
 
     /** Uygulama açılışında çağır. Yeni timestamp'li CSV dosyası oluşturur. */
@@ -166,6 +234,42 @@ object MetricsLogger {
         }
     }
 
+    /**
+     * Batarya şarj sayacı (µAh). Desteklenmiyorsa null.
+     *
+     * Çözünürlüğü cihaza bağlıdır: test telefonunda (Xiaomi 23106RN0DA) sayaç batarya
+     * yüzdesiyle birlikte yaklaşık 47–50 mAh'lik adımlarla atlıyor, yani kısa oturumlarda
+     * yüzdeden daha ince değil. Oturum tüketimi için akım örneklerinin zamana göre toplamı
+     * kullanılır ([SessionLogger.recordCurrentSample]).
+     */
+    fun getChargeCounterUah(context: Context): Int? {
+        return try {
+            val bm = context.getSystemService(Context.BATTERY_SERVICE) as? BatteryManager
+                ?: return null
+            val v = bm.getIntProperty(BatteryManager.BATTERY_PROPERTY_CHARGE_COUNTER)
+            if (v == Int.MIN_VALUE || v == 0) null else v
+        } catch (e: Exception) {
+            Log.w(TAG, "charge counter read failed: ${e.message}")
+            null
+        }
+    }
+
+    /**
+     * Anlık batarya akımı, cihazın bildirdiği ham değer (genellikle µA; işaret ve birim cihaza
+     * göre değişebilir). Desteklenmiyorsa null.
+     */
+    fun getCurrentNowUa(context: Context): Int? {
+        return try {
+            val bm = context.getSystemService(Context.BATTERY_SERVICE) as? BatteryManager
+                ?: return null
+            val v = bm.getIntProperty(BatteryManager.BATTERY_PROPERTY_CURRENT_NOW)
+            if (v == Int.MIN_VALUE) null else v
+        } catch (e: Exception) {
+            Log.w(TAG, "current read failed: ${e.message}")
+            null
+        }
+    }
+
     fun getNetworkType(context: Context): String {
         return try {
             val cm = context.getSystemService(Context.CONNECTIVITY_SERVICE) as? ConnectivityManager
@@ -187,6 +291,7 @@ object MetricsLogger {
     private fun formatRow(r: MetricRecord): String {
         // Sayıları locale-bağımsız (US) yaz: tezde Excel/Pandas okuyacak.
         fun f(v: Float): String = String.format(Locale.US, "%.6f", v)
+        fun f2(v: Float): String = String.format(Locale.US, "%.2f", v)
         return listOf(
             r.timestamp.toString(),
             csv(r.mode),
@@ -205,7 +310,33 @@ object MetricsLogger {
             f(r.confidence),
             r.entropy?.let { f(it) } ?: "",
             if (r.isSilence) "1" else "0",
-            if (r.isUnknown) "1" else "0"
+            if (r.isUnknown) "1" else "0",
+            csv(r.path),
+            csv(r.adaptiveReason ?: ""),
+            r.decisionMicros?.toString() ?: "",
+            r.rttAgeMs?.toString() ?: "",
+            r.cpuPressurePercent?.let { f2(it) } ?: "",
+            r.processCpuPercent?.let { f2(it) } ?: "",
+            r.chargeCounterUah?.toString() ?: "",
+            r.currentNowUa?.toString() ?: "",
+            r.batteryVoltageMv?.toString() ?: "",
+            r.batteryTempC?.let { f2(it) } ?: "",
+            if (r.cloudFallback) "1" else "0",
+            r.sessionId?.toString() ?: "",
+            r.windowIndex?.toString() ?: "",
+            r.queueMs?.let { f2(it) } ?: "",
+            r.rms?.let { String.format(Locale.US, "%.8f", it) } ?: "",
+            r.serverPreprocessMs?.let { f2(it) } ?: "",
+            r.serverModelMs?.let { f2(it) } ?: "",
+            r.serverQueueMs?.let { f2(it) } ?: "",
+            r.serverHandlerMs?.let { f2(it) } ?: "",
+            csv(r.audioCheck ?: ""),
+            r.cloudFailedMs?.toString() ?: "",
+            r.cpuProbeMs?.let { f2(it) } ?: "",
+            r.cpuPressureSamples?.toString() ?: "",
+            r.loadThreads?.toString() ?: "",
+            r.loadDutyPercent?.toString() ?: "",
+            csv(r.rulesId ?: "")
         ).joinToString(",")
     }
 

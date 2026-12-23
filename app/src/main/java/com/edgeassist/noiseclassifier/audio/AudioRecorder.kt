@@ -38,8 +38,14 @@ class AudioRecorder(
 
     private var audioRecord: AudioRecord? = null
 
+    /** Son kayıtta kullanılan kaynak (UNPROCESSED ya da MIC) ve AudioRecord'un bildirdiği hız; run.json için. */
+    @Volatile var activeSource: String? = null
+        private set
+    @Volatile var activeSampleRate: Int = 0
+        private set
+
     @SuppressLint("MissingPermission")
-    fun audioFlow(): Flow<ShortArray> = flow {
+    fun audioFlow(): Flow<AudioWindow> = flow {
         val bufferSize = maxOf(
             AudioRecord.getMinBufferSize(SAMPLE_RATE, CHANNEL_CONFIG, AUDIO_FORMAT),
             samplesPerWindow * 2
@@ -61,6 +67,7 @@ class AudioRecorder(
         if (recorder.state != AudioRecord.STATE_INITIALIZED) {
             Log.w(TAG, "UNPROCESSED failed, falling back to MIC")
             recorder.release()
+            audioSource = MediaRecorder.AudioSource.MIC
             recorder = AudioRecord(
                 MediaRecorder.AudioSource.MIC,
                 SAMPLE_RATE,
@@ -76,6 +83,8 @@ class AudioRecorder(
         }
 
         audioRecord = recorder
+        activeSource = if (audioSource == MediaRecorder.AudioSource.UNPROCESSED) "UNPROCESSED" else "MIC"
+        activeSampleRate = recorder.sampleRate
         recorder.startRecording()
         Log.d(TAG, "Audio recording: ${SAMPLE_RATE}Hz mono, window=${samplesPerWindow} samples, stride=${strideSamples} samples")
 
@@ -83,12 +92,14 @@ class AudioRecorder(
             val ringBuffer = ShortArray(samplesPerWindow)
             var writeIndex = 0
             var samplesSinceEmit = 0
+            var windowIndex = 0L
             val readChunkSize = 1024
             val readBuffer = ShortArray(readChunkSize)
 
             while (coroutineContext.isActive) {
                 val read = recorder.read(readBuffer, 0, readChunkSize)
                 if (read > 0) {
+                    val readAtNs = System.nanoTime()
                     var srcOffset = 0
                     while (srcOffset < read) {
                         val toCopy = minOf(read - srcOffset, samplesPerWindow)
@@ -104,7 +115,7 @@ class AudioRecorder(
                             for (i in 0 until samplesPerWindow) {
                                 window[i] = ringBuffer[(writeIndex + i) % samplesPerWindow]
                             }
-                            emit(window)
+                            emit(AudioWindow(window, windowIndex++, readAtNs))
                             samplesSinceEmit -= strideSamples
                         }
                     }

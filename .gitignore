@@ -33,3 +33,23 @@ desktop.ini
 # IDE
 .vscode/
 *.swp
+
+# Veri seti ve önbellek (büyük, yeniden üretilebilir)
+UrbanSound8K/
+cache_10fold/
+
+# Makale dosyaları (ayrı yürütülüyor)
+*.docx
+
+# Tüm pencerelerle eğitim için özellik önbelleği (büyük, yeniden üretilebilir)
+cache_10fold_v2/
+
+# Eğitim çıktılarındaki büyük dosyalar (deterministik koşuyla yeniden üretilebilir)
+*.weights.h5
+*_val_epochs.npz
+
+# Ön eğitimli sunucu modeli denemeleri (seçenek B): büyük ve yeniden üretilebilir/indirilebilir
+cache_10fold_wave/
+cache_10fold_yamnet/
+pretrained_models/
+*.pth

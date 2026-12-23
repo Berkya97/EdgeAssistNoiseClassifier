@@ -1,5 +1,7 @@
 package com.edgeassist.noiseclassifier.data.model
 
+import com.edgeassist.noiseclassifier.config.CloudPath
+
 data class InferenceResult(
     val label: String,
     val confidence: Float,
@@ -16,8 +18,28 @@ data class InferenceResult(
     /** Tüm sınıf olasılıkları (temporal smoothing / debug için) */
     val probabilities: FloatArray? = null,
     /** Son frame debug (panel için) */
-    val debugFrame: DebugFrame? = null
+    val debugFrame: DebugFrame? = null,
+    /** Cloud çağrısı başarısız oldu ve çıkarım cihazda yapıldı. */
+    val cloudFallback: Boolean = false,
+    /** Uyarlanabilir modda bu pencere için verilen karar; diğer modlarda ve sessizlikte null. */
+    val decision: AdaptiveDecision? = null,
+    /** Sessizlik kapısı pencereyi eledi: bu pencere için çıkarım (edge ya da cloud) yapılmadı. */
+    val inferenceSkipped: Boolean = false,
+    /** Cloud çıkarımında kullanılan yol; cihazda yapılan çıkarımda null. */
+    val cloudPath: CloudPath? = null,
+    val serverTimings: ServerTimings? = null,
+    /** Başarısız cloud isteğinde kaybedilen süre (ms); yalnızca [cloudFallback] ise dolu. */
+    val cloudFailedMs: Long? = null,
+    /** Pencerenin yakalanmasından işlenmeye başlamasına kadar geçen süre (ms); totalLatencyMs'e dahil değildir. */
+    val queueMs: Float? = null,
+    val windowIndex: Long? = null,
+    val rms: Float? = null,
+    /** Yalnızca CPU baskısını ölçmek için, sonuçtan sonra çıkarılan Mel'in süresi (ms); yapılmadıysa null. */
+    val cpuProbeMs: Float? = null
 ) {
+    // Not: cloudFallback ve sonrasındaki alanlar yalnızca loglama içindir ve bilerek
+    // equals()/hashCode() dışında bırakılmıştır; böylece arayüzün StateFlow üzerinden
+    // güncellenme sıklığı önceki sürümle aynı kalır.
     override fun equals(other: Any?): Boolean = other is InferenceResult &&
         label == other.label && confidence == other.confidence &&
         inferenceTimeMs == other.inferenceTimeMs && totalLatencyMs == other.totalLatencyMs &&

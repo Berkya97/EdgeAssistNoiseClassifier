@@ -11,7 +11,9 @@ import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.TextButton
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalView
 import androidx.core.content.FileProvider
 import com.edgeassist.noiseclassifier.metrics.MetricsLogger
 import com.edgeassist.noiseclassifier.metrics.SessionLogger
@@ -57,6 +59,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -71,6 +74,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.edgeassist.noiseclassifier.config.CloudPath
+import com.edgeassist.noiseclassifier.config.ExperimentConfig
 import com.edgeassist.noiseclassifier.data.model.ClassificationMode
 import com.edgeassist.noiseclassifier.data.model.DebugFrame
 import com.edgeassist.noiseclassifier.data.model.InferenceResult
@@ -117,6 +122,15 @@ fun MainScreen(viewModel: MainViewModel = viewModel()) {
     val inferenceCount by viewModel.inferenceCount.collectAsState()
     val logFileName by viewModel.logFileName.collectAsState()
     val lastSessionSummary by viewModel.lastSessionSummary.collectAsState()
+    val config by viewModel.config.collectAsState()
+    val configError by viewModel.configError.collectAsState()
+
+    // Kayıt sürerken ekran kapanmasın: ekran kapanınca sistem mikrofonu susturuyor ve ağı kesiyor.
+    val view = LocalView.current
+    DisposableEffect(view, isRecording) {
+        view.keepScreenOn = isRecording
+        onDispose { view.keepScreenOn = false }
+    }
     val context = LocalContext.current
 
     Scaffold(
@@ -151,7 +165,17 @@ fun MainScreen(viewModel: MainViewModel = viewModel()) {
                 enabled = !isRecording
             )
 
-            Spacer(modifier = Modifier.height(28.dp))
+            Spacer(modifier = Modifier.height(12.dp))
+
+            ExperimentSettings(
+                config = config,
+                error = configError,
+                enabled = !isRecording,
+                onCloudPath = { viewModel.setCloudPath(it) },
+                onLoad = { threads, duty -> viewModel.setLoad(threads, duty) }
+            )
+
+            Spacer(modifier = Modifier.height(20.dp))
 
             RecordButton(
                 isRecording = isRecording,
@@ -300,6 +324,95 @@ fun ModeSelector(
             )
         }
     }
+}
+
+private val LOAD_THREAD_STEPS = listOf(0, 1, 2, 4, 8, 16, 24, 32, 40, 48, 64)
+private val LOAD_DUTY_STEPS = listOf(25, 50, 75, 100)
+
+/** Listede [current] değerinden sonraki ([up]) ya da önceki adım; uçlarda değişmez. */
+private fun step(steps: List<Int>, current: Int, up: Boolean): Int =
+    (if (up) steps.firstOrNull { it > current } else steps.lastOrNull { it < current }) ?: current
+
+/** Ölçüm ayarları: cloud yolu ve yapay CPU yükü. Kurallar ve sunucu adresi ayar dosyasından değişir. */
+@Composable
+fun ExperimentSettings(
+    config: ExperimentConfig,
+    error: String?,
+    enabled: Boolean,
+    onCloudPath: (CloudPath) -> Unit,
+    onLoad: (threads: Int, dutyPercent: Int) -> Unit
+) {
+    Column(modifier = Modifier.fillMaxWidth()) {
+        if (error != null) {
+            Text(
+                "Ayar dosyası geçersiz, kayıt başlatılamaz: $error",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.error
+            )
+        } else {
+            SettingRow("Cloud yolu") {
+                CloudPath.values().forEach { p ->
+                    TextButton(onClick = { onCloudPath(p) }, enabled = enabled && config.cloudPath != p) {
+                        Text(
+                            p.displayName,
+                            fontWeight = if (config.cloudPath == p) FontWeight.Bold else FontWeight.Normal,
+                            color = if (config.cloudPath == p) MaterialTheme.colorScheme.primary
+                            else MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+            SettingRow("CPU yükü: ${config.loadThreads} iş parçacığı") {
+                StepButtons(enabled) { up -> onLoad(step(LOAD_THREAD_STEPS, config.loadThreads, up), config.loadDutyPercent) }
+            }
+            SettingRow("Yük doluluğu: %${config.loadDutyPercent}") {
+                StepButtons(enabled) { up -> onLoad(config.loadThreads, step(LOAD_DUTY_STEPS, config.loadDutyPercent, up)) }
+            }
+            if (config.loadSchedule.isNotEmpty()) {
+                Text(
+                    "Yük programı: ${config.loadSchedule.size} basamak, ${config.loadSchedule.sumOf { it.seconds }.toInt()} sn " +
+                        "(ayar dosyasından). Kayıt başlayınca çalışır, bitince yukarıdaki düzeye dönülür.",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.primary
+                )
+            }
+            if (!config.asyncProbing) {
+                Text(
+                    "RTT ölçümü karar anında yapılıyor (async_probing kapalı, ayar dosyasından).",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.primary
+                )
+            }
+            Text(
+                "Kurallar ${config.rules.id} · ${config.serverUrl}",
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
+    }
+}
+
+@Composable
+private fun SettingRow(label: String, content: @Composable () -> Unit) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.SpaceBetween,
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Text(
+            label,
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.weight(1f)
+        )
+        Row(verticalAlignment = Alignment.CenterVertically) { content() }
+    }
+}
+
+@Composable
+private fun StepButtons(enabled: Boolean, onStep: (up: Boolean) -> Unit) {
+    TextButton(onClick = { onStep(false) }, enabled = enabled) { Text("−") }
+    TextButton(onClick = { onStep(true) }, enabled = enabled) { Text("+") }
 }
 
 @Composable
@@ -556,7 +669,8 @@ fun DebugPanel(debug: DebugFrame) {
             )
             Spacer(modifier = Modifier.height(8.dp))
             MetricRow("RMS", "%.5f".format(debug.rms))
-            MetricRow("Mean mel (dB)", "%.1f".format(debug.meanMelEnergy))
+            // Ham ses yolunda ve sessizlikte Mel çıkarılmaz.
+            MetricRow("Mean mel (dB)", if (debug.meanMelEnergy.isNaN()) "—" else "%.1f".format(debug.meanMelEnergy))
             MetricRow("Entropy", "%.3f".format(debug.entropy))
             MetricRow("Top1–Top2 margin", "%.3f".format(debug.top1Top2Margin))
             MetricRow("Raw", "${debug.rawLabel} (%.2f)".format(debug.rawConfidence))

@@ -13,6 +13,8 @@ android {
         targetSdk = 34
         versionCode = 1
         versionName = "1.0"
+        // Dış bağımlılık gerektirmeyen cihaz üstü denetimler (app/src/androidTest)
+        testInstrumentationRunner = "com.edgeassist.noiseclassifier.AppChecks"
     }
 
     buildTypes {

@@ -1,10 +1,13 @@
 package com.edgeassist.noiseclassifier.metrics
 
 import android.content.Context
+import android.os.SystemClock
 import android.util.Log
 import java.io.BufferedWriter
 import java.io.File
 import java.io.FileWriter
+import java.text.SimpleDateFormat
+import java.util.Date
 import java.util.Locale
 
 /**
@@ -28,7 +31,12 @@ import java.util.Locale
  *
  * Singleton — her [startSession] yeni bir oturum başlatır, [endSession] biter.
  * CSV çıktısı TEK dosyada toplanır ve her oturum append edilir:
- *   <externalFilesDir>/metrics/session_summary.csv
+ *   <externalFilesDir>/metrics/session_summary_v2.csv
+ * (v2: şarj sayacı sütunları eklendi; eski session_summary.csv dosyasına dokunulmaz.)
+ *
+ * Sonradan sona eklenen sütunlar: akım örneklerinden hesaplanan tüketim ([recordCurrentSample])
+ * ve sessizlik hariç ortalamalar. Telefonda eski başlıklı bir session_summary_v2.csv varsa
+ * silinmez; zaman damgalı bir adla kenara alınır ve yeni başlıkla yeni dosya açılır.
  */
 object SessionLogger {
 
@@ -50,8 +58,42 @@ object SessionLogger {
         val avgNetworkMs: Double,
         val totalBytesSent: Long,
         val totalBytesReceived: Long,
-        val batteryDropPerMinute: Double
+        val batteryDropPerMinute: Double,
+        /** Oturum başı ve sonundaki batarya şarj sayacı (µAh); cihaz desteklemiyorsa null. */
+        val startChargeUah: Int? = null,
+        val endChargeUah: Int? = null,
+        // --- Aşağıdaki alanlar sonradan eklendi; CSV'de mevcut sütunların sonuna yazılır. ---
+        /** Kullanılan akım örneği sayısı (oturum başında ve sonunda alınan örnekler dahil). */
+        val currentSamples: Int = 0,
+        /**
+         * Akımın zamana göre toplamı (yamuk kuralı), ham ve işaretli: cihaz µA bildiriyorsa
+         * birimi µAh'tir. İşaretin anlamı cihaza göre değişir (test telefonunda negatif =
+         * tüketim); yorum analiz betiğine bırakılır. İkiden az örnek varsa null.
+         */
+        val currentIntegralUah: Double? = null,
+        /** Zaman ağırlıklı ortalama akım, ham ve işaretli (cihazın bildirdiği birimde). */
+        val currentMeanUa: Double? = null,
+        /** Ardışık iki akım örneği arasındaki en uzun süre (ms); örnekleme kalitesi için. */
+        val currentMaxGapMs: Long? = null,
+        /** Sessiz olmayan pencere sayısı. */
+        val nonSilentCount: Int = 0,
+        /** Yalnızca sessiz olmayan pencereler üzerinden ortalamalar; böyle pencere yoksa null. */
+        val avgTotalLatencyMsNonSilent: Double? = null,
+        val avgInferenceMsNonSilent: Double? = null,
+        val avgNetworkMsNonSilent: Double? = null
     ) {
+        /** Oturumda tüketilen yük (µAh); pozitif = tüketim. */
+        val chargeDeltaUah: Int?
+            get() = if (startChargeUah != null && endChargeUah != null) startChargeUah - endChargeUah else null
+
+        /** Oturum boyunca ortalama akım (mA). */
+        val avgCurrentMa: Double?
+            get() {
+                val delta = chargeDeltaUah ?: return null
+                if (durationMs <= 0L) return null
+                return (delta / 1000.0) / (durationMs / 3_600_000.0)
+            }
+
         val silenceRatio: Double
             get() = if (inferenceCount > 0) silenceCount.toDouble() / inferenceCount else 0.0
 
@@ -63,7 +105,8 @@ object SessionLogger {
         val sessionId: Long,
         val mode: String,
         val startTimestamp: Long,
-        val startBatteryPercent: Int
+        val startBatteryPercent: Int,
+        val startChargeUah: Int?
     ) {
         var inferenceCount: Int = 0
         var silenceCount: Int = 0
@@ -72,6 +115,20 @@ object SessionLogger {
         var sumNetworkMs: Long = 0L
         var totalBytesSent: Long = 0L
         var totalBytesReceived: Long = 0L
+
+        // Sessizlik hariç toplamlar
+        var sumNonSilentTotalLatencyMs: Long = 0L
+        var sumNonSilentInferenceMs: Long = 0L
+        var sumNonSilentNetworkMs: Long = 0L
+
+        // Akım entegrasyonu (zamanlar SystemClock.elapsedRealtime, ms)
+        var currentSamples: Int = 0
+        var firstCurrentAtMs: Long = 0L
+        var lastCurrentAtMs: Long = 0L
+        var lastCurrentUa: Int = 0
+        /** Akım × süre toplamı (ham akım birimi × ms), işaretli. */
+        var currentIntegralUaMs: Double = 0.0
+        var maxCurrentGapMs: Long = 0L
     }
 
     private val lock = Any()
@@ -94,8 +151,22 @@ object SessionLogger {
         "avg_network_ms",
         "total_bytes_sent",
         "total_bytes_received",
-        "battery_drop_per_minute"
+        "battery_drop_per_minute",
+        "start_charge_uah",
+        "end_charge_uah",
+        "charge_delta_uah",
+        "avg_current_ma",
+        "current_samples",
+        "current_integral_uah",
+        "current_mean_ua",
+        "current_max_gap_ms",
+        "nonsilent_count",
+        "avg_total_latency_ms_nonsilent",
+        "avg_inference_ms_nonsilent",
+        "avg_network_ms_nonsilent"
     )
+
+    private const val SUMMARY_FILE_NAME = "session_summary_v2.csv"
 
     /** Yeni oturum başlatır. Mevcut oturum varsa önce onu bitirir (özet yazılır). */
     fun startSession(context: Context, mode: String): Long {
@@ -105,15 +176,50 @@ object SessionLogger {
             }
             val sessionId = System.currentTimeMillis()
             val battery = MetricsLogger.getCurrentBatteryPercent(context)
-            active = ActiveSession(
+            val s = ActiveSession(
                 sessionId = sessionId,
                 mode = mode,
                 startTimestamp = sessionId,
-                startBatteryPercent = battery
+                startBatteryPercent = battery,
+                startChargeUah = MetricsLogger.getChargeCounterUah(context)
             )
+            // Entegrasyon oturumun başından başlasın diye ilk akım örneği burada alınır.
+            MetricsLogger.getCurrentNowUa(context)?.let {
+                addCurrentSampleLocked(s, SystemClock.elapsedRealtime(), it)
+            }
+            active = s
             Log.d(TAG, "SessionLogger.startSession: id=$sessionId mode=$mode battery=$battery%")
             return sessionId
         }
+    }
+
+    /**
+     * Oturum sürerken alınan her akım örneği için çağrılır (ölçüm iş parçacığından).
+     *
+     * @param elapsedRealtimeMs örneğin alındığı an ([SystemClock.elapsedRealtime])
+     * @param currentUa cihazın bildirdiği ham akım değeri (işaret ve birim değiştirilmez)
+     */
+    fun recordCurrentSample(elapsedRealtimeMs: Long, currentUa: Int) {
+        synchronized(lock) {
+            val s = active ?: return
+            addCurrentSampleLocked(s, elapsedRealtimeMs, currentUa)
+        }
+    }
+
+    /** Yamuk kuralıyla akım × süre toplamını günceller. [lock] tutulurken çağrılmalı. */
+    private fun addCurrentSampleLocked(s: ActiveSession, atMs: Long, currentUa: Int) {
+        if (s.currentSamples == 0) {
+            s.firstCurrentAtMs = atMs
+        } else {
+            val dt = atMs - s.lastCurrentAtMs
+            // Önceki oturumdan kalan, sırası bozulmuş bir örnek: yok say.
+            if (dt < 0L) return
+            s.currentIntegralUaMs += (s.lastCurrentUa.toDouble() + currentUa.toDouble()) / 2.0 * dt
+            if (dt > s.maxCurrentGapMs) s.maxCurrentGapMs = dt
+        }
+        s.lastCurrentAtMs = atMs
+        s.lastCurrentUa = currentUa
+        s.currentSamples++
     }
 
     /** Oturumdaki her inference için çağrılır; toplamları biriktirir. */
@@ -128,7 +234,13 @@ object SessionLogger {
         synchronized(lock) {
             val s = active ?: return
             s.inferenceCount++
-            if (isSilence) s.silenceCount++
+            if (isSilence) {
+                s.silenceCount++
+            } else {
+                s.sumNonSilentTotalLatencyMs += totalMs
+                s.sumNonSilentInferenceMs += inferenceMs
+                s.sumNonSilentNetworkMs += networkMs
+            }
             s.sumTotalLatencyMs += totalMs
             s.sumInferenceMs += inferenceMs
             s.sumNetworkMs += networkMs
@@ -146,6 +258,10 @@ object SessionLogger {
 
     private fun endSessionLocked(context: Context): SessionSummary? {
         val s = active ?: return null
+        // Entegrasyon oturumun sonuna kadar sürsün diye son akım örneği burada alınır.
+        MetricsLogger.getCurrentNowUa(context)?.let {
+            addCurrentSampleLocked(s, SystemClock.elapsedRealtime(), it)
+        }
         active = null
 
         val endTs = System.currentTimeMillis()
@@ -164,6 +280,10 @@ object SessionLogger {
             delta.toDouble() * 60_000.0 / durationMs.toDouble()
         } else 0.0
 
+        val nonSilent = n - s.silenceCount
+        val currentSpanMs = s.lastCurrentAtMs - s.firstCurrentAtMs
+        val hasCurrent = s.currentSamples >= 2
+
         val summary = SessionSummary(
             sessionId = s.sessionId,
             mode = s.mode,
@@ -180,7 +300,25 @@ object SessionLogger {
             avgNetworkMs = avgNet,
             totalBytesSent = s.totalBytesSent,
             totalBytesReceived = s.totalBytesReceived,
-            batteryDropPerMinute = dropPerMinute
+            batteryDropPerMinute = dropPerMinute,
+            startChargeUah = s.startChargeUah,
+            endChargeUah = MetricsLogger.getChargeCounterUah(context),
+            currentSamples = s.currentSamples,
+            currentIntegralUah = if (hasCurrent) s.currentIntegralUaMs / 3_600_000.0 else null,
+            currentMeanUa = if (hasCurrent && currentSpanMs > 0L) {
+                s.currentIntegralUaMs / currentSpanMs
+            } else null,
+            currentMaxGapMs = if (hasCurrent) s.maxCurrentGapMs else null,
+            nonSilentCount = nonSilent,
+            avgTotalLatencyMsNonSilent = if (nonSilent > 0) {
+                s.sumNonSilentTotalLatencyMs.toDouble() / nonSilent
+            } else null,
+            avgInferenceMsNonSilent = if (nonSilent > 0) {
+                s.sumNonSilentInferenceMs.toDouble() / nonSilent
+            } else null,
+            avgNetworkMsNonSilent = if (nonSilent > 0) {
+                s.sumNonSilentNetworkMs.toDouble() / nonSilent
+            } else null
         )
 
         appendToCsv(context, summary)
@@ -212,7 +350,8 @@ object SessionLogger {
                 avgNetworkMs = if (n > 0) s.sumNetworkMs.toDouble() / n else 0.0,
                 totalBytesSent = s.totalBytesSent,
                 totalBytesReceived = s.totalBytesReceived,
-                batteryDropPerMinute = 0.0
+                batteryDropPerMinute = 0.0,
+                startChargeUah = s.startChargeUah
             )
         }
     }
@@ -230,11 +369,13 @@ object SessionLogger {
         try {
             val baseDir = context.getExternalFilesDir(null) ?: context.filesDir
             val metricsDir = File(baseDir, "metrics").apply { mkdirs() }
-            val file = File(metricsDir, "session_summary.csv")
+            val file = File(metricsDir, SUMMARY_FILE_NAME)
+            val headerLine = CSV_HEADER.joinToString(",")
+            setAsideIfHeaderDiffers(file, headerLine)
             val writeHeader = !file.exists() || file.length() == 0L
             BufferedWriter(FileWriter(file, true)).use { w ->
                 if (writeHeader) {
-                    w.write(CSV_HEADER.joinToString(","))
+                    w.write(headerLine)
                     w.newLine()
                 }
                 w.write(formatRow(summary))
@@ -245,9 +386,27 @@ object SessionLogger {
         }
     }
 
+    /**
+     * Dosya eski bir başlıkla (daha az sütunla) yazılmışsa silmeden kenara alır; böylece yeni
+     * satırlar eski başlığın altına eklenmez. Yeniden adlandırma başarısız olursa dosya
+     * yerinde kalır ve satırlar ona eklenir (yeni sütunlar sonda olduğu için veri kaybolmaz).
+     */
+    private fun setAsideIfHeaderDiffers(file: File, headerLine: String) {
+        if (!file.exists() || file.length() == 0L) return
+        val firstLine = file.bufferedReader().use { it.readLine() }?.trim()
+        if (firstLine == headerLine) return
+        val ts = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
+        val backup = File(file.parentFile, "session_summary_v2_${ts}_eski.csv")
+        if (file.renameTo(backup)) {
+            Log.d(TAG, "SessionLogger: eski başlıklı özet ${backup.name} olarak saklandı")
+        } else {
+            Log.w(TAG, "SessionLogger: eski başlıklı özet yeniden adlandırılamadı")
+        }
+    }
+
     fun getSummaryFile(context: Context): File {
         val baseDir = context.getExternalFilesDir(null) ?: context.filesDir
-        return File(File(baseDir, "metrics"), "session_summary.csv")
+        return File(File(baseDir, "metrics"), SUMMARY_FILE_NAME)
     }
 
     private fun formatRow(s: SessionSummary): String {
@@ -269,7 +428,19 @@ object SessionLogger {
             d(s.avgNetworkMs),
             s.totalBytesSent.toString(),
             s.totalBytesReceived.toString(),
-            d(s.batteryDropPerMinute)
+            d(s.batteryDropPerMinute),
+            s.startChargeUah?.toString() ?: "",
+            s.endChargeUah?.toString() ?: "",
+            s.chargeDeltaUah?.toString() ?: "",
+            s.avgCurrentMa?.let { d(it) } ?: "",
+            s.currentSamples.toString(),
+            s.currentIntegralUah?.let { d(it) } ?: "",
+            s.currentMeanUa?.let { d(it) } ?: "",
+            s.currentMaxGapMs?.toString() ?: "",
+            s.nonSilentCount.toString(),
+            s.avgTotalLatencyMsNonSilent?.let { d(it) } ?: "",
+            s.avgInferenceMsNonSilent?.let { d(it) } ?: "",
+            s.avgNetworkMsNonSilent?.let { d(it) } ?: ""
         ).joinToString(",")
     }
 }

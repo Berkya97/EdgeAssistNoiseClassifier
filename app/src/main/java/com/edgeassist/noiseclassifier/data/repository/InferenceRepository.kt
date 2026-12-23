@@ -2,6 +2,10 @@ package com.edgeassist.noiseclassifier.data.repository
 
 import android.util.Log
 import com.edgeassist.noiseclassifier.adaptive.AdaptiveDecisionEngine
+import com.edgeassist.noiseclassifier.adaptive.CpuMonitor
+import com.edgeassist.noiseclassifier.audio.AudioWindow
+import com.edgeassist.noiseclassifier.config.CloudPath
+import com.edgeassist.noiseclassifier.data.model.AdaptiveDecision
 import com.edgeassist.noiseclassifier.data.model.ClassificationMode
 import com.edgeassist.noiseclassifier.data.model.DebugFrame
 import com.edgeassist.noiseclassifier.data.model.InferenceResult
@@ -22,6 +26,19 @@ class InferenceRepository(
     companion object {
         private const val TAG = "NoiseClassifier"
 
+        /**
+         * Sessizlik kapısı: tüm modlarda ve yollarda yalnızca RMS. (16 Aralık 2026'ya kadar ortalama Mel
+         * < -65 dB de eleniyordu. Bu ölçüt pencerenin kendi en yüksek değerine göre olduğu için sessizliği
+         * değil kısa ve yüksek sesleri eliyordu; ham ses yolunda da Mel yok. measure_silence_overlap.py)
+         */
+        const val SILENCE_RMS_THRESHOLD = 0.0003f
+
+        /**
+         * TemporalDecisionLayer kendi içinde ortalama Mel'i de sınar (eşik -65). O katmana dokunmadan
+         * kararı yalnızca RMS'e bırakmak için, eşiği hiçbir zaman tutmayan bu değer verilir.
+         */
+        private const val NEUTRAL_MEL_DB = 0f
+
         /** Mel spectrogram (dB) ortalaması; sessizlik kapısı için. */
         private fun computeMeanMelEnergyDb(melFeatures: Array<FloatArray>): Float {
             var sum = 0.0
@@ -34,58 +51,104 @@ class InferenceRepository(
         }
     }
 
-    fun classify(mode: ClassificationMode, audioSamples: ShortArray): InferenceResult {
+    /**
+     * Pencerenin Mel'i, yalnızca gerektiğinde ve en çok bir kez çıkarılır. Çıkarım tek iş parçacığında,
+     * CPU'ya bağlı bir iştir: CPU süresi ile duvar süresi arasındaki fark, bu iş parçacığının CPU
+     * bekleyerek geçirdiği zamanı (CPU baskısı) verir.
+     */
+    private inner class WindowMel(private val samples: ShortArray) {
+        var wallNs: Long = 0L
+            private set
+        private var features: Array<FloatArray>? = null
+
+        val extracted: Boolean get() = features != null
+
+        fun get(): Array<FloatArray> = features ?: run {
+            val cpuStart = CpuMonitor.threadCpuNanos()
+            val start = System.nanoTime()
+            val mel = melExtractor.extract(samples)
+            wallNs = System.nanoTime() - start
+            val cpuEnd = CpuMonitor.threadCpuNanos()
+            if (cpuStart >= 0L && cpuEnd >= cpuStart) CpuMonitor.offerWork(cpuEnd - cpuStart, wallNs)
+            features = mel
+            mel
+        }
+
+        fun meanDb(): Float = features?.let { computeMeanMelEnergyDb(it) } ?: Float.NaN
+
+        /**
+         * Bu pencerede Mel çıkarılmadıysa ve CPU baskısı örneğinin zamanı geldiyse yalnızca ölçüm için
+         * çıkarır. Pencerenin sonucu alındıktan sonra çağrılır. Dönen: süre (ms) ya da null.
+         */
+        fun probeCpuIfDue(): Float? {
+            if (extracted || !CpuMonitor.isSampleDue()) return null
+            get()
+            return wallNs / 1e6f
+        }
+    }
+
+    fun classify(
+        mode: ClassificationMode,
+        window: AudioWindow,
+        cloudPath: CloudPath,
+        sessionId: Long
+    ): InferenceResult {
         val totalStart = System.nanoTime()
+        val queueMs = (totalStart - window.capturedAtNs) / 1e6f
+        val audioSamples = window.samples
 
         val rms = PredictionSmoother.computeRms(audioSamples)
         val pcmMin = audioSamples.minOrNull()?.toInt() ?: 0
         val pcmMax = audioSamples.maxOrNull()?.toInt() ?: 0
         Log.d(TAG, "Raw PCM min=$pcmMin max=$pcmMax, RMS=%.6f, samples=${audioSamples.size}".format(rms))
 
-        val melStart = System.nanoTime()
-        val melFeatures = melExtractor.extract(audioSamples)
-        val melTimeMs = (System.nanoTime() - melStart) / 1_000_000
-        val meanMelEnergy = computeMeanMelEnergyDb(melFeatures)
+        val mel = WindowMel(audioSamples)
 
-        if (rms < 0.0003f || meanMelEnergy < -65f) {
+        if (rms < SILENCE_RMS_THRESHOLD) {
             val totalMs = (System.nanoTime() - totalStart) / 1_000_000
-            Log.d(TAG, "Silence gate: rms=%.5f mel=%.1f, skipping inference".format(rms, meanMelEnergy))
-            val (silenceResult, debugFrame) = temporalLayer.process(null, rms, meanMelEnergy)
+            Log.d(TAG, "Silence gate: rms=%.5f, skipping inference".format(rms))
+            val (silenceResult, debugFrame) = temporalLayer.process(null, rms, NEUTRAL_MEL_DB)
             return silenceResult.copy(
                 totalLatencyMs = totalMs,
-                melExtractionMs = melTimeMs,
-                debugFrame = debugFrame
+                debugFrame = debugFrame?.copy(meanMelEnergy = Float.NaN),
+                inferenceSkipped = true,
+                queueMs = queueMs,
+                windowIndex = window.index,
+                rms = rms,
+                cpuProbeMs = mel.probeCpuIfDue()
             )
         }
-        Log.d(TAG, "Mel spectrogram extraction took ${melTimeMs}ms")
 
         val resolvedMode: ClassificationMode
         val result: InferenceResult
+        var decision: AdaptiveDecision? = null
 
         when (mode) {
             ClassificationMode.EDGE -> {
                 resolvedMode = ClassificationMode.EDGE
-                result = runEdgeInference(melFeatures)
+                result = runEdgeInference(mel.get())
             }
             ClassificationMode.CLOUD -> {
                 resolvedMode = ClassificationMode.CLOUD
-                result = runCloudWithFallback(melFeatures)
+                result = runCloudWithFallback(cloudPath, window, rms, mel, sessionId)
             }
             ClassificationMode.ADAPTIVE -> {
-                val (decidedMode, metrics) = adaptiveEngine.decide()
-                resolvedMode = decidedMode
-                Log.d(TAG, "Adaptive decided: $decidedMode (metrics=$metrics)")
+                val d = adaptiveEngine.decide()
+                decision = d
+                resolvedMode = d.mode
 
-                result = if (decidedMode == ClassificationMode.CLOUD) {
-                    runCloudWithFallback(melFeatures)
+                result = if (d.mode == ClassificationMode.CLOUD) {
+                    runCloudWithFallback(cloudPath, window, rms, mel, sessionId)
                 } else {
-                    runEdgeInference(melFeatures)
+                    runEdgeInference(mel.get())
                 }
             }
         }
 
         val resultWithProbs = ensureProbabilities(result)
         val totalMs = (System.nanoTime() - totalStart) / 1_000_000
+        val melTimeMs = mel.wallNs / 1_000_000          // ham ses yolunda 0: Mel çıkarılmadı
+        val meanMelDb = mel.meanDb()
 
         if (resultWithProbs.probabilities == null || resultWithProbs.probabilities!!.isEmpty()) {
             val stack = Thread.currentThread().stackTrace
@@ -97,7 +160,7 @@ class InferenceRepository(
             "probabilities must be non-null and non-empty before temporalLayer.process()"
         }
 
-        val (finalFromTemporal, debugFrame) = temporalLayer.process(resultWithProbs, rms, meanMelEnergy)
+        val (finalFromTemporal, debugFrame) = temporalLayer.process(resultWithProbs, rms, NEUTRAL_MEL_DB)
         val finalResult = finalFromTemporal.copy(
             totalLatencyMs = totalMs,
             melExtractionMs = melTimeMs,
@@ -106,7 +169,13 @@ class InferenceRepository(
             bytesSent = resultWithProbs.bytesSent,
             bytesReceived = resultWithProbs.bytesReceived,
             modeUsed = resolvedMode,
-            debugFrame = debugFrame
+            debugFrame = debugFrame?.copy(meanMelEnergy = meanMelDb),
+            cloudFallback = resultWithProbs.cloudFallback,
+            decision = decision,
+            queueMs = queueMs,
+            windowIndex = window.index,
+            rms = rms,
+            cpuProbeMs = mel.probeCpuIfDue()
         )
 
         Log.d(TAG, "Classification complete: label=${finalResult.label}, " +
@@ -137,13 +206,29 @@ class InferenceRepository(
         temporalLayer.reset()
     }
 
-    private fun runCloudWithFallback(melFeatures: Array<FloatArray>): InferenceResult {
+    /** İstek başarısız olursa çıkarım cihazda yapılır; ham ses yolunda Mel ancak o anda çıkarılır. */
+    private fun runCloudWithFallback(
+        cloudPath: CloudPath,
+        window: AudioWindow,
+        rms: Float,
+        mel: WindowMel,
+        sessionId: Long
+    ): InferenceResult {
+        if (cloudPath == CloudPath.MEL) mel.get()       // Mel süresi, başarısız isteğin süresine karışmasın
+        val requestStart = System.nanoTime()
         return try {
-            cloudApiClient.predict(melFeatures)
+            when (cloudPath) {
+                CloudPath.RAW -> cloudApiClient.predictRaw(window.samples, rms, sessionId, window.index)
+                CloudPath.MEL -> cloudApiClient.predict(mel.get(), sessionId, window.index)
+            }
         } catch (e: Exception) {
-            Log.w(TAG, "Cloud inference failed, falling back to EDGE: ${e.message}")
-            val edgeResult = runEdgeInference(melFeatures)
-            edgeResult.copy(modeUsed = ClassificationMode.EDGE)
+            val failedMs = (System.nanoTime() - requestStart) / 1_000_000
+            Log.w(TAG, "Cloud inference failed after ${failedMs}ms, falling back to EDGE: ${e.message}")
+            runEdgeInference(mel.get()).copy(
+                modeUsed = ClassificationMode.EDGE,
+                cloudFallback = true,
+                cloudFailedMs = failedMs
+            )
         }
     }
 }

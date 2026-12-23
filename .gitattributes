@@ -1,0 +1,8 @@
+# Ham loglar ve model dosyaları bayt bayt aynı kalsın (satır sonu dönüşümü yok)
+*.csv -text
+*.jsonl -text
+logcat*.txt -text
+*.tflite binary
+
+# Gradle sarmalayıcı betiği her platformda LF ile kalsın
+gradlew text eol=lf
