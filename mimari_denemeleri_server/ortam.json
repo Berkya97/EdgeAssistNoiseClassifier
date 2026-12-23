@@ -1,0 +1,86 @@
+{
+  "yazildi": "2026-12-15 14:11:59",
+  "amac": "Sunucu modeli aday mimarilerinin ekran kartında, yalnız-doğrulama kipinde eğitildiği ortam",
+  "taban_imaj": {
+    "ad": "tensorflow/tensorflow:2.18.0-gpu",
+    "repo_digests": [
+      "tensorflow/tensorflow@sha256:1f16fbd9be8bb84891de12533e332bbd500511caeb5cf4db501dbe39d422f9c7"
+    ],
+    "id": "sha256:df6d9691dd542a21b3e0b6e9f385c7d59b72da7544ad33e3e3d3468f1a4da864"
+  },
+  "imaj": {
+    "ad": "edgeassist-tf-gpu:2.18.0",
+    "id": "sha256:87f7fa808350b8914869164aa94171959983a97a12ff4b3afc6a9362bb35c283",
+    "olusturuldu": "2026-12-15T10:29:35.459495337Z",
+    "dockerfile": "docker/gpu/Dockerfile",
+    "taban_imaja_eklenenler": [
+      "nvidia-cudnn-cu12==9.3.0.75 (--no-deps; taban imajda cuDNN 8.9 var, TF 2.18 cuDNN 9 ister)",
+      "keras==3.6.0",
+      "pandas==2.2.3",
+      "librosa==0.10.2.post1"
+    ],
+    "pip_freeze": "mimari_denemeleri_server/pip_freeze_docker.txt"
+  },
+  "docker": {
+    "istemci_sunucu": "27.2.0 / 27.2.0",
+    "cekirdek": "5.15.153.1-microsoft-standard-WSL2"
+  },
+  "ekran_karti": "NVIDIA GeForce RTX 4070 Laptop GPU, 621.24, 8188 MiB",
+  "git": {
+    "commit": "326b6f6b290872b92dcdc57ffc30feacf65404db",
+    "durum": [
+      "?? analyze_arch_trial.py",
+      "?? docker/",
+      "?? mimari_denemeleri_server/",
+      "?? server_models.py",
+      "?? train_10fold_server.py"
+    ]
+  },
+  "dosya_ozetleri_sha256": {
+    "train.py": "35d55bd2081f6bb895cb6bd86ce7d4309cdc2dc7b5845a948f59d6b9517450f6",
+    "train_10fold_v2.py": "eb435af449763091016294a6d5bc5fa38285fa71fb11ea629e6a026ef356ef04",
+    "train_10fold_server.py": "1d93e99023f8ff289a3b0f0da04b9baddaa38c2ddaab55081856c5eba5aee3f8",
+    "server_models.py": "305014a34f7dde0897e6d5e2fb08b51e397294cf6c1376eb0bfde603f2815e01",
+    "analyze_arch_trial.py": "38f0bc35eed4fffaddca98e123c723ff22123c1a95bbe2777efd27e08cbde4cb",
+    "docker/gpu/Dockerfile": "c2fcb7471155f59f367e97aab6a1282261e5abb13275af0681b9a69389b4dd1d"
+  },
+  "kosu_komutu": "docker run --rm --gpus all -e TF_FORCE_GPU_ALLOW_GROWTH=true -v <proje>:/work:ro -v <proje>/mimari_denemeleri_server:/work/mimari_denemeleri_server edgeassist-tf-gpu:2.18.0 python train_10fold_server.py --arch <ARCH> --folds 10 --val-only --fixed-epochs 30 --out mimari_denemeleri_server/<ARCH> --same-split-as tarif_denemeleri_v2/sabit30_kosinus/fold10_val_epochs.npz",
+  "notlar": [
+    "Proje kapsayıcıya salt okunur bağlanır; yalnızca mimari_denemeleri_server/ yazılabilir.",
+    "train_10fold_v2.py ve train.py değiştirilmedi (özetleri commit'teki ile aynı olmalı).",
+    "XLA kapalı (jit_compile=False): deterministik kipte XLA'nın GPU MaxPool gradyanı yok. CPU koşularında da kapalıydı.",
+    "A_genis ile C_genis_derin aynı anda, B_derin C ile aynı anda koşuldu; epoch süreleri bu yüzden tek başına koşudan uzundur.",
+    "Kapsayıcıda git yok; run_info.json içindeki commit alanı boştur, commit bu dosyadadır."
+  ],
+  "kosular": {
+    "telefon_gpu": {
+      "egitim_dk": 16.9,
+      "epoch_sn_ortalama": 33.4,
+      "epoch_sn_son5": 27.5,
+      "cikis_kodu": 0,
+      "eszamanli": "B_derin 2 epochluk determinizm denemeleriyle kısmen aynı anda"
+    },
+    "A_genis": {
+      "egitim_dk": 45.9,
+      "epoch_sn_ortalama": 90.9,
+      "epoch_sn_son5": 92.4,
+      "cikis_kodu": 0,
+      "eszamanli": "baştan sona C_genis_derin ile aynı anda (13:56-14:42)"
+    },
+    "B_derin": {
+      "egitim_dk": 42.8,
+      "epoch_sn_ortalama": 84.8,
+      "epoch_sn_son5": 49.0,
+      "cikis_kodu": 0,
+      "eszamanli": "14:42-15:17 arası C_genis_derin ile aynı anda, 15:17-15:25 arası tek başına"
+    },
+    "C_genis_derin": {
+      "egitim_dk": 80.5,
+      "epoch_sn_ortalama": 159.3,
+      "epoch_sn_son5": 135.5,
+      "cikis_kodu": 0,
+      "eszamanli": "baştan sona A_genis, sonra B_derin ile aynı anda (13:56-15:17)"
+    }
+  },
+  "kosu_notu": "Epoch süreleri eşzamanlı koşulardan etkilendi; tek başına süre ölçümü değildir. analyze_arch_trial.py özeti, 15 Aralık 15:3x'teki sunum düzeltmesinden (şekil etiketleri, tablo biçimi) sonraki hâline aittir; karsilastirma.json düzeltmeden önce ve sonra bayt bayt aynıdır."
+}

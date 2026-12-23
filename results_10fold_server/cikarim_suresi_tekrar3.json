@@ -1,0 +1,47 @@
+{
+  "olculdu": "2026-12-16 08:19:36",
+  "islemci": "13th Gen Intel(R) Core(TM) i9-13900HX",
+  "n": 200,
+  "isinma": 20,
+  "kapsam": "telefon modeli: Mel girdisinden olasılığa; adaylar: 1 sn'lik ham pencereden olasılığa (ön işleme dahil)",
+  "python": "3.12.6",
+  "cnn14_kosu": "results_10fold_server",
+  "olcumler": [
+    {
+      "model": "telefon_tflite",
+      "threads": 1,
+      "n": 200,
+      "median_ms": 0.2707499952521175,
+      "p95_ms": 0.30501499422825873,
+      "mean_ms": 0.2743140003440203,
+      "scope": "64x30 Mel -> normalizasyon -> TFLite (quantize) -> olasılık"
+    },
+    {
+      "model": "cnn14_ince_ayar",
+      "threads": 1,
+      "n": 200,
+      "median_ms": 55.00279999978375,
+      "p95_ms": 58.016995002981275,
+      "mean_ms": 55.25409299967578,
+      "scope": "16 000 örnek -> STFT/log-Mel -> CNN14 -> olasılık (PyTorch, float32)"
+    },
+    {
+      "model": "telefon_tflite",
+      "threads": 4,
+      "n": 200,
+      "median_ms": 0.09829999908106402,
+      "p95_ms": 0.15822499408386634,
+      "mean_ms": 0.11034099938115105,
+      "scope": "64x30 Mel -> normalizasyon -> TFLite (quantize) -> olasılık"
+    },
+    {
+      "model": "cnn14_ince_ayar",
+      "threads": 4,
+      "n": 200,
+      "median_ms": 22.856399999000132,
+      "p95_ms": 24.933234995114617,
+      "mean_ms": 23.16795600068872,
+      "scope": "16 000 örnek -> STFT/log-Mel -> CNN14 -> olasılık (PyTorch, float32)"
+    }
+  ]
+}

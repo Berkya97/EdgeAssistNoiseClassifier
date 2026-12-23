@@ -1,0 +1,105 @@
+{
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "single_window": {
+    "accuracies": {
+      "fold1": 0.6907,
+      "fold2": 0.6374,
+      "fold3": 0.6205,
+      "fold4": 0.6343,
+      "fold5": 0.7607,
+      "fold6": 0.7084,
+      "fold7": 0.71,
+      "fold8": 0.634,
+      "fold9": 0.7218,
+      "fold10": 0.7694
+    },
+    "mean_accuracy": 0.6887,
+    "std_accuracy": 0.0546,
+    "min": 0.6205,
+    "max": 0.7694
+  },
+  "voting": {
+    "accuracies": {
+      "fold1": 0.7514,
+      "fold2": 0.6689,
+      "fold3": 0.6508,
+      "fold4": 0.703,
+      "fold5": 0.8056,
+      "fold6": 0.7521,
+      "fold7": 0.7518,
+      "fold8": 0.6464,
+      "fold9": 0.7549,
+      "fold10": 0.8029
+    },
+    "mean_accuracy": 0.7288,
+    "std_accuracy": 0.0585,
+    "min": 0.6464,
+    "max": 0.8056
+  },
+  "window_level": {
+    "accuracies": {
+      "fold1": 0.672,
+      "fold2": 0.6139,
+      "fold3": 0.5888,
+      "fold4": 0.6435,
+      "fold5": 0.7469,
+      "fold6": 0.6717,
+      "fold7": 0.6842,
+      "fold8": 0.5898,
+      "fold9": 0.6964,
+      "fold10": 0.736
+    },
+    "mean_accuracy": 0.6643,
+    "std_accuracy": 0.0555,
+    "min": 0.5888,
+    "max": 0.7469
+  },
+  "tflite_single_window": {
+    "accuracies": {
+      "fold1": 0.6907,
+      "fold2": 0.6374,
+      "fold3": 0.613,
+      "fold4": 0.6283,
+      "fold5": 0.7543,
+      "fold6": 0.7096,
+      "fold7": 0.7064,
+      "fold8": 0.6303,
+      "fold9": 0.7206,
+      "fold10": 0.7718
+    },
+    "mean_accuracy": 0.6862,
+    "std_accuracy": 0.0561,
+    "min": 0.613,
+    "max": 0.7718
+  },
+  "tflite_voting": {
+    "accuracies": {
+      "fold1": 0.7526,
+      "fold2": 0.67,
+      "fold3": 0.6551,
+      "fold4": 0.7051,
+      "fold5": 0.7991,
+      "fold6": 0.7473,
+      "fold7": 0.7506,
+      "fold8": 0.6439,
+      "fold9": 0.7549,
+      "fold10": 0.8005
+    },
+    "mean_accuracy": 0.7279,
+    "std_accuracy": 0.0566,
+    "min": 0.6439,
+    "max": 0.8005
+  },
+  "total_duration_min": 389.7
+}

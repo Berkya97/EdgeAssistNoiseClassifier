@@ -1,0 +1,2 @@
+fold,accuracy,accuracy_voting,accuracy_window_level,tflite_accuracy,tflite_accuracy_voting,epochs_trained,best_epoch,duration_sec
+10,0.724,0.7718,0.688,0.7204,0.7694,33,18,2325.3

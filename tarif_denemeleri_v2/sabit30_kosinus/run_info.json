@@ -1,0 +1,23 @@
+{
+  "hardware_software": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.6",
+    "logical_cpus": 32,
+    "cpu": "13th Gen Intel(R) Core(TM) i9-13900HX",
+    "ram_gb": 31.7,
+    "tensorflow": "2.18.0",
+    "keras": "3.6.0",
+    "numpy": "2.5.4",
+    "librosa": "0.10.2.post1",
+    "tf_gpus": []
+  },
+  "command": "train_10fold_v2.py --folds 10 --fixed-epochs 30 --val-only --same-split-as results_10fold_v2\\fold10_probs.npz --out tarif_denemeleri_v2\\sabit30_kosinus",
+  "started": "2026-12-14 17:36:01",
+  "deterministic_ops": true,
+  "window": {
+    "sr": 16000,
+    "win_samples": 16000,
+    "hop_samples": 8000
+  },
+  "seed_base": 42
+}

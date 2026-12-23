@@ -1,0 +1,48 @@
+{
+  "fold": 10,
+  "reference": "on_egitimli_denemeleri_server\\cnn14_ince_ayar",
+  "tolerance_points": 2.0,
+  "structural": {
+    "epochs_equal": true,
+    "seed_equal": true,
+    "train_folds_equal": true,
+    "train_samples_equal": true,
+    "schedule_equal": true,
+    "val_labels_equal": true,
+    "reference_not_smoke": true,
+    "this_run_not_smoke": true
+  },
+  "exact": {
+    "history.loss": true,
+    "history.accuracy": true,
+    "history.val_loss": true,
+    "history.val_accuracy": true,
+    "val_window_accuracy_per_epoch": true,
+    "val_clip_voting_accuracy_per_epoch": true,
+    "final_val_probs_bitwise": true
+  },
+  "last_epoch_points": {
+    "window": {
+      "this_run": 83.384,
+      "trial": 83.384,
+      "diff": 0.0
+    },
+    "clip": {
+      "this_run": 86.876,
+      "trial": 86.876,
+      "diff": 0.0
+    }
+  },
+  "epochs": [
+    10,
+    10
+  ],
+  "final_val_probs_max_abs_diff": 0.0,
+  "final_val_argmax_agreement": 1.0,
+  "first_epoch_train_loss": [
+    1.8075,
+    1.8075
+  ],
+  "identical": true,
+  "significant_difference": false
+}

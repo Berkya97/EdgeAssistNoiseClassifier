@@ -1,0 +1,255 @@
+{
+  "weights": {
+    "tensors": 110,
+    "elements": 3751369,
+    "model_params": 3751369
+  },
+  "features": {
+    "windows": 32,
+    "max_abs_diff_vs_official_15600": 0.0,
+    "official_patches_for_16000_samples": [
+      2
+    ],
+    "max_abs_diff_first_patch_of_16000_vs_ours": 0.0,
+    "patch_frames": 96,
+    "official_params": {
+      "sample_rate": 16000.0,
+      "stft_window_seconds": 0.025,
+      "stft_hop_seconds": 0.01,
+      "mel_bands": 64,
+      "mel_min_hz": 125.0,
+      "mel_max_hz": 7500.0,
+      "log_offset": 0.001,
+      "patch_window_seconds": 0.96,
+      "batchnorm_epsilon": 0.0001
+    }
+  },
+  "audioset_top": {
+    "air_conditioner": [
+      [
+        "Vehicle",
+        0.304
+      ],
+      [
+        "Animal",
+        0.141
+      ],
+      [
+        "Wild animals",
+        0.121
+      ],
+      [
+        "Insect",
+        0.092
+      ],
+      [
+        "Aircraft",
+        0.089
+      ]
+    ],
+    "car_horn": [
+      [
+        "Vehicle",
+        0.549
+      ],
+      [
+        "Motor vehicle (road)",
+        0.39
+      ],
+      [
+        "Toot",
+        0.369
+      ],
+      [
+        "Vehicle horn, car horn, honking",
+        0.33
+      ],
+      [
+        "Traffic noise, roadway noise",
+        0.225
+      ]
+    ],
+    "children_playing": [
+      [
+        "Speech",
+        0.548
+      ],
+      [
+        "Silence",
+        0.099
+      ],
+      [
+        "Children playing",
+        0.056
+      ],
+      [
+        "Child speech, kid speaking",
+        0.034
+      ],
+      [
+        "Water",
+        0.024
+      ]
+    ],
+    "dog_bark": [
+      [
+        "Animal",
+        0.594
+      ],
+      [
+        "Domestic animals, pets",
+        0.512
+      ],
+      [
+        "Dog",
+        0.498
+      ],
+      [
+        "Bark",
+        0.235
+      ],
+      [
+        "Bow-wow",
+        0.216
+      ]
+    ],
+    "drilling": [
+      [
+        "Vehicle",
+        0.182
+      ],
+      [
+        "Tools",
+        0.101
+      ],
+      [
+        "Power tool",
+        0.076
+      ],
+      [
+        "Drill",
+        0.066
+      ],
+      [
+        "Aircraft",
+        0.065
+      ]
+    ],
+    "engine_idling": [
+      [
+        "Vehicle",
+        0.437
+      ],
+      [
+        "Motor vehicle (road)",
+        0.143
+      ],
+      [
+        "Car",
+        0.119
+      ],
+      [
+        "Engine",
+        0.095
+      ],
+      [
+        "Idling",
+        0.058
+      ]
+    ],
+    "gun_shot": [
+      [
+        "Silence",
+        0.463
+      ],
+      [
+        "Explosion",
+        0.197
+      ],
+      [
+        "Gunshot, gunfire",
+        0.13
+      ],
+      [
+        "Outside, rural or natural",
+        0.094
+      ],
+      [
+        "Whip",
+        0.092
+      ]
+    ],
+    "jackhammer": [
+      [
+        "Engine",
+        0.468
+      ],
+      [
+        "Vibration",
+        0.211
+      ],
+      [
+        "Engine knocking",
+        0.21
+      ],
+      [
+        "Idling",
+        0.172
+      ],
+      [
+        "Noise",
+        0.159
+      ]
+    ],
+    "siren": [
+      [
+        "Siren",
+        0.474
+      ],
+      [
+        "Alarm",
+        0.462
+      ],
+      [
+        "Police car (siren)",
+        0.462
+      ],
+      [
+        "Emergency vehicle",
+        0.322
+      ],
+      [
+        "Motor vehicle (road)",
+        0.205
+      ]
+    ],
+    "street_music": [
+      [
+        "Music",
+        0.545
+      ],
+      [
+        "Musical instrument",
+        0.069
+      ],
+      [
+        "Speech",
+        0.067
+      ],
+      [
+        "Accordion",
+        0.053
+      ],
+      [
+        "Plucked string instrument",
+        0.032
+      ]
+    ]
+  },
+  "embedding_stats": {
+    "min": 0.0,
+    "max": 9.470839500427246,
+    "mean": 0.11804758757352829,
+    "frac_zero": 0.8315510749816895
+  }
+}

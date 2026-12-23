@@ -1,0 +1,70 @@
+{
+  "model": "cnn14_ince_ayar",
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "single_window": {
+    "accuracies": {
+      "fold1": 0.7686,
+      "fold2": 0.7196,
+      "fold3": 0.7059,
+      "fold4": 0.8,
+      "fold5": 0.8365,
+      "fold6": 0.8457,
+      "fold7": 0.7828,
+      "fold8": 0.7556,
+      "fold9": 0.81,
+      "fold10": 0.8459
+    },
+    "mean_accuracy": 0.7871,
+    "std_accuracy": 0.05,
+    "min": 0.7059,
+    "max": 0.8459
+  },
+  "voting": {
+    "accuracies": {
+      "fold1": 0.8053,
+      "fold2": 0.759,
+      "fold3": 0.733,
+      "fold4": 0.8404,
+      "fold5": 0.8729,
+      "fold6": 0.8712,
+      "fold7": 0.8234,
+      "fold8": 0.7854,
+      "fold9": 0.8297,
+      "fold10": 0.8662
+    },
+    "mean_accuracy": 0.8186,
+    "std_accuracy": 0.048,
+    "min": 0.733,
+    "max": 0.8729
+  },
+  "window_level": {
+    "accuracies": {
+      "fold1": 0.7552,
+      "fold2": 0.7288,
+      "fold3": 0.6879,
+      "fold4": 0.7933,
+      "fold5": 0.8361,
+      "fold6": 0.821,
+      "fold7": 0.7868,
+      "fold8": 0.7417,
+      "fold9": 0.794,
+      "fold10": 0.8299
+    },
+    "mean_accuracy": 0.7775,
+    "std_accuracy": 0.0481,
+    "min": 0.6879,
+    "max": 0.8361
+  },
+  "total_duration_min": 395.2
+}

@@ -1,0 +1,66 @@
+{
+  "indirildi": "2026-12-15",
+  "not": "pretrained_models/ .gitignore icinde; dosyalar depoya girmez, bu liste yeniden indirme ve dogrulama icindir. Hicbir paket kurulmadi.",
+  "on_egitim_verisi": {
+    "yamnet": "AudioSet (YouTube), 521 sinif",
+    "cnn14": "AudioSet (YouTube, ~5000 saat), 527 sinif"
+  },
+  "dosyalar": [
+    {
+      "dosya": "pretrained_models/yamnet/yamnet.h5",
+      "kaynak": "https://storage.googleapis.com/audioset/yamnet.h5",
+      "bayt": 15296092,
+      "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+      "lisans": "YAMNet agirliklari (Keras HDF5). Lisans: tensorflow/models deposu Apache 2.0; agirlik dosyasi icin ayri bir lisans metni dogrulanmadi.",
+      "kullanim": "kullanildi: govde agirliklari"
+    },
+    {
+      "dosya": "pretrained_models/yamnet/yamnet.py",
+      "kaynak": "https://raw.githubusercontent.com/tensorflow/models/master/research/audioset/yamnet/yamnet.py",
+      "bayt": 5541,
+      "sha256": "7ef3df32b7ecb782490b5a04d7581a23cfcf701dbf476bc4d03deefe22cdb040",
+      "lisans": "Apache 2.0 (dosya basligi)",
+      "kullanim": "yalnizca okundu (tf_keras ister; mimari yamnet_server.py icinde Keras 3 ile yeniden tanimlandi)"
+    },
+    {
+      "dosya": "pretrained_models/yamnet/features.py",
+      "kaynak": "https://raw.githubusercontent.com/tensorflow/models/master/research/audioset/yamnet/features.py",
+      "bayt": 7490,
+      "sha256": "e6cd53f81d072c7c43be4c7fff2b9dd0c5ccc7d64f2fbcfc85b44013d6d2ed5e",
+      "lisans": "Apache 2.0 (dosya basligi)",
+      "kullanim": "yalnizca denetimde ice aktarildi (on isleme karsilastirmasi)"
+    },
+    {
+      "dosya": "pretrained_models/yamnet/params.py",
+      "kaynak": "https://raw.githubusercontent.com/tensorflow/models/master/research/audioset/yamnet/params.py",
+      "bayt": 1847,
+      "sha256": "925bb1e62461016031f98aea09aeac28975dd516f5747513767de5d1b06b6145",
+      "lisans": "Apache 2.0 (dosya basligi)",
+      "kullanim": "yalnizca denetimde ice aktarildi"
+    },
+    {
+      "dosya": "pretrained_models/yamnet/yamnet_class_map.csv",
+      "kaynak": "https://raw.githubusercontent.com/tensorflow/models/master/research/audioset/yamnet/yamnet_class_map.csv",
+      "bayt": 14096,
+      "sha256": "cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2",
+      "lisans": "Apache 2.0 (depo)",
+      "kullanim": "yalnizca denetimde (AudioSet sinif adlari, 521)"
+    },
+    {
+      "dosya": "pretrained_models/panns/Cnn14_16k_mAP=0.438.pth",
+      "kaynak": "https://zenodo.org/records/3987831/files/Cnn14_16k_mAP%3D0.438.pth",
+      "bayt": 358668570,
+      "sha256": "e2ee543a27919542c2ea03eabaa70b24dcd4e6c8e05621de6b67a94e4c5058e6",
+      "lisans": "CC BY 4.0 (Zenodo kaydi 3987831); kod MIT (qiuqiangkong/audioset_tagging_cnn)",
+      "kullanim": "kullanildi: ince ayarin baslangic agirliklari; MD5 Zenodo kaydiyla ayni (362fc5ff18f1d6ad2f6d464b45893f2c)"
+    },
+    {
+      "dosya": "pretrained_models/panns/class_labels_indices.csv",
+      "kaynak": "https://storage.googleapis.com/us_audioset/youtube_corpus/v1/csv/class_labels_indices.csv",
+      "bayt": 14675,
+      "sha256": "cdd1049833c4b86127c2773ac0d14a2754b6a6d0d1798002ed5c66e699708429",
+      "lisans": "AudioSet (CC BY 4.0)",
+      "kullanim": "yalnizca denetimde (AudioSet sinif adlari, 527); planda ayrica listelenmemisti"
+    }
+  ]
+}

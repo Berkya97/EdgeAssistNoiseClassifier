@@ -1,0 +1,51 @@
+{
+  "completed_folds": [
+    10
+  ],
+  "single_window": {
+    "accuracies": {
+      "fold10": 0.724
+    },
+    "mean_accuracy": 0.724,
+    "std_accuracy": 0.0,
+    "min": 0.724,
+    "max": 0.724
+  },
+  "voting": {
+    "accuracies": {
+      "fold10": 0.7718
+    },
+    "mean_accuracy": 0.7718,
+    "std_accuracy": 0.0,
+    "min": 0.7718,
+    "max": 0.7718
+  },
+  "window_level": {
+    "accuracies": {
+      "fold10": 0.688
+    },
+    "mean_accuracy": 0.688,
+    "std_accuracy": 0.0,
+    "min": 0.688,
+    "max": 0.688
+  },
+  "tflite_single_window": {
+    "accuracies": {
+      "fold10": 0.7204
+    },
+    "mean_accuracy": 0.7204,
+    "std_accuracy": 0.0,
+    "min": 0.7204,
+    "max": 0.7204
+  },
+  "tflite_voting": {
+    "accuracies": {
+      "fold10": 0.7694
+    },
+    "mean_accuracy": 0.7694,
+    "std_accuracy": 0.0,
+    "min": 0.7694,
+    "max": 0.7694
+  },
+  "total_duration_min": 38.8
+}

@@ -1,0 +1,35 @@
+{
+  "arch": "telefon",
+  "x_train_shape": [
+    89170,
+    64,
+    30,
+    1
+  ],
+  "x_train_dtype": "float32",
+  "x_train_sha256": "c1ec25eb074e3377e3c1af4ab34455a07e6200a4d0e1cd185484dfe8c22c4c94",
+  "y_train_sha256": "96f09265b339ea36e6a570b7c93266b70e8a602cb3af3468f089e8f287c6c9d1",
+  "x_val_shape": [
+    5242,
+    64,
+    30,
+    1
+  ],
+  "x_val_sha256": "2bc27efa6a1bb768106dc0b144817f44a30ec0d3147ffcb3463b6eedb41acb35",
+  "y_val_sha256": "a79548b5e7cfe6fb4dd20d740347dd6608fcab06ff6084a9d9fb7c336379ec87",
+  "initial_weights_sha256": "104ed1db2bd2b4628124e1e0e10e44699d6a3984b64f6b12a6a119854cd99cbb",
+  "initial_weight_tensors": 34,
+  "params": 286090,
+  "fit_kwargs": {
+    "batch_size": 64,
+    "epochs": 30,
+    "verbose": 2,
+    "callbacks": "list"
+  },
+  "tf_gpus": [],
+  "tensorflow": "2.18.0",
+  "keras": "3.6.0",
+  "numpy": "2.5.4",
+  "python": "3.12.6",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

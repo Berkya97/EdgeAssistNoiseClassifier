@@ -1,0 +1,27 @@
+============================================================
+[fold 8] CNN14 ince ayar, test katı olarak koşuluyor (2026-12-16 02:17:44; torch 2.5.1+cu121, NVIDIA GeForce RTX 4070 Laptop GPU)
+============================================================
+[fold 8] doğrulama ayrımı results_10fold_v2 (telefon koşusu) ile aynı: True
+[fold 8] eğitim: 44729 özgün pencere (+44729 kopya = 89458 örnek), 7926 kayıt | doğrulama: 5349 pencere, 864 kayıt, 135 kaynak kayıt (%10.7) | test: 806 kayıt, 5063 pencere
+[cnn14] parametre 79,973,898 (eğitilen 79,694,282) | adım/epoch 1398 | epoch 10 (ısınma 2) | tepe LR 0.0001 | batch 64
+Epoch 1/10 - 237s - loss: 1.8248 - accuracy: 0.4310 - val_loss: 0.8478 - val_accuracy: 0.8848
+    doğrulama: pencere 88.48% | kayıt (oylama) 91.09% | epoch sonu LR 5.00e-05
+Epoch 2/10 - 237s - loss: 1.0280 - accuracy: 0.8350 - val_loss: 0.7959 - val_accuracy: 0.9050
+    doğrulama: pencere 90.50% | kayıt (oylama) 92.25% | epoch sonu LR 1.00e-04
+Epoch 3/10 - 237s - loss: 0.8938 - accuracy: 0.8891 - val_loss: 0.7873 - val_accuracy: 0.9032
+    doğrulama: pencere 90.32% | kayıt (oylama) 91.90% | epoch sonu LR 9.62e-05
+Epoch 4/10 - 237s - loss: 0.8344 - accuracy: 0.9111 - val_loss: 0.8074 - val_accuracy: 0.8888
+    doğrulama: pencere 88.88% | kayıt (oylama) 89.70% | epoch sonu LR 8.54e-05
+Epoch 5/10 - 237s - loss: 0.8008 - accuracy: 0.9253 - val_loss: 0.8141 - val_accuracy: 0.8863
+    doğrulama: pencere 88.63% | kayıt (oylama) 90.28% | epoch sonu LR 6.91e-05
+Epoch 6/10 - 237s - loss: 0.7789 - accuracy: 0.9331 - val_loss: 0.8120 - val_accuracy: 0.8798
+    doğrulama: pencere 87.98% | kayıt (oylama) 91.55% | epoch sonu LR 5.00e-05
+Epoch 7/10 - 237s - loss: 0.7642 - accuracy: 0.9385 - val_loss: 0.8281 - val_accuracy: 0.8785
+    doğrulama: pencere 87.85% | kayıt (oylama) 91.20% | epoch sonu LR 3.09e-05
+Epoch 8/10 - 237s - loss: 0.7564 - accuracy: 0.9414 - val_loss: 0.8242 - val_accuracy: 0.8753
+    doğrulama: pencere 87.53% | kayıt (oylama) 90.51% | epoch sonu LR 1.46e-05
+Epoch 9/10 - 237s - loss: 0.7518 - accuracy: 0.9438 - val_loss: 0.8201 - val_accuracy: 0.8785
+    doğrulama: pencere 87.85% | kayıt (oylama) 90.86% | epoch sonu LR 3.81e-06
+Epoch 10/10 - 237s - loss: 0.7483 - accuracy: 0.9445 - val_loss: 0.8157 - val_accuracy: 0.8822
+    doğrulama: pencere 88.22% | kayıt (oylama) 90.86% | epoch sonu LR 0.00e+00
+[fold 8] TEST | tek pencere 75.56% | oylama 78.54% | pencere bazında 74.17% | 10 epoch | 39.7 dk

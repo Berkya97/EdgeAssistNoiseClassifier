@@ -1,0 +1,21 @@
+metric,class,old_recall,new_recall,old_f1,new_f1,support_mean
+Tek pencere,air_conditioner,0.7100,0.4200,0.7594,0.5833,100.0
+Tek pencere,car_horn,0.3636,0.6667,0.5333,0.8000,33.0
+Tek pencere,children_playing,0.7300,0.6500,0.5594,0.6404,100.0
+Tek pencere,dog_bark,0.7000,0.7900,0.7292,0.6810,100.0
+Tek pencere,drilling,0.7500,0.7800,0.7463,0.7156,100.0
+Tek pencere,engine_idling,0.5914,0.8065,0.6471,0.8021,93.0
+Tek pencere,gun_shot,1.0000,0.9688,0.9412,0.7470,32.0
+Tek pencere,jackhammer,0.9792,0.9479,0.8174,0.8198,96.0
+Tek pencere,siren,0.3133,0.5181,0.4333,0.6515,83.0
+Tek pencere,street_music,0.7600,0.8000,0.7600,0.8081,100.0
+Pencere oylaması,air_conditioner,0.7500,0.4800,0.8108,0.6358,100.0
+Pencere oylaması,car_horn,0.3636,0.7273,0.5333,0.8421,33.0
+Pencere oylaması,children_playing,0.9000,0.7500,0.6228,0.7246,100.0
+Pencere oylaması,dog_bark,0.7100,0.7900,0.7553,0.7149,100.0
+Pencere oylaması,drilling,0.7700,0.8700,0.8191,0.8056,100.0
+Pencere oylaması,engine_idling,0.6989,0.8495,0.7602,0.8404,93.0
+Pencere oylaması,gun_shot,1.0000,0.9688,0.9697,0.7561,32.0
+Pencere oylaması,jackhammer,0.9688,0.9583,0.8267,0.8364,96.0
+Pencere oylaması,siren,0.3373,0.5181,0.4667,0.6719,83.0
+Pencere oylaması,street_music,0.7700,0.8800,0.7817,0.8627,100.0

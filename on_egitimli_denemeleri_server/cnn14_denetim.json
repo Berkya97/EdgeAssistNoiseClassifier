@@ -1,0 +1,241 @@
+{
+  "checkpoint": {
+    "checkpoint": "pretrained_models\\panns\\Cnn14_16k_mAP=0.438.pth",
+    "md5": "362fc5ff18f1d6ad2f6d464b45893f2c",
+    "sha256": "e2ee543a27919542c2ea03eabaa70b24dcd4e6c8e05621de6b67a94e4c5058e6",
+    "tensors": 84,
+    "missing": [],
+    "unexpected": [],
+    "iteration": 900000,
+    "params_audioset_head": 81033231
+  },
+  "audioset_top": {
+    "air_conditioner": [
+      [
+        "Vehicle",
+        0.193
+      ],
+      [
+        "Aircraft",
+        0.106
+      ],
+      [
+        "Bird",
+        0.082
+      ],
+      [
+        "Insect",
+        0.076
+      ],
+      [
+        "Cricket",
+        0.07
+      ]
+    ],
+    "car_horn": [
+      [
+        "Vehicle",
+        0.288
+      ],
+      [
+        "Music",
+        0.14
+      ],
+      [
+        "Toot",
+        0.108
+      ],
+      [
+        "Emergency vehicle",
+        0.106
+      ],
+      [
+        "Siren",
+        0.101
+      ]
+    ],
+    "children_playing": [
+      [
+        "Speech",
+        0.535
+      ],
+      [
+        "Children playing",
+        0.114
+      ],
+      [
+        "Animal",
+        0.06
+      ],
+      [
+        "Music",
+        0.055
+      ],
+      [
+        "Outside, urban or manmade",
+        0.053
+      ]
+    ],
+    "dog_bark": [
+      [
+        "Animal",
+        0.456
+      ],
+      [
+        "Dog",
+        0.385
+      ],
+      [
+        "Domestic animals, pets",
+        0.355
+      ],
+      [
+        "Bark",
+        0.271
+      ],
+      [
+        "Bow-wow",
+        0.231
+      ]
+    ],
+    "drilling": [
+      [
+        "Vehicle",
+        0.113
+      ],
+      [
+        "Jet engine",
+        0.082
+      ],
+      [
+        "Aircraft",
+        0.068
+      ],
+      [
+        "Music",
+        0.063
+      ],
+      [
+        "Fixed-wing aircraft, airplane",
+        0.039
+      ]
+    ],
+    "engine_idling": [
+      [
+        "Vehicle",
+        0.309
+      ],
+      [
+        "Engine",
+        0.095
+      ],
+      [
+        "Idling",
+        0.077
+      ],
+      [
+        "Car",
+        0.075
+      ],
+      [
+        "Medium engine (mid frequency)",
+        0.058
+      ]
+    ],
+    "gun_shot": [
+      [
+        "Whip",
+        0.119
+      ],
+      [
+        "Music",
+        0.063
+      ],
+      [
+        "Gunshot, gunfire",
+        0.062
+      ],
+      [
+        "Speech",
+        0.033
+      ],
+      [
+        "Firecracker",
+        0.033
+      ]
+    ],
+    "jackhammer": [
+      [
+        "Engine knocking",
+        0.283
+      ],
+      [
+        "Vehicle",
+        0.278
+      ],
+      [
+        "Engine",
+        0.247
+      ],
+      [
+        "Idling",
+        0.16
+      ],
+      [
+        "Vibration",
+        0.121
+      ]
+    ],
+    "siren": [
+      [
+        "Siren",
+        0.422
+      ],
+      [
+        "Emergency vehicle",
+        0.384
+      ],
+      [
+        "Police car (siren)",
+        0.384
+      ],
+      [
+        "Vehicle",
+        0.209
+      ],
+      [
+        "Fire engine, fire truck (siren)",
+        0.121
+      ]
+    ],
+    "street_music": [
+      [
+        "Music",
+        0.647
+      ],
+      [
+        "Speech",
+        0.137
+      ],
+      [
+        "Musical instrument",
+        0.124
+      ],
+      [
+        "Vehicle",
+        0.053
+      ],
+      [
+        "Guitar",
+        0.051
+      ]
+    ]
+  },
+  "logmel_shape": [
+    4,
+    1,
+    101,
+    64
+  ],
+  "stft_power_max_rel_diff_vs_torch_stft": 5.213570375417476e-07
+}

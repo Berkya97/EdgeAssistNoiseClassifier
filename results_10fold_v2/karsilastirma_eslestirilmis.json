@@ -1,0 +1,66 @@
+{
+  "common_folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "old_dir": "results_10fold",
+  "new_dir": "results_10fold_v2",
+  "paired": {
+    "single_window": {
+      "n_folds": 10,
+      "mean_diff": 9.857,
+      "diffs": [
+        11.34,
+        1.13,
+        16.75,
+        5.45,
+        15.17,
+        2.8,
+        21.12,
+        9.68,
+        7.96,
+        7.17
+      ],
+      "folds_improved": 10,
+      "folds_worse": 0,
+      "std_diff": 6.334,
+      "ci95": [
+        5.327,
+        14.387
+      ],
+      "t_stat": 4.921
+    },
+    "voting": {
+      "n_folds": 10,
+      "mean_diff": 9.591,
+      "diffs": [
+        10.99,
+        0.22,
+        16.43,
+        5.86,
+        14.32,
+        2.31,
+        22.55,
+        7.94,
+        9.07,
+        6.22
+      ],
+      "folds_improved": 10,
+      "folds_worse": 0,
+      "std_diff": 6.734,
+      "ci95": [
+        4.774,
+        14.408
+      ],
+      "t_stat": 4.504
+    }
+  }
+}

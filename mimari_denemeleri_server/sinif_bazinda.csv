@@ -1,0 +1,11 @@
+sinif,kayit_n,telefon_cpu,telefon_gpu,A_genis,B_derin,C_genis_derin
+air_conditioner,91,29.7,27.5,31.9,23.1,19.8
+car_horn,55,89.1,89.1,83.6,94.5,94.5
+children_playing,89,91.0,87.6,91.0,91.0,89.9
+dog_bark,89,87.6,91.0,89.9,88.8,87.6
+drilling,118,86.4,85.6,82.2,74.6,76.3
+engine_idling,91,80.2,47.3,71.4,26.4,27.5
+gun_shot,40,97.5,97.5,97.5,97.5,100.0
+jackhammer,103,63.1,56.3,55.3,53.4,47.6
+siren,94,60.6,90.4,61.7,66.0,67.0
+street_music,91,97.8,98.9,97.8,97.8,97.8

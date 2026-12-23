@@ -1,0 +1,57 @@
+{
+  "referans": {
+    "klasor": "results_10fold_v2_erken_durdurma",
+    "epoch": 18,
+    "epochs_trained": 33
+  },
+  "deneme": {
+    "klasor": "tarif_denemeleri_v2/sabit30_kosinus",
+    "epochs": 30,
+    "schedule": {
+      "fixed_epochs": true,
+      "max_epochs": 30,
+      "warmup_epochs": 5,
+      "peak_lr": 0.001,
+      "cosine_alpha": 0.0,
+      "early_stopping": false,
+      "schedule_steps_per_epoch": 1393,
+      "batch_size": 64
+    }
+  },
+  "ayni_dogrulama_ayrimi": true,
+  "isinma_donemi_birebir_ayni": true,
+  "son_epoch_karsilastirma": {
+    "pencere": {
+      "deneme": 69.21022510492179,
+      "referans": 61.88477680274704,
+      "fark": 7.325448302174742,
+      "fark_ci": [
+        2.9136679686719127,
+        11.601714629523405
+      ]
+    },
+    "kayıt (oylama)": {
+      "deneme": 76.65505226480836,
+      "referans": 68.52497096399536,
+      "fark": 8.130081300813007,
+      "fark_ci": [
+        2.8505459697716597,
+        13.505216405004155
+      ]
+    }
+  },
+  "deneme_son5_pencere": [
+    0.68142,
+    0.69306,
+    0.69306,
+    0.6921,
+    0.6921
+  ],
+  "deneme_son5_kayit": [
+    0.7561,
+    0.77236,
+    0.76771,
+    0.76887,
+    0.76655
+  ]
+}

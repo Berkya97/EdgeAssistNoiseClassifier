@@ -1,0 +1,48 @@
+{
+  "model": "cnn14_ince_ayar",
+  "checkpoint": {
+    "checkpoint": "pretrained_models\\panns\\Cnn14_16k_mAP=0.438.pth",
+    "md5": "362fc5ff18f1d6ad2f6d464b45893f2c",
+    "sha256": "e2ee543a27919542c2ea03eabaa70b24dcd4e6c8e05621de6b67a94e4c5058e6",
+    "tensors": 84,
+    "missing": [],
+    "unexpected": [],
+    "iteration": 900000,
+    "params_audioset_head": 81033231
+  },
+  "params": 79973898,
+  "trainable_params": 79694282,
+  "input": "1 sn'lik pencerenin tamamı (16 000 örnek) -> 101 kare x 64 Mel",
+  "recipe": {
+    "epochs": 10,
+    "warmup_epochs": 2,
+    "peak_lr": 0.0001,
+    "optimizer": "Adam",
+    "batch_size": 64,
+    "label_smoothing": 0.1,
+    "mixup_alpha": 0.1,
+    "mixup": "dalga biçimi üzerinde, run_fold ile aynı eşleşmeler ve λ",
+    "amp": false,
+    "dropout": "0,2 (blok sonları), 0,5 (fc1 öncesi ve sonrası)",
+    "specaugment": false
+  },
+  "command": "cnn14_server.py train --folds 10 1 2 3 4 5 6 7 8 9 --same-split-dir results_10fold_v2 --expect-val-from on_egitimli_denemeleri_server/cnn14_ince_ayar --out results_10fold_server",
+  "started": "2026-12-16 02:57:36",
+  "git": {
+    "commit": "3c75c950e92562aa1ef8097558c204268a43883f",
+    "branch": "main",
+    "tracked_files_modified": []
+  },
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "cudnn": 90100,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "python": "3.12.6",
+  "numpy": "2.5.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "use_deterministic_algorithms": "True (warn_only)",
+  "amp": false,
+  "smoke": null
+}

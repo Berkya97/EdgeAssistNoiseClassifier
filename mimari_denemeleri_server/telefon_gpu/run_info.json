@@ -1,0 +1,37 @@
+{
+  "invocations": [
+    {
+      "git": {
+        "commit": null,
+        "error": "[Errno 2] No such file or directory: 'git'"
+      },
+      "hardware_software": {
+        "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+        "python": "3.11.0rc1",
+        "logical_cpus": 32,
+        "cpu": "x86_64",
+        "tensorflow": "2.18.0",
+        "keras": "3.6.0",
+        "numpy": "2.0.2",
+        "librosa": "0.10.2.post1",
+        "tf_gpus": [
+          "/physical_device:GPU:0"
+        ]
+      },
+      "command": "train_10fold_server.py --folds 10 --val-only --fixed-epochs 30 --out mimari_denemeleri_server/telefon_gpu --same-split-as tarif_denemeleri_v2/sabit30_kosinus/fold10_val_epochs.npz",
+      "started": "2026-12-15 10:34:04",
+      "deterministic_ops": true,
+      "fixed_epochs": 30,
+      "val_only": true,
+      "folds": [
+        10
+      ],
+      "window": {
+        "sr": 16000,
+        "win_samples": 16000,
+        "hop_samples": 8000
+      },
+      "seed_base": 42
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "invocations": [
+    {
+      "git": {
+        "commit": "3f2a2b860ea18ad47868fe8c5ceab838316a92bd",
+        "branch": "main",
+        "tracked_files_modified": [
+          "M .gitignore"
+        ]
+      },
+      "hardware_software": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "python": "3.12.6",
+        "logical_cpus": 32,
+        "cpu": "13th Gen Intel(R) Core(TM) i9-13900HX",
+        "ram_gb": 31.7,
+        "tensorflow": "2.18.0",
+        "keras": "3.6.0",
+        "numpy": "2.5.4",
+        "librosa": "0.10.2.post1",
+        "tf_gpus": []
+      },
+      "command": "yamnet_server.py --folds 10 --val-only --fixed-epochs 30 --out on_egitimli_denemeleri_server/yamnet_donuk --same-split-as tarif_denemeleri_v2/sabit30_kosinus/fold10_val_epochs.npz",
+      "started": "2026-12-15 16:24:10",
+      "deterministic_ops": true,
+      "fixed_epochs": 30,
+      "val_only": true,
+      "folds": [
+        10
+      ],
+      "window": {
+        "sr": 16000,
+        "win_samples": 16000,
+        "hop_samples": 8000
+      },
+      "seed_base": 42
+    }
+  ]
+}

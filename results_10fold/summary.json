@@ -1,0 +1,60 @@
+{
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "accuracies": {
+    "fold1": 0.5773,
+    "fold2": 0.6261,
+    "fold3": 0.453,
+    "fold4": 0.5798,
+    "fold5": 0.609,
+    "fold6": 0.6804,
+    "fold7": 0.4988,
+    "fold8": 0.5372,
+    "fold9": 0.6422,
+    "fold10": 0.6977
+  },
+  "mean_accuracy": 0.5902,
+  "std_accuracy": 0.0777,
+  "min": 0.453,
+  "max": 0.6977,
+  "voting": {
+    "completed_folds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "accuracies": {
+      "fold1": 0.6415,
+      "fold2": 0.6667,
+      "fold3": 0.4865,
+      "fold4": 0.6444,
+      "fold5": 0.6624,
+      "fold6": 0.729,
+      "fold7": 0.5263,
+      "fold8": 0.567,
+      "fold9": 0.6642,
+      "fold10": 0.7407
+    },
+    "mean_accuracy": 0.6329,
+    "std_accuracy": 0.0825,
+    "min": 0.4865,
+    "max": 0.7407
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "git": {
+    "commit": "15702f68ce6da41eb62f3785c5236e970f78cb25",
+    "branch": "main",
+    "tracked_files_modified": []
+  },
+  "environment": {
+    "torch": "2.5.1+cu121",
+    "cuda": "12.1",
+    "cudnn": 90100,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "python": "3.12.6",
+    "numpy": "2.5.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "use_deterministic_algorithms": "True (warn_only)",
+    "amp": false
+  },
+  "checks": {
+    "1": {
+      "max_abs_diff_window_probs": 0.0,
+      "max_abs_diff_center_probs": 0.0
+    },
+    "2": {
+      "max_abs_diff_window_probs": 0.0,
+      "max_abs_diff_center_probs": 0.0
+    },
+    "3": {
+      "max_abs_diff_window_probs": 0.0,
+      "max_abs_diff_center_probs": 0.0
+    },
+    "4": {
+      "max_abs_diff_window_probs": 0.0,
+      "max_abs_diff_center_probs": 0.0
+    },
+    "5": {
+      "max_abs_diff_window_probs": 0.0,
+      "max_abs_diff_center_probs": 0.0
+    },
+    "6": {
+      "max_abs_diff_window_probs": 0.0,
+      "max_abs_diff_center_probs": 0.0
+    },
+    "7": {
+      "max_abs_diff_window_probs": 0.0,
+      "max_abs_diff_center_probs": 0.0
+    },
+    "8": {
+      "max_abs_diff_window_probs": 0.0,
+      "max_abs_diff_center_probs": 0.0
+    },
+    "9": {
+      "max_abs_diff_window_probs": 0.0,
+      "max_abs_diff_center_probs": 0.0
+    },
+    "10": {
+      "max_abs_diff_window_probs": 0.0,
+      "max_abs_diff_center_probs": 0.0
+    }
+  }
+}

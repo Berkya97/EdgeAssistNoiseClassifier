@@ -1,0 +1,446 @@
+{
+  "test_accuracy": 0.71,
+  "per_class": {
+    "air_conditioner": {
+      "precision": 0.587,
+      "recall": 0.81,
+      "f1": 0.6807,
+      "support": 100
+    },
+    "car_horn": {
+      "precision": 0.88,
+      "recall": 0.7857,
+      "f1": 0.8302,
+      "support": 28
+    },
+    "children_playing": {
+      "precision": 0.7117,
+      "recall": 0.79,
+      "f1": 0.7488,
+      "support": 100
+    },
+    "dog_bark": {
+      "precision": 0.725,
+      "recall": 0.87,
+      "f1": 0.7909,
+      "support": 100
+    },
+    "drilling": {
+      "precision": 0.675,
+      "recall": 0.81,
+      "f1": 0.7364,
+      "support": 100
+    },
+    "engine_idling": {
+      "precision": 0.8462,
+      "recall": 0.4151,
+      "f1": 0.557,
+      "support": 106
+    },
+    "gun_shot": {
+      "precision": 0.98,
+      "recall": 0.9608,
+      "f1": 0.9703,
+      "support": 51
+    },
+    "jackhammer": {
+      "precision": 0.4,
+      "recall": 0.1316,
+      "f1": 0.198,
+      "support": 76
+    },
+    "siren": {
+      "precision": 0.759,
+      "recall": 0.8182,
+      "f1": 0.7875,
+      "support": 77
+    },
+    "street_music": {
+      "precision": 0.693,
+      "recall": 0.79,
+      "f1": 0.7383,
+      "support": 100
+    }
+  },
+  "confusion": [
+    [
+      81,
+      0,
+      0,
+      0,
+      14,
+      2,
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      0,
+      22,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      79,
+      8,
+      1,
+      0,
+      0,
+      0,
+      4,
+      8
+    ],
+    [
+      1,
+      0,
+      6,
+      87,
+      0,
+      0,
+      1,
+      0,
+      4,
+      1
+    ],
+    [
+      2,
+      0,
+      1,
+      2,
+      81,
+      4,
+      0,
+      4,
+      1,
+      5
+    ],
+    [
+      9,
+      1,
+      9,
+      20,
+      0,
+      44,
+      0,
+      8,
+      7,
+      8
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      49,
+      0,
+      0,
+      0
+    ],
+    [
+      44,
+      0,
+      0,
+      1,
+      21,
+      0,
+      0,
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      63,
+      8
+    ],
+    [
+      1,
+      0,
+      13,
+      1,
+      2,
+      0,
+      0,
+      0,
+      4,
+      79
+    ]
+  ],
+  "voting": {
+    "accuracy": 0.7518,
+    "mean_windows_per_clip": 6.42,
+    "per_class": {
+      "air_conditioner": {
+        "precision": 0.5896,
+        "recall": 0.79,
+        "f1": 0.6752,
+        "support": 100
+      },
+      "car_horn": {
+        "precision": 1.0,
+        "recall": 0.8571,
+        "f1": 0.9231,
+        "support": 28
+      },
+      "children_playing": {
+        "precision": 0.7863,
+        "recall": 0.92,
+        "f1": 0.8479,
+        "support": 100
+      },
+      "dog_bark": {
+        "precision": 0.8396,
+        "recall": 0.89,
+        "f1": 0.8641,
+        "support": 100
+      },
+      "drilling": {
+        "precision": 0.7016,
+        "recall": 0.87,
+        "f1": 0.7768,
+        "support": 100
+      },
+      "engine_idling": {
+        "precision": 0.8491,
+        "recall": 0.4245,
+        "f1": 0.566,
+        "support": 106
+      },
+      "gun_shot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 51
+      },
+      "jackhammer": {
+        "precision": 0.3226,
+        "recall": 0.1316,
+        "f1": 0.1869,
+        "support": 76
+      },
+      "siren": {
+        "precision": 0.7927,
+        "recall": 0.8442,
+        "f1": 0.8176,
+        "support": 77
+      },
+      "street_music": {
+        "precision": 0.7586,
+        "recall": 0.88,
+        "f1": 0.8148,
+        "support": 100
+      }
+    },
+    "confusion": [
+      [
+        79,
+        0,
+        1,
+        0,
+        14,
+        3,
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        24,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        92,
+        1,
+        1,
+        0,
+        0,
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        0,
+        4,
+        89,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        87,
+        5,
+        0,
+        3,
+        0,
+        4
+      ],
+      [
+        8,
+        0,
+        9,
+        15,
+        0,
+        45,
+        0,
+        15,
+        10,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        51,
+        0,
+        0,
+        0
+      ],
+      [
+        45,
+        0,
+        0,
+        0,
+        21,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        65,
+        9
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        88
+      ]
+    ]
+  },
+  "window_level": {
+    "accuracy": 0.6834,
+    "n_windows": 5376,
+    "per_class": {
+      "air_conditioner": {
+        "precision": 0.5625,
+        "recall": 0.7714,
+        "f1": 0.6506,
+        "support": 700
+      },
+      "car_horn": {
+        "precision": 0.8101,
+        "recall": 0.6667,
+        "f1": 0.7314,
+        "support": 96
+      },
+      "children_playing": {
+        "precision": 0.6981,
+        "recall": 0.7896,
+        "f1": 0.741,
+        "support": 694
+      },
+      "dog_bark": {
+        "precision": 0.7121,
+        "recall": 0.7956,
+        "f1": 0.7516,
+        "support": 597
+      },
+      "drilling": {
+        "precision": 0.7125,
+        "recall": 0.8188,
+        "f1": 0.762,
+        "support": 690
+      },
+      "engine_idling": {
+        "precision": 0.7861,
+        "recall": 0.4299,
+        "f1": 0.5558,
+        "support": 735
+      },
+      "gun_shot": {
+        "precision": 0.9766,
+        "recall": 0.9227,
+        "f1": 0.9489,
+        "support": 181
+      },
+      "jackhammer": {
+        "precision": 0.2329,
+        "recall": 0.0722,
+        "f1": 0.1102,
+        "support": 471
+      },
+      "siren": {
+        "precision": 0.7345,
+        "recall": 0.7617,
+        "f1": 0.7478,
+        "support": 512
+      },
+      "street_music": {
+        "precision": 0.6829,
+        "recall": 0.8214,
+        "f1": 0.7458,
+        "support": 700
+      }
+    }
+  },
+  "test_fold": 7,
+  "condition": "telefon_-26dB",
+  "test_samples": 838,
+  "test_windows": 5376,
+  "model": "telefon modeli (Keras, float)"
+}

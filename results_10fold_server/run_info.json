@@ -1,0 +1,52 @@
+{
+  "invocations": [
+    {
+      "git": {
+        "commit": "3c75c950e92562aa1ef8097558c204268a43883f",
+        "branch": "main",
+        "tracked_files_modified": []
+      },
+      "environment": {
+        "torch": "2.5.1+cu121",
+        "cuda": "12.1",
+        "cudnn": 90100,
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "python": "3.12.6",
+        "numpy": "2.5.4",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "cudnn_deterministic": true,
+        "cudnn_benchmark": false,
+        "use_deterministic_algorithms": "True (warn_only)",
+        "amp": false
+      },
+      "command": "cnn14_server.py train --folds 10 1 2 3 4 5 6 7 8 9 --same-split-dir results_10fold_v2 --expect-val-from on_egitimli_denemeleri_server/cnn14_ince_ayar --out results_10fold_server",
+      "started": "2026-12-15 21:01:48",
+      "val_only": false,
+      "folds": [
+        10,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "recipe": {
+        "epochs": 10,
+        "warmup_epochs": 2,
+        "peak_lr": 0.0001,
+        "batch_size": 64,
+        "label_smoothing": 0.1,
+        "mixup_alpha": 0.1
+      },
+      "expect_val_from": "on_egitimli_denemeleri_server/cnn14_ince_ayar",
+      "val_check_tolerance_points": 2.0,
+      "same_split_dir": "results_10fold_v2",
+      "seed_base": 42,
+      "smoke": null
+    }
+  ]
+}

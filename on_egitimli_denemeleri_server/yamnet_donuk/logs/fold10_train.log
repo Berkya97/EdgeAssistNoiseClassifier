@@ -1,0 +1,97 @@
+
+============================================================
+[fold 10] YALNIZ DOĞRULAMA (test katı kullanılmıyor)... (2026-12-15 16:24:10; 13th Gen Intel(R) Core(TM) i9-13900HX, GPU: yok)
+============================================================
+[fold 10] doğrulama ayrımı tarif_denemeleri_v2\sabit30_kosinus\fold10_val_epochs.npz ile aynı: True
+[fold 10] eğitim: 44585 özgün pencere (+44585 kopya = 89170 örnek), 7895 kayıt | doğrulama: 5242 pencere, 861 kayıt, 143 kaynak kayıt (%10.5) | test: YÜKLENMEDİ (yalnız-doğrulama kipi)
+Epoch 1/30
+    doğrulama: pencere 66.44% | kayıt (oylama) 70.15% | epoch sonu LR 2.00e-04
+1394/1394 - 8s - 6ms/step - accuracy: 0.5298 - loss: 1.8125 - val_accuracy: 0.6644 - val_loss: 1.2391
+Epoch 2/30
+    doğrulama: pencere 70.79% | kayıt (oylama) 76.66% | epoch sonu LR 4.00e-04
+1394/1394 - 7s - 5ms/step - accuracy: 0.7183 - loss: 1.2296 - val_accuracy: 0.7079 - val_loss: 1.1723
+Epoch 3/30
+    doğrulama: pencere 71.38% | kayıt (oylama) 78.51% | epoch sonu LR 6.00e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.7535 - loss: 1.1460 - val_accuracy: 0.7138 - val_loss: 1.1620
+Epoch 4/30
+    doğrulama: pencere 71.04% | kayıt (oylama) 78.75% | epoch sonu LR 8.01e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.7732 - loss: 1.1035 - val_accuracy: 0.7104 - val_loss: 1.1737
+Epoch 5/30
+    doğrulama: pencere 71.27% | kayıt (oylama) 78.98% | epoch sonu LR 1.00e-03
+1394/1394 - 6s - 5ms/step - accuracy: 0.7873 - loss: 1.0749 - val_accuracy: 0.7127 - val_loss: 1.1811
+Epoch 6/30
+    doğrulama: pencere 70.93% | kayıt (oylama) 78.51% | epoch sonu LR 9.96e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.7988 - loss: 1.0528 - val_accuracy: 0.7093 - val_loss: 1.1941
+Epoch 7/30
+    doğrulama: pencere 71.19% | kayıt (oylama) 77.82% | epoch sonu LR 9.84e-04
+1394/1394 - 4s - 3ms/step - accuracy: 0.8075 - loss: 1.0356 - val_accuracy: 0.7119 - val_loss: 1.1943
+Epoch 8/30
+    doğrulama: pencere 70.77% | kayıt (oylama) 78.63% | epoch sonu LR 9.65e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.8152 - loss: 1.0199 - val_accuracy: 0.7077 - val_loss: 1.2049
+Epoch 9/30
+    doğrulama: pencere 70.85% | kayıt (oylama) 78.86% | epoch sonu LR 9.38e-04
+1394/1394 - 5s - 4ms/step - accuracy: 0.8222 - loss: 1.0088 - val_accuracy: 0.7085 - val_loss: 1.2105
+Epoch 10/30
+    doğrulama: pencere 70.60% | kayıt (oylama) 78.63% | epoch sonu LR 9.04e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.8280 - loss: 0.9970 - val_accuracy: 0.7060 - val_loss: 1.2178
+Epoch 11/30
+    doğrulama: pencere 71.46% | kayıt (oylama) 79.33% | epoch sonu LR 8.64e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.8332 - loss: 0.9871 - val_accuracy: 0.7146 - val_loss: 1.2059
+Epoch 12/30
+    doğrulama: pencere 71.44% | kayıt (oylama) 79.09% | epoch sonu LR 8.18e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.8377 - loss: 0.9782 - val_accuracy: 0.7144 - val_loss: 1.2188
+Epoch 13/30
+    doğrulama: pencere 71.29% | kayıt (oylama) 79.21% | epoch sonu LR 7.67e-04
+1394/1394 - 6s - 5ms/step - accuracy: 0.8411 - loss: 0.9716 - val_accuracy: 0.7129 - val_loss: 1.2155
+Epoch 14/30
+    doğrulama: pencere 71.19% | kayıt (oylama) 78.63% | epoch sonu LR 7.12e-04
+1394/1394 - 5s - 3ms/step - accuracy: 0.8452 - loss: 0.9640 - val_accuracy: 0.7119 - val_loss: 1.2116
+Epoch 15/30
+    doğrulama: pencere 71.33% | kayıt (oylama) 79.21% | epoch sonu LR 6.54e-04
+1394/1394 - 5s - 3ms/step - accuracy: 0.8496 - loss: 0.9582 - val_accuracy: 0.7133 - val_loss: 1.2216
+Epoch 16/30
+    doğrulama: pencere 71.27% | kayıt (oylama) 79.09% | epoch sonu LR 5.93e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.8526 - loss: 0.9519 - val_accuracy: 0.7127 - val_loss: 1.2231
+Epoch 17/30
+    doğrulama: pencere 71.75% | kayıt (oylama) 79.33% | epoch sonu LR 5.31e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.8547 - loss: 0.9475 - val_accuracy: 0.7175 - val_loss: 1.2186
+Epoch 18/30
+    doğrulama: pencere 72.11% | kayıt (oylama) 79.79% | epoch sonu LR 4.68e-04
+1394/1394 - 5s - 4ms/step - accuracy: 0.8567 - loss: 0.9421 - val_accuracy: 0.7211 - val_loss: 1.2126
+Epoch 19/30
+    doğrulama: pencere 71.94% | kayıt (oylama) 80.02% | epoch sonu LR 4.05e-04
+1394/1394 - 5s - 4ms/step - accuracy: 0.8597 - loss: 0.9373 - val_accuracy: 0.7194 - val_loss: 1.2139
+Epoch 20/30
+    doğrulama: pencere 71.84% | kayıt (oylama) 79.56% | epoch sonu LR 3.45e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.8608 - loss: 0.9341 - val_accuracy: 0.7184 - val_loss: 1.2202
+Epoch 21/30
+    doğrulama: pencere 71.42% | kayıt (oylama) 79.21% | epoch sonu LR 2.86e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.8638 - loss: 0.9297 - val_accuracy: 0.7142 - val_loss: 1.2221
+Epoch 22/30
+    doğrulama: pencere 71.56% | kayıt (oylama) 79.21% | epoch sonu LR 2.31e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.8652 - loss: 0.9275 - val_accuracy: 0.7156 - val_loss: 1.2223
+Epoch 23/30
+    doğrulama: pencere 71.77% | kayıt (oylama) 79.44% | epoch sonu LR 1.80e-04
+1394/1394 - 5s - 3ms/step - accuracy: 0.8660 - loss: 0.9251 - val_accuracy: 0.7177 - val_loss: 1.2178
+Epoch 24/30
+    doğrulama: pencere 71.58% | kayıt (oylama) 79.33% | epoch sonu LR 1.35e-04
+1394/1394 - 6s - 4ms/step - accuracy: 0.8670 - loss: 0.9225 - val_accuracy: 0.7158 - val_loss: 1.2275
+Epoch 25/30
+    doğrulama: pencere 71.44% | kayıt (oylama) 79.21% | epoch sonu LR 9.48e-05
+1394/1394 - 9s - 7ms/step - accuracy: 0.8684 - loss: 0.9207 - val_accuracy: 0.7144 - val_loss: 1.2290
+Epoch 26/30
+    doğrulama: pencere 71.27% | kayıt (oylama) 79.21% | epoch sonu LR 6.13e-05
+1394/1394 - 10s - 7ms/step - accuracy: 0.8682 - loss: 0.9191 - val_accuracy: 0.7127 - val_loss: 1.2260
+Epoch 27/30
+    doğrulama: pencere 71.33% | kayıt (oylama) 79.33% | epoch sonu LR 3.47e-05
+1394/1394 - 8s - 6ms/step - accuracy: 0.8704 - loss: 0.9175 - val_accuracy: 0.7133 - val_loss: 1.2303
+Epoch 28/30
+    doğrulama: pencere 71.31% | kayıt (oylama) 78.98% | epoch sonu LR 1.54e-05
+1394/1394 - 7s - 5ms/step - accuracy: 0.8708 - loss: 0.9164 - val_accuracy: 0.7131 - val_loss: 1.2307
+Epoch 29/30
+    doğrulama: pencere 71.25% | kayıt (oylama) 78.98% | epoch sonu LR 3.78e-06
+1394/1394 - 6s - 5ms/step - accuracy: 0.8713 - loss: 0.9166 - val_accuracy: 0.7125 - val_loss: 1.2306
+Epoch 30/30
+    doğrulama: pencere 71.29% | kayıt (oylama) 79.09% | epoch sonu LR 0.00e+00
+1394/1394 - 4s - 3ms/step - accuracy: 0.8716 - loss: 0.9162 - val_accuracy: 0.7129 - val_loss: 1.2306
+[fold 10] yalnız doğrulama | son epoch: pencere 71.29% | kayıt (oylama) 79.09% | 30 epoch | 3.1 dk

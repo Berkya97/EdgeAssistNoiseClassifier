@@ -1,0 +1,64 @@
+{
+  "olculdu": "2026-12-15 17:16:01",
+  "islemci": "13th Gen Intel(R) Core(TM) i9-13900HX",
+  "n": 200,
+  "isinma": 20,
+  "kapsam": "telefon modeli: Mel girdisinden olasılığa; adaylar: 1 sn'lik ham pencereden olasılığa (ön işleme dahil)",
+  "python": "3.12.6",
+  "olcumler": [
+    {
+      "model": "telefon_tflite",
+      "threads": 1,
+      "n": 200,
+      "median_ms": 0.2738500006671529,
+      "p95_ms": 0.3459700019448063,
+      "mean_ms": 0.28005750002193963,
+      "scope": "64x30 Mel -> normalizasyon -> TFLite (quantize) -> olasılık"
+    },
+    {
+      "model": "yamnet_donuk",
+      "threads": 1,
+      "n": 200,
+      "median_ms": 3.1125500008784,
+      "p95_ms": 4.306640000686455,
+      "mean_ms": 3.3414414998333086,
+      "scope": "15 600 örnek -> log-Mel -> YAMNet gövdesi -> başlık -> olasılık (TensorFlow, tf.function)"
+    },
+    {
+      "model": "cnn14_ince_ayar",
+      "threads": 1,
+      "n": 200,
+      "median_ms": 57.74194999867177,
+      "p95_ms": 62.58702999875822,
+      "mean_ms": 58.17238300007375,
+      "scope": "16 000 örnek -> STFT/log-Mel -> CNN14 -> olasılık (PyTorch, float32)"
+    },
+    {
+      "model": "telefon_tflite",
+      "threads": 4,
+      "n": 200,
+      "median_ms": 0.10075000136566814,
+      "p95_ms": 0.12876499840785965,
+      "mean_ms": 0.10769100004836218,
+      "scope": "64x30 Mel -> normalizasyon -> TFLite (quantize) -> olasılık"
+    },
+    {
+      "model": "yamnet_donuk",
+      "threads": 4,
+      "n": 200,
+      "median_ms": 3.361199998835218,
+      "p95_ms": 4.162875001929933,
+      "mean_ms": 3.416832999973849,
+      "scope": "15 600 örnek -> log-Mel -> YAMNet gövdesi -> başlık -> olasılık (TensorFlow, tf.function)"
+    },
+    {
+      "model": "cnn14_ince_ayar",
+      "threads": 4,
+      "n": 200,
+      "median_ms": 23.14219999789202,
+      "p95_ms": 25.739645000612654,
+      "mean_ms": 23.483597000285954,
+      "scope": "16 000 örnek -> STFT/log-Mel -> CNN14 -> olasılık (PyTorch, float32)"
+    }
+  ]
+}

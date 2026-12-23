@@ -1,0 +1,14 @@
+[
+  {
+    "model": "yamnet_donuk",
+    "backbone_weights": "pretrained_models\\yamnet\\yamnet.h5",
+    "backbone_params": 3751369,
+    "head_params": 264970,
+    "input": "1 sn'lik pencerenin ilk 15600 örneği -> 1024 boyutlu gömme (gövde donuk)",
+    "data": "cache_10fold_yamnet (cache_10fold_wave'den çıkarılan gömmeler)",
+    "command": "yamnet_server.py train --folds 10 --val-only --fixed-epochs 30 --out on_egitimli_denemeleri_server/yamnet_donuk --same-split-as tarif_denemeleri_v2/sabit30_kosinus/fold10_val_epochs.npz",
+    "started": "2026-12-15 16:24:07",
+    "tensorflow": "2.18.0",
+    "keras": "3.6.0"
+  }
+]

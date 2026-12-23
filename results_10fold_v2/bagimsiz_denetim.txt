@@ -1,0 +1,96 @@
+=== Kat kat (yeniden hesap) ===
+       n  eski_tek   tek  eski_oy    oy  pencere  tek_tfl  oy_tfl  uyum    dk
+kat                                                                          
+1    873     57.73 69.07    64.15 75.14    67.20    69.07   75.26 99.12 31.97
+2    888     62.61 63.74    66.67 66.89    61.39    63.74   67.00 99.07 45.39
+3    925     45.30 62.05    48.65 65.08    58.88    61.30   65.51 98.67 44.48
+4    990     57.98 63.43    64.44 70.30    64.35    62.83   70.51 98.66 37.85
+5    936     60.90 76.07    66.24 80.56    74.69    75.43   79.91 98.20 38.59
+6    823     68.04 70.84    72.90 75.21    67.17    70.96   74.73 98.82 39.91
+7    838     49.88 71.00    52.63 75.18    68.42    70.64   75.06 99.01 39.68
+8    806     53.72 63.40    56.70 64.64    58.98    63.03   64.39 98.32 38.66
+9    816     64.22 72.18    66.42 75.49    69.64    72.06   75.49 99.06 33.70
+10   837     69.77 76.94    74.07 80.29    73.60    77.18   80.05 98.83 39.51
+
+takvim (kat 10): {"fixed_epochs": true, "max_epochs": 30, "warmup_epochs": 5, "peak_lr": 0.001, "cosine_alpha": 0.0, "early_stopping": false, "schedule_steps_per_epoch": 1393, "batch_size": 64}
+takvim tum katlarda ayni: False
+TFLite boyutu (bayt): [301896]
+dogrulama ve test katinda ortak fsID sayisi (kat basina): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+son epoch: egitim dogrulugu / dogrulama pencere / dogrulama kayit
+kat                1     2     3     4     5     6     7     8     9     10
+egt_dogr        97.80 97.85 97.71 97.71 97.74 97.85 97.83 97.71 97.70 97.71
+son_dgr_pencere 63.82 65.62 66.75 66.44 64.22 69.04 59.74 76.82 62.57 69.21
+son_dgr_kayit   72.45 71.26 72.92 72.34 67.21 76.07 63.21 83.68 70.82 76.66
+
+toplam test kaydi: 8732 | metadata: 8732 | toplam sure (saat): 6.5
+
+=== Ortalama +- std (ornek std, ddof=1) ===
+eski tek pencere             59.02 +- 7.77   (en dusuk 45.30, en yuksek 69.77)
+yeni tek pencere (Keras)     68.87 +- 5.46   (en dusuk 62.05, en yuksek 76.94)
+yeni tek pencere (TFLite)    68.62 +- 5.61   (en dusuk 61.30, en yuksek 77.18)
+eski oylama                  63.29 +- 8.25   (en dusuk 48.65, en yuksek 74.07)
+yeni oylama (Keras)          72.88 +- 5.85   (en dusuk 64.64, en yuksek 80.56)
+yeni oylama (TFLite)         72.79 +- 5.66   (en dusuk 64.39, en yuksek 80.05)
+yeni pencere bazinda         66.43 +- 5.55   (en dusuk 58.88, en yuksek 74.69)
+
+=== Kat bazinda esli karsilastirma (yeni Keras - eski) ===
+tek pencere  ort fark +9.86, std 6.33, %95 [+5.33; +14.39], t=4.92, p=0.00082, Wilcoxon p=0.0020, iyilesen 10/10, en kucuk +1.13, en buyuk +21.12
+oylama       ort fark +9.59, std 6.73, %95 [+4.77; +14.41], t=4.50, p=0.00148, Wilcoxon p=0.0020, iyilesen 10/10, en kucuk +0.22, en buyuk +22.55
+
+=== Havuzlanmis (8732 kayit tek havuzda) dogruluk ===
+tek pencere Keras    68.77
+oylama Keras         72.84
+tek pencere TFLite   68.51
+oylama TFLite        72.76
+
+=== Sinif bazinda, 10 kat havuzlanmis (yeni Keras): duyarlilik / kesinlik / F1 ===
+karsilastirma_sinif.csv sutunlari: ['metric', 'class', 'support_total', 'old_recall_pooled', 'new_recall_pooled', 'new_precision_pooled', 'new_f1_pooled', 'old_recall_foldmean', 'new_recall_foldmean', 'old_f1_foldmean', 'new_f1_foldmean']
+                     n  tek_duy  tek_kes  tek_f1  oy_duy  oy_kes  oy_f1
+sinif                                                                  
+air_conditioner   1000    37.40    62.23   46.72   39.00   67.47  49.43
+car_horn           429    78.32    95.73   86.15   81.12   98.86  89.12
+children_playing  1000    78.90    65.37   71.50   88.30   71.32  78.91
+dog_bark          1000    82.70    71.17   76.50   88.10   77.62  82.53
+drilling          1000    73.40    59.48   65.71   77.10   59.77  67.34
+engine_idling     1000    53.60    66.50   59.36   55.40   69.77  61.76
+gun_shot           374    90.91    97.14   93.92   93.58   98.59  96.02
+jackhammer        1000    53.60    61.47   57.26   56.00   64.44  59.93
+siren              929    76.64    79.11   77.86   80.09   83.50  81.76
+street_music      1000    82.10    65.73   73.01   87.90   71.46  78.83
+makro ortalama: tek duy 70.76, tek F1 70.80 | oy duy 74.66, oy F1 74.56
+
+havuzlanmis duyarlilik: eski -> yeni (fark)
+air_conditioner    tek  31.3 ->  37.4 ( +6.1) | oylama  33.1 ->  39.0 ( +5.9)
+car_horn           tek  71.8 ->  78.3 ( +6.5) | oylama  72.3 ->  81.1 ( +8.9)
+children_playing   tek  52.4 ->  78.9 (+26.5) | oylama  62.7 ->  88.3 (+25.6)
+dog_bark           tek  73.1 ->  82.7 ( +9.6) | oylama  79.5 ->  88.1 ( +8.6)
+drilling           tek  53.1 ->  73.4 (+20.3) | oylama  54.8 ->  77.1 (+22.3)
+engine_idling      tek  62.1 ->  53.6 ( -8.5) | oylama  65.4 ->  55.4 (-10.0)
+gun_shot           tek  83.4 ->  90.9 ( +7.5) | oylama  87.2 ->  93.6 ( +6.4)
+jackhammer         tek  50.5 ->  53.6 ( +3.1) | oylama  51.8 ->  56.0 ( +4.2)
+siren              tek  65.0 ->  76.6 (+11.6) | oylama  70.4 ->  80.1 ( +9.7)
+street_music       tek  69.3 ->  82.1 (+12.8) | oylama  75.7 ->  87.9 (+12.2)
+
+En cok karisan ciftler (gercek -> tahmin, oylama, 10 kat): jackhammer->drilling 295, engine_idling->jackhammer 142, air_conditioner->engine_idling 131, air_conditioner->street_music 124, air_conditioner->dog_bark 101, engine_idling->air_conditioner 90, drilling->jackhammer 90, air_conditioner->drilling 87
+  air_conditioner (n=1000): air_conditioner 390, engine_idling 131, street_music 124, dog_bark 101, drilling 87
+  engine_idling (n=1000): engine_idling 554, jackhammer 142, air_conditioner 90, drilling 73, children_playing 43
+  jackhammer (n=1000): jackhammer 560, drilling 295, engine_idling 58, air_conditioner 54, street_music 22
+
+=== Fold 10, quantize TFLite: yeni - telefondaki (esli bootstrap, 124 kaynak kayit, 5000 tekrar) ===
+tek pencere  yeni 77.18  telefon 76.22  fark +0.96 [-4.3; +5.8]  | yalniz yeni dogru 82, yalniz telefon dogru 74
+oylama       yeni 80.05  telefon 82.80  fark -2.75 [-9.4; +2.5]  | yalniz yeni dogru 49, yalniz telefon dogru 72
+Fold 10 sinif bazinda duyarlilik (oylama, TFLite): yeni / telefondaki
+  air_conditioner    n=100  oylama  67.0 /  82.0   tek  66.0 /  78.0
+  car_horn           n= 33  oylama  81.8 /  81.8   tek  72.7 /  78.8
+  children_playing   n=100  oylama  91.0 /  88.0   tek  85.0 /  76.0
+  dog_bark           n=100  oylama  82.0 /  77.0   tek  82.0 /  71.0
+  drilling           n=100  oylama  79.0 /  73.0   tek  75.0 /  70.0
+  engine_idling      n= 93  oylama  59.1 /  77.4   tek  57.0 /  69.9
+  gun_shot           n= 32  oylama  96.9 /  96.9   tek  93.8 /  96.9
+  jackhammer         n= 96  oylama  96.9 /  99.0   tek  95.8 /  99.0
+  siren              n= 83  oylama  66.3 /  71.1   tek  61.4 /  59.0
+  street_music       n=100  oylama  90.0 /  89.0   tek  88.0 /  77.0
+
+=== DENETIM ===
+sorun yok

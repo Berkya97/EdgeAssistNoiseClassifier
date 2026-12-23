@@ -1,0 +1,137 @@
+
+============================================================
+[fold 7] test katı olarak koşuluyor... (2026-12-14 23:37:08; 13th Gen Intel(R) Core(TM) i9-13900HX, GPU: yok)
+============================================================
+[fold 7] eğitim: 44502 özgün pencere (+44502 kopya = 89004 örnek), 7894 kayıt | doğrulama: 5263 pencere, 840 kayıt, 129 kaynak kayıt (%10.6) | test: 838 kayıt, 5376 pencere
+Epoch 1/30
+    doğrulama: pencere 37.64% | kayıt (oylama) 38.93% | epoch sonu LR 2.00e-04
+1391/1391 - 78s - 56ms/step - accuracy: 0.3808 - loss: 1.8738 - val_accuracy: 0.3764 - val_loss: 1.9621
+Epoch 2/30
+    doğrulama: pencere 41.35% | kayıt (oylama) 43.93% | epoch sonu LR 4.00e-04
+1391/1391 - 79s - 57ms/step - accuracy: 0.6201 - loss: 1.4421 - val_accuracy: 0.4135 - val_loss: 2.0698
+Epoch 3/30
+    doğrulama: pencere 49.53% | kayıt (oylama) 52.62% | epoch sonu LR 6.00e-04
+1391/1391 - 78s - 56ms/step - accuracy: 0.6978 - loss: 1.2973 - val_accuracy: 0.4953 - val_loss: 1.8003
+Epoch 4/30
+    doğrulama: pencere 49.02% | kayıt (oylama) 51.67% | epoch sonu LR 8.01e-04
+1391/1391 - 79s - 57ms/step - accuracy: 0.7416 - loss: 1.2128 - val_accuracy: 0.4902 - val_loss: 2.1613
+Epoch 5/30
+    doğrulama: pencere 35.72% | kayıt (oylama) 36.31% | epoch sonu LR 1.00e-03
+1391/1391 - 77s - 56ms/step - accuracy: 0.7702 - loss: 1.1555 - val_accuracy: 0.3572 - val_loss: 3.1332
+Epoch 6/30
+    doğrulama: pencere 41.10% | kayıt (oylama) 41.19% | epoch sonu LR 9.96e-04
+1391/1391 - 78s - 56ms/step - accuracy: 0.7992 - loss: 1.0986 - val_accuracy: 0.4110 - val_loss: 2.7190
+Epoch 7/30
+    doğrulama: pencere 40.62% | kayıt (oylama) 41.79% | epoch sonu LR 9.84e-04
+1391/1391 - 78s - 56ms/step - accuracy: 0.8237 - loss: 1.0497 - val_accuracy: 0.4062 - val_loss: 2.7633
+Epoch 8/30
+    doğrulama: pencere 35.53% | kayıt (oylama) 34.88% | epoch sonu LR 9.65e-04
+1391/1391 - 78s - 56ms/step - accuracy: 0.8440 - loss: 1.0079 - val_accuracy: 0.3553 - val_loss: 2.7915
+Epoch 9/30
+    doğrulama: pencere 48.57% | kayıt (oylama) 51.90% | epoch sonu LR 9.38e-04
+1391/1391 - 77s - 55ms/step - accuracy: 0.8603 - loss: 0.9731 - val_accuracy: 0.4857 - val_loss: 1.7109
+Epoch 10/30
+    doğrulama: pencere 51.38% | kayıt (oylama) 54.52% | epoch sonu LR 9.04e-04
+1391/1391 - 78s - 56ms/step - accuracy: 0.8771 - loss: 0.9424 - val_accuracy: 0.5138 - val_loss: 1.8309
+Epoch 11/30
+    doğrulama: pencere 41.16% | kayıt (oylama) 42.38% | epoch sonu LR 8.64e-04
+1391/1391 - 78s - 56ms/step - accuracy: 0.8909 - loss: 0.9160 - val_accuracy: 0.4116 - val_loss: 2.1318
+Epoch 12/30
+    doğrulama: pencere 42.54% | kayıt (oylama) 42.50% | epoch sonu LR 8.18e-04
+1391/1391 - 77s - 56ms/step - accuracy: 0.9031 - loss: 0.8920 - val_accuracy: 0.4254 - val_loss: 2.2452
+Epoch 13/30
+    doğrulama: pencere 61.16% | kayıt (oylama) 66.19% | epoch sonu LR 7.67e-04
+1391/1391 - 77s - 55ms/step - accuracy: 0.9141 - loss: 0.8704 - val_accuracy: 0.6116 - val_loss: 1.4646
+Epoch 14/30
+    doğrulama: pencere 59.00% | kayıt (oylama) 62.02% | epoch sonu LR 7.12e-04
+1391/1391 - 78s - 56ms/step - accuracy: 0.9244 - loss: 0.8508 - val_accuracy: 0.5900 - val_loss: 1.6841
+Epoch 15/30
+    doğrulama: pencere 56.89% | kayıt (oylama) 60.36% | epoch sonu LR 6.54e-04
+1391/1391 - 77s - 56ms/step - accuracy: 0.9334 - loss: 0.8327 - val_accuracy: 0.5689 - val_loss: 1.6158
+Epoch 16/30
+    doğrulama: pencere 58.67% | kayıt (oylama) 62.14% | epoch sonu LR 5.93e-04
+1391/1391 - 78s - 56ms/step - accuracy: 0.9410 - loss: 0.8173 - val_accuracy: 0.5867 - val_loss: 1.5602
+Epoch 17/30
+    doğrulama: pencere 60.63% | kayıt (oylama) 64.64% | epoch sonu LR 5.31e-04
+1391/1391 - 77s - 56ms/step - accuracy: 0.9474 - loss: 0.8037 - val_accuracy: 0.6063 - val_loss: 1.5620
+Epoch 18/30
+    doğrulama: pencere 63.69% | kayıt (oylama) 69.40% | epoch sonu LR 4.68e-04
+1391/1391 - 83s - 60ms/step - accuracy: 0.9540 - loss: 0.7906 - val_accuracy: 0.6369 - val_loss: 1.4163
+Epoch 19/30
+    doğrulama: pencere 59.76% | kayıt (oylama) 64.52% | epoch sonu LR 4.05e-04
+1391/1391 - 90s - 64ms/step - accuracy: 0.9589 - loss: 0.7802 - val_accuracy: 0.5976 - val_loss: 1.5217
+Epoch 20/30
+    doğrulama: pencere 60.54% | kayıt (oylama) 64.17% | epoch sonu LR 3.45e-04
+1391/1391 - 84s - 60ms/step - accuracy: 0.9633 - loss: 0.7691 - val_accuracy: 0.6054 - val_loss: 1.4980
+Epoch 21/30
+    doğrulama: pencere 58.83% | kayıt (oylama) 60.95% | epoch sonu LR 2.86e-04
+1391/1391 - 83s - 60ms/step - accuracy: 0.9664 - loss: 0.7613 - val_accuracy: 0.5883 - val_loss: 1.5835
+Epoch 22/30
+    doğrulama: pencere 61.69% | kayıt (oylama) 67.86% | epoch sonu LR 2.31e-04
+1391/1391 - 85s - 61ms/step - accuracy: 0.9698 - loss: 0.7532 - val_accuracy: 0.6169 - val_loss: 1.4268
+Epoch 23/30
+    doğrulama: pencere 61.85% | kayıt (oylama) 67.62% | epoch sonu LR 1.80e-04
+1391/1391 - 78s - 56ms/step - accuracy: 0.9721 - loss: 0.7471 - val_accuracy: 0.6185 - val_loss: 1.4809
+Epoch 24/30
+    doğrulama: pencere 60.63% | kayıt (oylama) 64.40% | epoch sonu LR 1.35e-04
+1391/1391 - 77s - 56ms/step - accuracy: 0.9742 - loss: 0.7416 - val_accuracy: 0.6063 - val_loss: 1.5160
+Epoch 25/30
+    doğrulama: pencere 61.96% | kayıt (oylama) 67.50% | epoch sonu LR 9.48e-05
+1391/1391 - 78s - 56ms/step - accuracy: 0.9746 - loss: 0.7371 - val_accuracy: 0.6196 - val_loss: 1.4451
+Epoch 26/30
+    doğrulama: pencere 59.17% | kayıt (oylama) 62.14% | epoch sonu LR 6.13e-05
+1391/1391 - 79s - 56ms/step - accuracy: 0.9763 - loss: 0.7327 - val_accuracy: 0.5917 - val_loss: 1.5522
+Epoch 27/30
+    doğrulama: pencere 59.81% | kayıt (oylama) 62.74% | epoch sonu LR 3.47e-05
+1391/1391 - 79s - 57ms/step - accuracy: 0.9774 - loss: 0.7309 - val_accuracy: 0.5981 - val_loss: 1.5213
+Epoch 28/30
+    doğrulama: pencere 60.08% | kayıt (oylama) 63.21% | epoch sonu LR 1.54e-05
+1391/1391 - 77s - 55ms/step - accuracy: 0.9772 - loss: 0.7282 - val_accuracy: 0.6008 - val_loss: 1.5094
+Epoch 29/30
+    doğrulama: pencere 60.17% | kayıt (oylama) 64.17% | epoch sonu LR 3.78e-06
+1391/1391 - 77s - 56ms/step - accuracy: 0.9778 - loss: 0.7272 - val_accuracy: 0.6017 - val_loss: 1.4896
+Epoch 30/30
+    doğrulama: pencere 59.74% | kayıt (oylama) 63.21% | epoch sonu LR 0.00e+00
+1391/1391 - 78s - 56ms/step - accuracy: 0.9783 - loss: 0.7263 - val_accuracy: 0.5974 - val_loss: 1.4936
+Saved artifact at '<home>\AppData\Local\Temp\tmprb_4vzv3'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 64, 30, 1), dtype=tf.float32, name='keras_tensor')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  1974281126160: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974242522320: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974283499280: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974283497936: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974283497168: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974533700112: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974326872592: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974326871440: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974326885264: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974326870672: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974326886224: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974326878352: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327952976: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327952208: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327952592: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327967184: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327959888: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327967376: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327965264: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327967568: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327953552: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327966800: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327964880: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327958352: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327960272: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327966032: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327951824: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327957392: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327963728: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974327963920: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974419044880: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974419045840: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974419046032: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1974419045648: TensorSpec(shape=(), dtype=tf.resource, name=None)
+[fold 7] tek pencere 71.00% | oylama 75.18% | pencere bazında 68.42% | TFLite tek/oylama 70.64/75.06% | 30 epoch (kullanılan: 30) | 39.7 dk

@@ -1,0 +1,20 @@
+{
+  "fold": 10,
+  "reference": "tarif_denemeleri_v2\\sabit30_kosinus",
+  "checks": {
+    "history.loss": true,
+    "history.accuracy": true,
+    "history.val_loss": true,
+    "history.val_accuracy": true,
+    "val_window_accuracy_per_epoch": true,
+    "val_clip_voting_accuracy_per_epoch": true,
+    "val_window_label": true,
+    "final_val_probs_bitwise": true
+  },
+  "final_val_probs_max_abs_diff": 0.0,
+  "epochs": [
+    30,
+    30
+  ],
+  "identical": true
+}
